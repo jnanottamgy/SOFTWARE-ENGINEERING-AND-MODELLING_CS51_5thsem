@@ -1,0 +1,114 @@
+<section class="topic u0" id="t11">
+<header class="th">
+  <div class="th-num">11</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 5</span><span class="out">Outside CIE-2</span><span>Sommerville Ch 24</span><span>⏱ 10 min</span></div>
+    <h1>Software quality</h1>
+    <div class="th-q"><b>Asked as:</b> What is software quality? Explain software quality attributes. How are process quality and product quality related?</div>
+  </div>
+</header>
+
+<div class="note">
+  <p><b>Not in your CIE-2 portion.</b> Quality management is in Unit 5 of the syllabus, but the CIE-2 portion of Unit 5 is project planning and management only. Read this once; prioritise the other topics.</p>
+</div>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 3 parts of quality management</span></div>
+  <div class="hook-sent"><b>A</b>ll <b>P</b>layers <b>C</b>ount</div>
+  <div class="hook-map"><span><i>A</i>Quality assurance</span><span><i>P</i>Quality planning</span><span><i>C</i>Quality control</span></div>
+</div>
+
+<div class="def">
+  <p>Software quality means the software <b>meets its requirements</b> and is <b>fit for its purpose</b>. For software, quality is not only "no bugs": it also includes <b>non-functional qualities</b> like usability, reliability and maintainability.</p>
+</div>
+
+<div class="think">
+  <p>University exams. The university sets rules for making question papers (<b>assurance</b>), each subject picks this semester's paper pattern (<b>planning</b>), and a moderator checks every paper follows the pattern (<b>control</b>).</p>
+</div>
+
+<h2 id="t11-qm">Quality management: three parts</h2>
+<table>
+  <thead><tr><th style="width:21%">Part</th><th style="width:40%">What it does</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Quality <span class="ml">A</span>ssurance</td><td>Sets up the organisation's <span class="kw">standards and processes</span> that lead to good software.</td><td class="a">The company makes a coding standard and a rule that all code is reviewed.</td></tr>
+    <tr><td class="rh">Quality <span class="ml">P</span>lanning</td><td><span class="kw">Chooses the standards</span> for one project (written in a quality plan).</td><td class="a">For a banking app, the plan picks the coding standard and says security matters most.</td></tr>
+    <tr><td class="rh">Quality <span class="ml">C</span>ontrol</td><td><span class="kw">Checks that the standards are followed</span> by the development team.</td><td class="a">Reviewers check each module against the coding standard before release.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="t11-attr">Software quality attributes <span class="cnt">15</span></h2>
+<table>
+  <tbody>
+    <tr><td><b>Safety</b> <small>· causes no harm</small></td><td><b>Understandability</b> <small>· easy to understand</small></td><td><b>Portability</b> <small>· runs on other platforms</small></td></tr>
+    <tr><td><b>Security</b> <small>· resists attacks</small></td><td><b>Testability</b> <small>· easy to test</small></td><td><b>Usability</b> <small>· easy to use</small></td></tr>
+    <tr><td><b>Reliability</b> <small>· works without failing</small></td><td><b>Adaptability</b> <small>· easy to change</small></td><td><b>Reusability</b> <small>· parts can be reused</small></td></tr>
+    <tr><td><b>Resilience</b> <small>· recovers from failures</small></td><td><b>Modularity</b> <small>· built from separate parts</small></td><td><b>Efficiency</b> <small>· little time and memory</small></td></tr>
+    <tr><td><b>Robustness</b> <small>· copes with bad input</small></td><td><b>Complexity</b> <small>· how complicated (keep low)</small></td><td><b>Learnability</b> <small>· easy to learn</small></td></tr>
+  </tbody>
+</table>
+<p><span class="kw">No system can be best at all of these at once</span>. Example: improving security can reduce performance. The <b>quality plan</b> should decide which attributes matter most for that system (a banking app: security and reliability; a mobile game: efficiency and usability).</p>
+
+<h2 id="t11-pp">Process quality and product quality <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 160" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t11-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+      </defs>
+      <g fill="#f1f5f9" stroke="#64748b" stroke-width="2">
+        <rect x="8" y="30" width="104" height="50" rx="8"/>
+        <rect x="142" y="30" width="104" height="50" rx="8"/>
+        <rect x="276" y="30" width="112" height="50" rx="8"/>
+        <polygon points="462,20 514,55 462,90 410,55" fill="#ffffff"/>
+        <rect x="556" y="30" width="116" height="50" rx="8"/>
+        <rect x="250" y="112" width="112" height="40" rx="8"/>
+      </g>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#334155">
+        <text x="60" y="51">Define</text><text x="60" y="66">process</text>
+        <text x="194" y="51">Develop</text><text x="194" y="66">product</text>
+        <text x="332" y="51">Assess product</text><text x="332" y="66">quality</text>
+        <text x="462" y="52" font-size="11">Quality</text><text x="462" y="66" font-size="11">OK?</text>
+        <text x="614" y="51">Standardise</text><text x="614" y="66">process</text>
+        <text x="306" y="136">Improve process</text>
+      </g>
+      <g fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#t11-ah)">
+        <line x1="112" y1="55" x2="140" y2="55"/>
+        <line x1="246" y1="55" x2="274" y2="55"/>
+        <line x1="388" y1="55" x2="408" y2="55"/>
+        <line x1="514" y1="55" x2="554" y2="55"/>
+        <path d="M462 90 V132 H364"/>
+        <path d="M250 132 H194 V82"/>
+      </g>
+      <g font-size="10.5" font-weight="800">
+        <text x="534" y="47" fill="#15803d" text-anchor="middle">Yes</text>
+        <text x="470" y="112" fill="#b91c1c">No</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Process-based quality.</b> If the product is not good enough, improve the process and develop again; when it is, make the process the standard.</figcaption>
+</figure>
+<ul>
+  <li>A <span class="kw">good development process</span> usually leads to a <span class="kw">good product</span>. This is the idea behind standards and process improvement.</li>
+  <li>For software, the link is <b>weaker than in manufacturing</b>, because software is <b>designed, not manufactured</b>, and depends heavily on people's skills and experience.</li>
+  <li>So <b>both the process and the product</b> must be checked (through reviews, inspections and testing).</li>
+</ul>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>QA, QP, QC<em>1</em></span><span class="ar">→</span><span>Attributes + trade-off<em>1.5</em></span><span class="ar">→</span><span>Diagram + process vs product<em>1.5</em></span></div>
+  <p><b>If it is 10 marks:</b> give all 15 attributes as a table, an example for QA, QP and QC, the trade-off example (security vs performance), and the full process-based quality diagram.</p>
+</div>
+
+<div class="trap">
+  <p>Don't write "quality = no bugs". Sommerville's quality means <b>meeting requirements and being fit for purpose</b>, including <b>non-functional</b> attributes such as usability, reliability and maintainability.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the three parts of quality management and what each does.</li>
+    <li>Name any six software quality attributes.</li>
+    <li>Why can't one system be best at every attribute? Give an example.</li>
+    <li>Why is the link between process and product quality weaker for software?</li>
+  </ol>
+  <div class="ans">1) Assurance: sets standards and processes; planning: chooses standards for a project; control: checks they are followed. 2) Any six of the 15, e.g. safety, security, reliability, usability, efficiency, portability. 3) They conflict: better security can reduce performance. 4) Software is designed, not manufactured, and depends on people's skills and experience.</div>
+</div>
+</section>

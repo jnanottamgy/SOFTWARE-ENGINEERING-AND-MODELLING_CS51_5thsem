@@ -1,0 +1,136 @@
+<section class="topic u4" id="t06">
+<header class="th">
+  <div class="th-num">6</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="p2">★★ High</span><span>Sommerville Ch 9</span><span>⏱ 15 min</span></div>
+    <h1>Refactoring</h1>
+    <div class="th-q"><b>Asked as:</b> What is refactoring? How is it different from reengineering? Explain "bad smells" in code.</div>
+  </div>
+</header>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 "bad smells" that say code needs refactoring</span></div>
+  <div class="hook-sent"><b>D</b>irty <b>L</b>aundry <b>S</b>mells <b>D</b>amn <b>S</b>trong</div>
+  <div class="hook-map"><span><i>D</i>Duplicate code</span><span><i>L</i>Long methods</span><span><i>S</i>Switch (case) statements</span><span><i>D</i>Data clumping</span><span><i>S</i>Speculative generality</span></div>
+</div>
+
+<div class="def">
+  <p>Refactoring is the process of <b>improving the structure of a program without changing what it does</b>. The aim is to slow down the decay of code caused by repeated changes and make future changes easier. It is <b>preventative maintenance</b>, done continuously during development (an important part of agile methods and TDD).</p>
+</div>
+
+<div class="think">
+  <p>Refactoring is <b>brushing your teeth every day</b>: small, regular and preventive, so decay never builds up. Reengineering is the <b>root canal</b>: one big, costly fix, done after the decay has already set in.</p>
+</div>
+
+<h2 id="t06-idea">The key idea</h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the definition in five words</span></div>
+  <div class="hook-sent">Change the <b>inside</b>, not the <b>outside</b></div>
+  <div class="hook-note"><b>inside</b> = how the code is written (names, methods, classes) · <b>outside</b> = what the program does (same input still gives the same output)</div>
+</div>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 205" width="640" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t06-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#134e4a"/></marker>
+        <marker id="t06-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+      </defs>
+      <!-- axes -->
+      <g stroke="#134e4a" stroke-width="1.6" marker-end="url(#t06-ah)">
+        <line x1="60" y1="178" x2="60" y2="10"/>
+        <line x1="60" y1="178" x2="648" y2="178"/>
+      </g>
+      <text x="0" y="0" transform="translate(40 96) rotate(-90)" font-size="11.5" font-weight="800" fill="#134e4a" text-anchor="middle">Code quality</text>
+      <text x="354" y="197" font-size="11.5" font-weight="800" fill="#134e4a" text-anchor="middle">Time (more and more changes) →</text>
+      <!-- without refactoring -->
+      <path d="M70 40 C 260 50, 420 110, 630 165" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="7 4"/>
+      <text x="170" y="114" font-size="11" font-weight="800" fill="#b91c1c">Without refactoring:</text>
+      <text x="170" y="128" font-size="10.5" fill="#b91c1c">the structure decays with every change</text>
+      <!-- with regular refactoring -->
+      <path d="M70 40 L126 51 L128 42 L184 53 L186 44 L242 55 L244 46 L300 57 L302 48 L358 59 L360 50 L416 61 L418 52 L474 63 L476 54 L532 65 L534 56 L590 67 L592 58 L630 65" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round"/>
+      <text x="630" y="44" font-size="11" font-weight="800" fill="#15803d" text-anchor="end">With regular refactoring: quality stays high</text>
+      <!-- reengineering -->
+      <line x1="481" y1="122" x2="481" y2="74" stroke="#0f766e" stroke-width="2.4" marker-end="url(#t06-ah2)"/>
+      <circle cx="481" cy="124" r="3.5" fill="#0f766e"/>
+      <text x="490" y="94" font-size="11" font-weight="800" fill="#0f766e">Reengineering:</text>
+      <text x="490" y="108" font-size="10.5" fill="#0f766e">one big, costly fix, late</text>
+    </svg>
+  </div>
+  <figcaption><b>Why refactor regularly.</b> An illustration (not real data): small, frequent clean-ups keep the code healthy; without them, decay builds up until a big reengineering job is needed.</figcaption>
+</figure>
+<ul>
+  <li><b>Why it is needed:</b> every change made to a program adds a little mess. Over time the structure <span class="kw">decays</span>, and each new change becomes harder and more costly.</li>
+  <li><b>What it does:</b> small, regular clean-ups (rename, split a method, remove repeated code) keep the code easy to read and change.</li>
+  <li><b>Rules while refactoring:</b> do <b>not add new features</b> at the same time; make small steps; re-run the automated tests after each step to prove the behaviour has not changed. This is the "refactor" step of TDD's <i>red, green, refactor</i>.</li>
+</ul>
+
+<h2 id="t06-vs">Refactoring vs reengineering <span class="cnt">common 5-mark part</span></h2>
+<table>
+  <thead><tr><th style="width:17%"></th><th style="width:41.5%">Refactoring</th><th>Reengineering</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">When</td><td>Continuous, <span class="kw">small improvements</span> throughout development and evolution.</td><td>Done after a system has been maintained for a long time and <span class="kw">maintenance has become expensive</span>.</td></tr>
+    <tr><td class="rh">Purpose</td><td>Avoids structural decay <b>before</b> it gets bad (preventative).</td><td>Fixes a system that has <b>already decayed</b> (often a legacy system).</td></tr>
+    <tr><td class="rh">How</td><td>Done manually by developers on the code they work on.</td><td>Often uses automated tools to translate or restructure the whole system.</td></tr>
+    <tr><td class="rh">Size</td><td>Small, local changes (one method or class at a time).</td><td>Large: part or all of the system.</td></tr>
+    <tr><td class="rh">Same in both</td><td colspan="2">The program's <b>functionality does not change</b>; only its structure improves, so it is easier to understand and change.</td></tr>
+    <tr><td class="rh">Analogy</td><td>Brushing your teeth every day.</td><td>A root canal after decay.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="t06-smells">"Bad smells" in code <span class="cnt">signs refactoring is needed</span></h2>
+<p>A <b>bad smell</b> (a term from Martin Fowler) is a pattern in the code that hints at a deeper problem. The code still works, but it will be hard to change. Each smell has a standard refactoring that fixes it.</p>
+<table>
+  <thead><tr><th style="width:19%">Smell</th><th style="width:30%">What it looks like</th><th style="width:24%">Fix</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">D</span>uplicate code</td><td>The same or very similar code in several places.</td><td class="g">Move it into <b>one method or function</b>.</td><td class="a">The same discount calculation copied into three bills (see below).</td></tr>
+    <tr><td class="rh"><span class="ml">L</span>ong methods</td><td>A method that is too long.</td><td class="g">Split it into several <b>shorter methods</b>.</td><td class="a">A 200-line <code>processOrder()</code> split into <code>checkStock()</code>, <code>takePayment()</code>, <code>ship()</code>.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>witch (case) statements</td><td>The same switch duplicated in many places, depending on a value's type.</td><td class="g">Use <b>polymorphism</b>: each subclass has its own version of the method.</td><td class="a"><code>switch(shape.type)</code> in both <code>area()</code> and <code>draw()</code> → <code>Circle</code> and <code>Square</code> each have their own.</td></tr>
+    <tr><td class="rh"><span class="ml">D</span>ata clumping</td><td>The same group of data items appearing together in many places.</td><td class="g">Put them in <b>one object</b>.</td><td class="a"><code>day, month, year</code> passed together everywhere → one <code>Date</code> object.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>peculative generality</td><td>Code written "just in case" it's needed in future.</td><td class="g"><b>Remove it.</b></td><td class="a">An unused "multi-currency" option nobody asked for.</td></tr>
+  </tbody>
+</table>
+
+<h3>Example: duplicate code → one function</h3>
+<div class="pc">
+  <div class="dis" data-title="✗  Before: the same lines twice">
+<pre style="margin:2pt 0 3pt;font-family:'DejaVu Sans Mono',monospace;font-size:8.1pt;line-height:1.45;background:#fff;border:1px solid #fecaca;border-radius:6pt;padding:5pt 7pt;white-space:pre;">def hostel_bill(rent):
+    return rent - rent * 0.10  # 10% off
+
+def mess_bill(food):
+    return food - food * 0.10  # copied</pre>
+    <p class="small" style="margin-top:3pt">To change the discount you must find and edit every copy. Miss one and you have a bug.</p>
+  </div>
+  <div class="adv" data-title="✓  After: written once">
+<pre style="margin:2pt 0 3pt;font-family:'DejaVu Sans Mono',monospace;font-size:8.1pt;line-height:1.45;background:#fff;border:1px solid #bbf7d0;border-radius:6pt;padding:5pt 7pt;white-space:pre;">def discount(amount):
+    return amount - amount * 0.10
+
+def hostel_bill(rent):
+    return discount(rent)
+
+def mess_bill(food):
+    return discount(food)</pre>
+    <p class="small" style="margin-top:3pt"><code>hostel_bill(5000)</code> gives 4500 before and after: the <b>outside is the same</b>, only the inside changed.</p>
+  </div>
+</div>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Why: decay, preventative<em>1</em></span><span class="ar">→</span><span>vs reengineering (3 rows)<em>1.5</em></span><span class="ar">→</span><span>Bad smells + fixes<em>1.5</em></span></div>
+  <p><b>If it is 10 marks:</b> all 5 smells (D-L-S-D-S) with fix and example, the full comparison table, the before/after code example, the quality-over-time sketch, and the link to agile and TDD (red, green, refactor).</p>
+</div>
+
+<div class="trap">
+  <p>Refactoring <b>never changes what the program does</b> and never adds features. Writing "refactoring adds new functionality" or "improves the output" loses the definition mark. And a big rewrite of an old system is <b>reengineering</b>, not refactoring.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define refactoring in one line.</li>
+    <li>Why is refactoring called preventative maintenance?</li>
+    <li>Give two differences between refactoring and reengineering.</li>
+    <li>Name the 5 bad smells. What is the fix for switch (case) statements?</li>
+    <li><code>day, month, year</code> are passed together to many methods. Which smell, and what is the fix?</li>
+  </ol>
+  <div class="ans">1) Improving the structure of a program without changing what it does. 2) It is done continuously to stop the code decaying, before maintenance becomes expensive. 3) Any two: refactoring is continuous and small vs reengineering is done later when maintenance is expensive; refactoring prevents decay vs reengineering fixes decay; refactoring is manual on code you work on vs reengineering often uses automated tools on the whole system. 4) Duplicate code, long methods, switch (case) statements, data clumping, speculative generality; use polymorphism. 5) Data clumping; put them in one object.</div>
+</div>
+</section>

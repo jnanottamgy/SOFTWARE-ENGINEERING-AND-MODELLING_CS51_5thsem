@@ -1,0 +1,446 @@
+<section class="topic u3" id="t01">
+<header class="th">
+  <div class="th-num">1</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="p3">★★★ Must do</span><span>Sommerville Ch 6</span><span>⏱ 35 min</span></div>
+    <h1>Architectural patterns</h1>
+    <div class="th-q"><b>Asked as:</b> What is an architectural pattern? Explain any two (or all) patterns with diagram, advantages and disadvantages.</div>
+  </div>
+</header>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 patterns in your syllabus</span></div>
+  <div class="hook-sent"><b>M</b>y <b>L</b>ittle <b>R</b>obot <b>C</b>an <b>P</b>aint</div>
+  <div class="hook-map"><span><i>M</i>MVC</span><span><i>L</i>Layered</span><span><i>R</i>Repository</span><span><i>C</i>Client–server</span><span><i>P</i>Pipe and filter</span></div>
+</div>
+
+<div class="def">
+  <p>An architectural pattern is a <b>tried-and-tested description of good system organisation</b> that has worked in many different systems. It is a way of <b>reusing design knowledge</b>: instead of inventing a structure from scratch, the designer picks a proven one and adapts it.</p>
+</div>
+
+<div class="think">
+  <p>When the college builds a new hostel block, the architect does not invent a new plan. They reuse a proven one (rooms along a corridor, stairs at both ends, water tank on top) and adapt it. Architectural patterns are proven "building plans" for software.</p>
+</div>
+
+<h2 id="t01-format">How every pattern is described <span class="cnt">6 parts</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 6 headings for every pattern</span></div>
+  <div class="hook-sent"><b>N</b>ice <b>D</b>ogs <b>E</b>at <b>W</b>hen <b>A</b>llowed <b>D</b>aily</div>
+  <div class="hook-map"><span><i>N</i>Name</span><span><i>D</i>Description</span><span><i>E</i>Example</span><span><i>W</i>When used</span><span><i>A</i>Advantages</span><span><i>D</i>Disadvantages</span></div>
+  <div class="hook-note">Sommerville describes every pattern with these six headings; use them in your answer and add the diagram. Below: name = heading, then a D-E-W table, the diagram, then A and D side by side.</div>
+</div>
+
+<!-- ===================== MVC ===================== -->
+<h2 id="t01-mvc"><span><span class="ml">M</span>VC · Model–View–Controller</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 parts of MVC</span></div>
+  <div class="hook-sent"><b>M</b>odel = <b>M</b>emory, <b>V</b>iew = <b>V</b>isuals, <b>C</b>ontroller = <b>C</b>licks</div>
+  <div class="hook-map"><span><i>M</i>Model holds the data</span><span><i>V</i>View shows it</span><span><i>C</i>Controller takes user input</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>Separates <span class="kw">presentation and interaction</span> from the system data. Three parts:<br><span class="ml">M</span>odel manages the system data and the operations on it.<br><span class="ml">V</span>iew decides how the data is shown to the user.<br><span class="ml">C</span>ontroller handles user input (clicks, key presses) and passes it to the Model and View.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">A web application: Model = database layer, View = HTML pages, Controller = request handlers.</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>When there are <span class="kw">several ways to view</span> and interact with the same data, or when future ways of viewing the data are unknown.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 256" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t01-ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <!-- Controller -->
+      <rect x="30" y="12" width="240" height="98" rx="8" fill="#fff"/>
+      <path d="M30 40 V20 A8 8 0 0 1 38 12 H262 A8 8 0 0 1 270 20 V40 Z" fill="#f3eeff"/>
+      <line x1="30" y1="40" x2="270" y2="40" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="30" y="12" width="240" height="98" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="150" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">C</tspan>ontroller <tspan font-size="10.5" fill="#be185d">= Clicks</tspan></text>
+      <!-- View -->
+      <rect x="410" y="12" width="240" height="98" rx="8" fill="#fff"/>
+      <path d="M410 40 V20 A8 8 0 0 1 418 12 H642 A8 8 0 0 1 650 20 V40 Z" fill="#f3eeff"/>
+      <line x1="410" y1="40" x2="650" y2="40" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="410" y="12" width="240" height="98" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="530" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">V</tspan>iew <tspan font-size="10.5" fill="#be185d">= Visuals</tspan></text>
+      <!-- Model -->
+      <rect x="220" y="164" width="240" height="84" rx="8" fill="#fff"/>
+      <path d="M220 192 V172 A8 8 0 0 1 228 164 H452 A8 8 0 0 1 460 172 V192 Z" fill="#f3eeff"/>
+      <line x1="220" y1="192" x2="460" y2="192" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="220" y="164" width="240" height="84" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="340" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">M</tspan>odel <tspan font-size="10.5" fill="#be185d">= Memory</tspan></text>
+      <!-- responsibilities -->
+      <g font-size="11" fill="#1b1f2a">
+        <text x="44" y="60">• Maps user actions to model</text>
+        <text x="53" y="75">updates</text>
+        <text x="44" y="94">• Selects view</text>
+        <text x="424" y="60">• Renders model</text>
+        <text x="424" y="78">• Requests model updates</text>
+        <text x="424" y="96">• Sends user events to controller</text>
+        <text x="234" y="213">• Encapsulates application state</text>
+        <text x="234" y="232">• Notifies view of state changes</text>
+      </g>
+      <!-- messages -->
+      <g stroke="#7c3aed" stroke-width="1.8" fill="none" marker-end="url(#t01-ah1)">
+        <line x1="270" y1="52" x2="408" y2="52"/>
+        <line x1="410" y1="88" x2="272" y2="88"/>
+        <path d="M80 110 V206 H218"/>
+        <line x1="440" y1="164" x2="440" y2="112"/>
+        <path d="M600 110 V222 H462"/>
+      </g>
+      <g font-size="10.5" font-weight="700" fill="#5b21b6">
+        <text x="340" y="46" text-anchor="middle">View selection</text>
+        <text x="340" y="104" text-anchor="middle">User events</text>
+        <text x="88" y="156">State change</text>
+        <text x="432" y="134" text-anchor="end">Change</text>
+        <text x="432" y="147" text-anchor="end">notification</text>
+        <text x="608" y="170">State query</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The organisation of MVC.</b> Three boxes with their jobs, and five labelled arrows between them.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>The data can change independently of how it is shown (and the other way round).</li>
+    <li>The same data can have several views (e.g. a table and a chart); a change made in one view shows in all of them.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Extra code and complexity when the data model and interactions are simple.</li>
+  </ul></div>
+</div>
+<div class="think">
+  <p>A live cricket score app. The score is stored once (<b>model</b>). It is shown as a scorecard and as a run-rate graph (two <b>views</b>). The scorer's taps (<b>controller</b>) change the score, and both views update.</p>
+</div>
+
+<!-- ===================== LAYERED ===================== -->
+<h2 id="t01-layered"><span><span class="ml">L</span>ayered architecture</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 4 layers, top to bottom</span></div>
+  <div class="hook-sent"><b>U</b>sers <b>U</b>sually <b>C</b>all <b>S</b>upport</div>
+  <div class="hook-map"><span><i>U</i>User interface</span><span><i>U</i>UI management + authentication/authorisation</span><span><i>C</i>Core business logic + system utilities</span><span><i>S</i>System support (OS, database)</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>The system is organised into <span class="kw">layers</span> of related functionality. Each layer provides services to the layer <b>above</b> it. The lowest layers are core services used across the whole system.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">A university system with layers: User interface → UI management / authentication → Core business logic → System support (OS, database).</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>Building new facilities <span class="kw">on top of existing systems</span>; development spread across several teams (one team per layer); when <span class="kw">multi-level security</span> is needed.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 224" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t01-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <g font-size="12" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <rect x="160" y="8" width="360" height="46" rx="6" fill="#faf7ff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="36"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface</text>
+        <rect x="160" y="62" width="360" height="46" rx="6" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="81"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface management</text>
+        <text x="340" y="98">Authentication and authorisation</text>
+        <rect x="160" y="116" width="360" height="46" rx="6" fill="#ece3ff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="135"><tspan fill="#db2777" font-weight="800">C</tspan>ore business logic/application functionality</text>
+        <text x="340" y="152">System utilities</text>
+        <rect x="160" y="170" width="360" height="46" rx="6" fill="#e4d8fd" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="198"><tspan fill="#db2777" font-weight="800">S</tspan>ystem support (OS, database etc.)</text>
+      </g>
+      <g stroke="#7c3aed" stroke-width="1.8" marker-end="url(#t01-ah2)">
+        <line x1="132" y1="16" x2="132" y2="206"/>
+        <line x1="548" y1="208" x2="548" y2="18"/>
+      </g>
+      <g font-size="10.5" font-weight="700" fill="#5b21b6">
+        <text x="122" y="100" text-anchor="end">requests go</text>
+        <text x="122" y="114" text-anchor="end">down, layer</text>
+        <text x="122" y="128" text-anchor="end">by layer</text>
+        <text x="558" y="100">each layer</text>
+        <text x="558" y="114">serves the</text>
+        <text x="558" y="128">layer above</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>A generic layered architecture.</b> Four stacked boxes; the bottom layer gives core services used by everything above it.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>A whole layer can be replaced as long as its interface stays the same.</li>
+    <li>Security features (e.g. authentication) can be added in each layer, which makes the system more dependable.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Clean separation is hard in practice: a top layer may need to skip layers and talk to a lower layer directly.</li>
+    <li>Performance can suffer, because a request is processed at every layer it passes through.</li>
+  </ul></div>
+</div>
+<div class="think">
+  <p>Getting a bonafide certificate. You talk only to the front office (<b>UI</b>), they check your ID card (<b>authentication</b>), the section clerk prepares it (<b>core logic</b>) using the records room (<b>system support</b>). Each level only deals with the one next to it.</p>
+</div>
+
+<!-- ===================== REPOSITORY ===================== -->
+<h2 id="t01-repo"><span><span class="ml">R</span>epository architecture</span> <span class="cnt">draw this</span></h2>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>All data is kept in a <span class="kw">central repository</span> that every component can read and write. Components do not talk to each other directly; they only use the repository.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">An IDE: editor, compiler, debugger and design tools all share one project repository.</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>When the system produces <span class="kw">large volumes of data</span> that must be stored for a long time; also in data-driven systems, where adding data to the repository triggers an action or tool.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 262" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t01-ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <g stroke="#7c3aed" stroke-width="1.6" marker-start="url(#t01-ah3)" marker-end="url(#t01-ah3)">
+        <line x1="280" y1="60" x2="280" y2="102"/>
+        <line x1="400" y1="60" x2="400" y2="102"/>
+        <line x1="280" y1="200" x2="280" y2="158"/>
+        <line x1="400" y1="200" x2="400" y2="158"/>
+        <line x1="164" y1="130" x2="233" y2="130"/>
+        <line x1="526" y1="73" x2="447" y2="113"/>
+        <line x1="526" y1="187" x2="447" y2="147"/>
+      </g>
+      <!-- the repository -->
+      <rect x="235" y="104" width="210" height="52" rx="8" fill="#f3eeff" stroke="#7c3aed" stroke-width="2.5"/>
+      <text x="340" y="127" text-anchor="middle" font-size="13" font-weight="800" fill="#5b21b6">Project repository</text>
+      <text x="340" y="144" text-anchor="middle" font-size="10" fill="#6b7385">(one shared store of all data)</text>
+      <!-- tools -->
+      <g font-size="11.5" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <rect x="228" y="16" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="280" y="34">UML</text><text x="280" y="49">editors</text>
+        <rect x="348" y="16" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="400" y="34">Code</text><text x="400" y="49">generators</text>
+        <rect x="58" y="109" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="110" y="127">Design</text><text x="110" y="142">translator</text>
+        <rect x="528" y="50" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="580" y="68">Java</text><text x="580" y="83">editor</text>
+        <rect x="528" y="168" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="580" y="186">Python</text><text x="580" y="201">editor</text>
+        <rect x="228" y="202" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="280" y="220">Design</text><text x="280" y="235">analyser</text>
+        <rect x="348" y="202" width="104" height="42" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="400" y="220">Report</text><text x="400" y="235">generator</text>
+      </g>
+      <text x="6" y="258" font-size="9" fill="#6b7385">every arrow goes to the repository: the tools never talk to each other directly</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Repository architecture for an IDE.</b> One central box, seven tools around it, two-way arrows only to the centre.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>Components are independent: they don't need to know that other components exist.</li>
+    <li>Changes made by one component reach all the others.</li>
+    <li>Data is managed consistently (e.g. backups done in one place).</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>The repository is a <b>single point of failure</b>: a problem there affects the whole system.</li>
+    <li>All communication goes through it, so it can become slow.</li>
+    <li>Distributing it across several machines is hard.</li>
+  </ul></div>
+</div>
+<div class="think">
+  <p>The class's shared Drive folder. Everyone uploads notes there and reads from there; nobody sends files to each other directly. If the folder is deleted, everyone loses everything: a single point of failure.</p>
+</div>
+
+<!-- ===================== CLIENT-SERVER ===================== -->
+<h2 id="t01-cs"><span><span class="ml">C</span>lient–server architecture</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 4 servers of the film library</span></div>
+  <div class="hook-sent"><b>C</b>ool <b>V</b>ideos, <b>P</b>retty <b>W</b>ebsites</div>
+  <div class="hook-map"><span><i>C</i>Catalogue server</span><span><i>V</i>Video server</span><span><i>P</i>Picture server</span><span><i>W</i>Web server</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>Functionality is split into <span class="kw">services</span>, each provided by a separate <b>server</b>. <b>Clients</b> use these services by sending requests over a network.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">A film and video library: clients ask a catalogue server, a video server, a picture server and a web server.</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>When data in a shared database has to be <span class="kw">accessed from many locations</span>; also when the load on the system varies, because servers can be copied (replicated).</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 252" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t01-ah4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <!-- links -->
+      <g stroke="#7c3aed" stroke-width="1.6" marker-start="url(#t01-ah4)" marker-end="url(#t01-ah4)">
+        <line x1="100" y1="44" x2="100" y2="76"/><line x1="260" y1="44" x2="260" y2="76"/><line x1="420" y1="44" x2="420" y2="76"/><line x1="580" y1="44" x2="580" y2="76"/>
+        <line x1="100" y1="110" x2="100" y2="142"/><line x1="260" y1="110" x2="260" y2="142"/><line x1="420" y1="110" x2="420" y2="142"/><line x1="580" y1="110" x2="580" y2="142"/>
+      </g>
+      <!-- clients -->
+      <g font-size="12" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <rect x="45" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="100" y="30">Client 1</text>
+        <rect x="205" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="260" y="30">Client 2</text>
+        <rect x="365" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="420" y="30">Client 3</text>
+        <rect x="525" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="580" y="30">Client 4</text>
+      </g>
+      <!-- network -->
+      <rect x="30" y="78" width="620" height="30" rx="6" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.8"/>
+      <text x="340" y="98" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">Internet</text>
+      <!-- servers: top = service, bottom = its data -->
+      <g>
+        <rect x="34" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M34 176 H166 V214 A16 16 0 0 1 150 230 H50 A16 16 0 0 1 34 214 Z" fill="#fff"/>
+        <rect x="194" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M194 176 H326 V214 A16 16 0 0 1 310 230 H210 A16 16 0 0 1 194 214 Z" fill="#fff"/>
+        <rect x="354" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M354 176 H486 V214 A16 16 0 0 1 470 230 H370 A16 16 0 0 1 354 214 Z" fill="#fff"/>
+        <rect x="514" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M514 176 H646 V214 A16 16 0 0 1 630 230 H530 A16 16 0 0 1 514 214 Z" fill="#fff"/>
+      </g>
+      <g stroke="#7c3aed" stroke-width="1.2">
+        <line x1="34" y1="176" x2="166" y2="176"/><line x1="194" y1="176" x2="326" y2="176"/><line x1="354" y1="176" x2="486" y2="176"/><line x1="514" y1="176" x2="646" y2="176"/>
+      </g>
+      <g fill="none" stroke="#7c3aed" stroke-width="1.8">
+        <rect x="34" y="144" width="132" height="86" rx="16"/><rect x="194" y="144" width="132" height="86" rx="16"/><rect x="354" y="144" width="132" height="86" rx="16"/><rect x="514" y="144" width="132" height="86" rx="16"/>
+      </g>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <text x="100" y="165"><tspan fill="#db2777" font-weight="800">C</tspan>atalogue server</text>
+        <text x="260" y="165"><tspan fill="#db2777" font-weight="800">V</tspan>ideo server</text>
+        <text x="420" y="165"><tspan fill="#db2777" font-weight="800">P</tspan>icture server</text>
+        <text x="580" y="165"><tspan fill="#db2777" font-weight="800">W</tspan>eb server</text>
+      </g>
+      <g font-size="11" text-anchor="middle" fill="#3a4152">
+        <text x="100" y="199">Library</text><text x="100" y="214">catalogue</text>
+        <text x="260" y="207">Film store</text>
+        <text x="420" y="207">Photo store</text>
+        <text x="580" y="199">Film and</text><text x="580" y="214">photo info.</text>
+      </g>
+      <text x="6" y="248" font-size="9" fill="#6b7385">top = clients · middle = network · bottom = servers (top half: the service, bottom half: the data it keeps)</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Client–server architecture for a film library.</b> Four clients, the Internet, four servers, two-way arrows.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>Servers can be spread across a network.</li>
+    <li>General services (e.g. printing) are available to all clients and need not be built into each one.</li>
+    <li>Easy to add new servers or upgrade existing ones.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Each service is a <b>single point of failure</b> (a server crash or a denial-of-service attack stops it).</li>
+    <li>Performance depends on the network as well as the system, so it is hard to predict.</li>
+    <li>Servers may be owned by different organisations, so management can be hard.</li>
+  </ul></div>
+</div>
+<div class="think">
+  <p>A food delivery app. Your phone (<b>client</b>) sends requests over the internet to separate <b>servers</b> for menus, payments and order tracking. If the payment server is down, you can still browse menus, but you cannot pay.</p>
+</div>
+<p class="small">Don't confuse it with Repository: there, tools share <b>one data store</b> and never talk to each other; here, clients send <b>requests to separate servers</b> over a network.</p>
+
+<!-- ===================== PIPE AND FILTER ===================== -->
+<h2 id="t01-pf"><span><span class="ml">P</span>ipe and filter architecture</span> <span class="cnt">draw this</span></h2>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>Data flows through a <span class="kw">chain of transformations (filters)</span>. Each filter takes input, transforms it, and passes its output to the next filter through a <b>pipe</b>. The name comes from Unix, where processes are linked by pipes.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">Invoice processing: Read issued invoices → Identify payments → Issue receipts / Find payments due → Issue payment reminders. Also a Unix command: <code>cat names.txt | sort | uniq</code> (each command is a filter, each <code>|</code> is a pipe).</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td><span class="kw">Data-processing</span> applications (batch or transaction-based), where inputs are processed in separate stages to produce related outputs.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 196" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t01-ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <!-- legend -->
+      <g font-size="10" fill="#3a4152">
+        <rect x="14" y="10" width="28" height="15" rx="7.5" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.5"/><text x="50" y="21">filter: does one transformation</text>
+        <rect x="14" y="32" width="28" height="15" rx="2" fill="#fff" stroke="#5b21b6" stroke-width="1.3"/><text x="50" y="43">data going in or out</text>
+        <line x1="14" y1="61" x2="40" y2="61" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#t01-ah5)"/><text x="50" y="65">pipe: passes the data on</text>
+      </g>
+      <!-- pipes -->
+      <g stroke="#7c3aed" stroke-width="1.8" fill="none" marker-end="url(#t01-ah5)">
+        <line x1="79" y1="152" x2="79" y2="122"/>
+        <line x1="138" y1="98" x2="170" y2="98"/>
+        <line x1="227" y1="152" x2="227" y2="122"/>
+        <path d="M282 98 H300 V36 H320"/>
+        <path d="M300 98 V150 H320"/>
+        <line x1="432" y1="36" x2="468" y2="36"/>
+        <line x1="432" y1="150" x2="460" y2="150"/>
+        <line x1="578" y1="150" x2="596" y2="150"/>
+      </g>
+      <!-- filters -->
+      <g font-size="11.5" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <rect x="20" y="76" width="118" height="44" rx="20" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="79" y="94">Read issued</text><text x="79" y="109">invoices</text>
+        <rect x="172" y="76" width="110" height="44" rx="20" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="227" y="94">Identify</text><text x="227" y="109">payments</text>
+        <rect x="322" y="14" width="110" height="44" rx="20" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="377" y="32">Issue</text><text x="377" y="47">receipts</text>
+        <rect x="322" y="128" width="110" height="44" rx="20" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="377" y="146">Find</text><text x="377" y="161">payments due</text>
+        <rect x="462" y="128" width="116" height="44" rx="20" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="520" y="146">Issue payment</text><text x="520" y="161">reminder</text>
+      </g>
+      <!-- data -->
+      <g font-size="11.5" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <rect x="29" y="152" width="100" height="34" rx="2" fill="#fff" stroke="#5b21b6" stroke-width="1.5"/><text x="79" y="173">Invoices</text>
+        <rect x="177" y="152" width="100" height="34" rx="2" fill="#fff" stroke="#5b21b6" stroke-width="1.5"/><text x="227" y="173">Payments</text>
+        <rect x="470" y="19" width="100" height="34" rx="2" fill="#fff" stroke="#5b21b6" stroke-width="1.5"/><text x="520" y="40">Receipts</text>
+        <rect x="598" y="133" width="76" height="34" rx="2" fill="#fff" stroke="#5b21b6" stroke-width="1.5"/><text x="636" y="154">Reminders</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Pipe and filter: invoice processing.</b> Rounded boxes are filters, square boxes are data, arrows are pipes.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>Easy to understand, and filters can be reused.</li>
+    <li>The workflow style fits many business processes well.</li>
+    <li>Easy to extend by adding new filters.</li>
+    <li>Filters can run in sequence or in parallel.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Every filter must agree on a data format, so data has to be parsed and unparsed at each step (overhead).</li>
+    <li>Not suited to interactive systems: it is built for a stream of data, not for back-and-forth with a user.</li>
+  </ul></div>
+</div>
+<div class="think">
+  <p>The dosa counter in the canteen. One person spreads the batter, the next adds the masala, the next folds and plates it. Each station does one job and passes the dosa on.</p>
+</div>
+
+<!-- ===================== COMPARE ===================== -->
+<h2 id="t01-compare">All five side by side <span class="cnt">revise from this</span></h2>
+<table>
+  <thead><tr><th style="width:13%">Pattern</th><th style="width:19%">Idea</th><th style="width:18%">Use when</th><th style="width:17%">+</th><th style="width:18%">−</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">M</span>VC</td><td>Separate data (model), display (view) and input (controller).</td><td>Many views of the same data; future views unknown.</td><td class="g">Data and views change independently; many views.</td><td class="r">Extra code for simple apps.</td><td class="a">Web app: database, HTML pages, request handlers.</td></tr>
+    <tr><td class="rh"><span class="ml">L</span>ayered</td><td>Stack of layers; each serves the layer above.</td><td>Building on existing systems; one team per layer; multi-level security.</td><td class="g">Replace a layer if its interface stays; security in each layer.</td><td class="r">Hard to separate cleanly; slow (many layers).</td><td class="a">University system.</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>epository</td><td>All components share one central data store; never talk directly.</td><td>Large volumes of long-lived data; data-driven tools.</td><td class="g">Independent components; changes reach all; one backup.</td><td class="r">Single point of failure; bottleneck; hard to distribute.</td><td class="a">IDE project repository.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>lient–server</td><td>Services on separate servers; clients request over a network.</td><td>Shared data used from many places; varying load.</td><td class="g">Servers spread out; shared services; easy to add servers.</td><td class="r">Each server a single point of failure; network-dependent; many owners.</td><td class="a">Film and video library.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>ipe and filter</td><td>Data flows through a chain of filters, each transforms it.</td><td>Batch data processing in stages.</td><td class="g">Easy to understand and reuse; fits business processes; sequential or parallel.</td><td class="r">Agreed data format, parse/unparse overhead; not interactive.</td><td class="a">Invoice processing.</td></tr>
+  </tbody>
+</table>
+
+<div class="keep"><h3>Which pattern? Quick pick</h3>
+<table>
+  <thead><tr><th>If the question describes…</th><th style="width:22%">Pick</th></tr></thead>
+  <tbody>
+    <tr><td>The same data shown in many ways (a table and a chart), or the screens are likely to change later</td><td class="rh"><span class="ml">M</span>VC</td></tr>
+    <tr><td>New features built on top of an existing system; separate teams for UI, logic and database; multi-level security</td><td class="rh"><span class="ml">L</span>ayered</td></tr>
+    <tr><td>IDE tools (editor, compiler, debugger, design tools) sharing one project's data; lots of data kept for a long time</td><td class="rh"><span class="ml">R</span>epository</td></tr>
+    <tr><td>Shared data used from many locations over the internet; load that goes up and down</td><td class="rh"><span class="ml">C</span>lient–server</td></tr>
+    <tr><td>Batch or invoice processing in stages; a compiler (lexical analysis → syntax analysis → semantic analysis → code generation)</td><td class="rh"><span class="ml">P</span>ipe and filter</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Pattern 1: description + diagram<em>1.5</em></span><span class="ar">→</span><span>Pattern 2: description + diagram<em>1.5</em></span><span class="ar">→</span><span>1 advantage + 1 disadvantage each<em>1</em></span></div>
+  <p><b>If it is 10 marks:</b> give all six parts (Nice Dogs Eat When Allowed Daily) plus the diagram for each pattern asked; if it says "all", cover all five briefly and finish with the comparison table.</p>
+</div>
+
+<div class="trap">
+  <p>Don't mix up <b>architectural</b> and <b>design</b> patterns. An architectural pattern organises the <b>whole system</b> (MVC, layers, repository, client–server, pipe and filter). A design pattern (Observer, Façade…) solves a <b>smaller object-oriented design problem</b> inside it. If asked for an architectural pattern, don't write Observer.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define an architectural pattern and name the five patterns.</li>
+    <li>In MVC, which part takes user input? What is the arrow from Model to View called?</li>
+    <li>Name the four layers of the generic layered architecture, top to bottom.</li>
+    <li>Give two disadvantages of the repository pattern.</li>
+    <li>Which pattern suits invoice processing, and why is it poor for interactive systems?</li>
+  </ol>
+  <div class="ans">1) A tried-and-tested description of good system organisation, reused instead of designing from scratch; MVC, Layered, Repository, Client–server, Pipe and filter. 2) The Controller; change notification. 3) User interface; UI management + authentication/authorisation; core business logic/application functionality + system utilities; system support (OS, database). 4) Single point of failure; all communication goes through it so it can be slow; hard to distribute (any two). 5) Pipe and filter; it processes a stream of data in stages, not back-and-forth with a user.</div>
+</div>
+</section>
