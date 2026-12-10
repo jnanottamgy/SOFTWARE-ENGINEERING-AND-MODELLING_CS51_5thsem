@@ -1,0 +1,182 @@
+<section class="topic u5" id="t07">
+<header class="th">
+  <div class="th-num">7</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 5</span><span class="p3">★★★ Must do</span><span>Sommerville Ch 22</span><span>⏱ 25 min</span></div>
+    <h1>Risk management</h1>
+    <div class="th-q"><b>Asked as:</b> What is risk management? Explain the risk management process with a diagram. Classify risks with examples.</div>
+  </div>
+</header>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 4 stages of the process, in order</span></div>
+  <div class="hook-sent"><b>I</b> <b>A</b>lways <b>P</b>lan <b>M</b>eticulously</div>
+  <div class="hook-map"><span><i>I</i>Risk identification</span><span><i>A</i>Risk analysis</span><span><i>P</i>Risk planning</span><span><i>M</i>Risk monitoring</span></div>
+</div>
+
+<div class="def">
+  <p>Risk management is about <b>identifying risks</b> that may affect the project schedule or the quality of the software, and <b>planning to minimise their effects</b>. A <b>risk</b> is something that might go wrong.</p>
+</div>
+
+<div class="think">
+  <p>Planning a class trip. You <b>list</b> what could go wrong (bus breaks down, rain), <b>judge</b> how likely and how bad each one is, <b>plan</b> a backup (a spare bus number, umbrellas), and keep <b>checking</b> the weather until the day. Those are the four stages.</p>
+</div>
+
+<h2 id="t07-process">The risk management process <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 190" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t07-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4338ca"/></marker>
+      </defs>
+      <!-- feedback loop -->
+      <path d="M660 62 H672 V16 H245 V36" fill="none" stroke="#4338ca" stroke-width="1.8" marker-end="url(#t07-ah)"/>
+      <text x="458" y="11" font-size="10" fill="#4338ca" font-weight="700" text-anchor="middle">keep reviewing: back to analysis</text>
+      <!-- stages -->
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#312e81">
+        <rect x="10" y="40" width="140" height="44" rx="22" fill="#eef0ff" stroke="#4338ca" stroke-width="2"/>
+        <text x="80" y="56" font-size="8.5" font-weight="800" letter-spacing="1.5" fill="#6366f1">RISK</text><text x="80" y="72"><tspan fill="#db2777" font-weight="800">I</tspan>dentification</text>
+        <rect x="180" y="40" width="140" height="44" rx="22" fill="#eef0ff" stroke="#4338ca" stroke-width="2"/>
+        <text x="250" y="56" font-size="8.5" font-weight="800" letter-spacing="1.5" fill="#6366f1">RISK</text><text x="250" y="72"><tspan fill="#db2777" font-weight="800">A</tspan>nalysis</text>
+        <rect x="350" y="40" width="140" height="44" rx="22" fill="#eef0ff" stroke="#4338ca" stroke-width="2"/>
+        <text x="420" y="56" font-size="8.5" font-weight="800" letter-spacing="1.5" fill="#6366f1">RISK</text><text x="420" y="72"><tspan fill="#db2777" font-weight="800">P</tspan>lanning</text>
+        <rect x="520" y="40" width="140" height="44" rx="22" fill="#eef0ff" stroke="#4338ca" stroke-width="2"/>
+        <text x="590" y="56" font-size="8.5" font-weight="800" letter-spacing="1.5" fill="#6366f1">RISK</text><text x="590" y="72"><tspan fill="#db2777" font-weight="800">M</tspan>onitoring</text>
+      </g>
+      <g stroke="#4338ca" stroke-width="1.8" marker-end="url(#t07-ah)">
+        <line x1="150" y1="62" x2="178" y2="62"/><line x1="320" y1="62" x2="348" y2="62"/><line x1="490" y1="62" x2="518" y2="62"/>
+        <line x1="80" y1="84" x2="80" y2="122"/><line x1="250" y1="84" x2="250" y2="122"/><line x1="420" y1="84" x2="420" y2="122"/><line x1="590" y1="84" x2="590" y2="122"/>
+      </g>
+      <!-- outputs -->
+      <g font-size="11" text-anchor="middle" fill="#1b1f2a">
+        <rect x="14" y="124" width="132" height="50" rx="6" fill="#fff" stroke="#a5b4fc" stroke-width="1.5"/>
+        <text x="80" y="145">List of potential</text><text x="80" y="160">risks</text>
+        <rect x="184" y="124" width="132" height="50" rx="6" fill="#fff" stroke="#a5b4fc" stroke-width="1.5"/>
+        <text x="250" y="145">Prioritised risk</text><text x="250" y="160">list</text>
+        <rect x="354" y="124" width="132" height="50" rx="6" fill="#fff" stroke="#a5b4fc" stroke-width="1.5"/>
+        <text x="420" y="145">Avoidance and</text><text x="420" y="160">contingency plans</text>
+        <rect x="524" y="124" width="132" height="50" rx="6" fill="#fff" stroke="#a5b4fc" stroke-width="1.5"/>
+        <text x="590" y="145">Risk</text><text x="590" y="160">assessment</text>
+      </g>
+      <text x="6" y="186" font-size="9" fill="#6b7385">top row = stage · bottom row = what each stage produces</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The risk management process.</b> Four stages, each with its output, and a loop from monitoring back to analysis.</figcaption>
+</figure>
+
+<ol class="steps">
+  <li><b><span class="ml">I</span>dentification:</b> list the possible risks. <i>Output: a list of potential risks.</i></li>
+  <li><b><span class="ml">A</span>nalysis:</b> judge each risk's <span class="kw">probability</span> and <span class="kw">effect</span>. <i>Output: a prioritised risk list.</i></li>
+  <li><b><span class="ml">P</span>lanning:</b> make a plan to avoid each key risk or reduce its effect. <i>Output: avoidance and contingency plans.</i></li>
+  <li><b><span class="ml">M</span>onitoring:</b> keep checking whether each risk's probability or effect has changed, and discuss key risks at management meetings. <i>Output: risk assessment.</i></li>
+</ol>
+
+<h2 id="t07-types">Three kinds of risk <span class="cnt">by what they hit</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">risk types</span></div>
+  <div class="hook-sent"><b>P</b>lease <b>P</b>ass the <b>B</b>iryani</div>
+  <div class="hook-map"><span><i>P</i>Project risks</span><span><i>P</i>Product risks</span><span><i>B</i>Business risks</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:21%">Type</th><th style="width:37%">What it affects</th><th>Example to quote</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Project risk</td><td>The <span class="kw">schedule or resources</span> of the project</td><td class="a">Experienced staff leave the project before it is finished.</td></tr>
+    <tr><td class="rh">Product risk</td><td>The <span class="kw">quality or performance</span> of the software being built</td><td class="a">A component bought from outside does not work as expected.</td></tr>
+    <tr><td class="rh">Business risk</td><td>The <span class="kw">organisation</span> developing or buying the software</td><td class="a">A competitor releases a similar product first.</td></tr>
+  </tbody>
+</table>
+<p class="small">One risk can be more than one type. Example: <b>requirements change</b> is both a project risk (delay) and a product risk (design rework).</p>
+
+<h3>Stage 1 · Identification: where risks come from</h3>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">6 sources of risk</span></div>
+  <div class="hook-sent"><b>T</b>iny <b>P</b>uppies <b>O</b>ften <b>R</b>un <b>E</b>very <b>T</b>ime</div>
+  <div class="hook-map"><span><i>T</i>Technology</span><span><i>P</i>People</span><span><i>O</i>Organisational</span><span><i>R</i>Requirements</span><span><i>E</i>Estimation</span><span><i>T</i>Tools</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:21%">Source</th><th>Example risk</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">T</span>echnology</td><td>The database cannot handle as many transactions per second as expected.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>eople</td><td>Key staff are ill at a critical time, or people with the right skills cannot be hired.</td></tr>
+    <tr><td class="rh"><span class="ml">O</span>rganisational</td><td>The company is restructured, or money problems force budget cuts.</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>equirements</td><td>Changes to requirements need major design rework.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>stimation</td><td>The time needed to build the software is underestimated.</td></tr>
+    <tr><td class="rh"><span class="ml">T</span>ools</td><td>Code generated by a tool is inefficient, or the tools don't work together.</td></tr>
+  </tbody>
+</table>
+
+<div class="keep"><h3>Stage 2 · Analysis: how likely, how bad</h3>
+<div class="cols-2">
+  <div>
+    <h4>Probability (5 levels)</h4>
+    <table>
+      <tbody>
+        <tr><td class="rh">Very low</td><td>below 10%</td></tr>
+        <tr><td class="rh">Low</td><td>10–25%</td></tr>
+        <tr><td class="rh">Moderate</td><td>25–50%</td></tr>
+        <tr><td class="rh">High</td><td>50–75%</td></tr>
+        <tr><td class="rh">Very high</td><td>above 75%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <h4>Effect (4 levels)</h4>
+    <table>
+      <tbody>
+        <tr><td class="rh"><span class="ml">C</span>atastrophic</td><td class="r">threatens the survival of the project</td></tr>
+        <tr><td class="rh"><span class="ml">S</span>erious</td><td class="r">causes major delays</td></tr>
+        <tr><td class="rh"><span class="ml">T</span>olerable</td><td>delays within the allowed slack</td></tr>
+        <tr><td class="rh"><span class="ml">I</span>nsignificant</td><td class="g">almost no effect</td></tr>
+      </tbody>
+    </table>
+    <div class="hook sm" style="margin-top:4pt">
+      <div class="hook-sent"><b>C</b>ats <b>S</b>it <b>T</b>hen <b>I</b>gnore</div>
+      <div class="hook-note">effects, from worst to mildest</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Stage 3 · Planning: three strategies</h3>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">risk strategies</span></div>
+  <div class="hook-sent">Every risk needs an <b>AMC</b> (Annual Maintenance Contract)</div>
+  <div class="hook-map"><span><i>A</i>Avoidance</span><span><i>M</i>Minimisation</span><span><i>C</i>Contingency plans</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:21%">Strategy</th><th style="width:37%">Meaning</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">A</span>voidance</td><td>Make the risk <span class="kw">less likely</span> to happen.</td><td class="a">Replace a possibly faulty component with a bought-in one of known reliability.</td></tr>
+    <tr><td class="rh"><span class="ml">M</span>inimisation</td><td>Make its <span class="kw">impact smaller</span> if it happens.</td><td class="a">Reorganise the team so work overlaps and others can cover for a sick member.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>ontingency</td><td>Be <span class="kw">ready with a plan</span> for when it happens.</td><td class="a">If the company has money trouble, show senior management how important the project is, and how cutting its budget would delay it.</td></tr>
+  </tbody>
+</table>
+
+<h3>Stage 4 · Monitoring: warning signs to watch</h3>
+<p>Monitoring is done <b>regularly</b>. Each key risk is discussed at management progress meetings. Look for warning signs such as:</p>
+<ul style="columns:2;column-gap:14pt">
+  <li><b>People:</b> poor staff morale, poor relationships, high staff turnover.</li>
+  <li><b>Technology:</b> late delivery of hardware or support software, many reported technology problems.</li>
+  <li><b>Requirements:</b> many requests for requirements changes, customer complaints.</li>
+  <li><b>Estimation:</b> failure to meet the agreed schedule, failure to clear reported defects.</li>
+</ul>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Process diagram<em>1.5</em></span><span class="ar">→</span><span>4 stages, 1 line each<em>2</em></span><span class="ar">→</span><span>3 risk types + example<em>0.5</em></span></div>
+  <p><b>If it is 10 marks:</b> also add the risk types table, the 6 sources (T-P-O-R-E-T) with one example each, the probability and effect scales, and AMC with an example each.</p>
+</div>
+
+<div class="trap">
+  <p>Don't mix up the two lists. <b>Project, product, business</b> (Please Pass the Biryani) say <i>what the risk hits</i>. <b>Technology, people, organisational, requirements, estimation, tools</b> (Tiny Puppies…) say <i>where the risk comes from</i>. If the question says "classify risks", give the first list.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 4 stages in order and the output of each.</li>
+    <li>"Experienced staff leave": project, product or business risk?</li>
+    <li>What are the three risk-planning strategies? Give one example of minimisation.</li>
+    <li>Name the 4 effect levels from worst to mildest.</li>
+  </ol>
+  <div class="ans">1) Identification → list of risks; Analysis → prioritised list; Planning → avoidance and contingency plans; Monitoring → risk assessment. 2) Project risk. 3) Avoidance, minimisation, contingency; reorganise the team so others can cover for a sick member. 4) Catastrophic, serious, tolerable, insignificant.</div>
+</div>
+</section>
