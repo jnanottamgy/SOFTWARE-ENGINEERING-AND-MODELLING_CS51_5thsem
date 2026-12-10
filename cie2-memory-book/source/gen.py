@@ -295,14 +295,6 @@ def front(present):
     </div>
   </div>
 
-  <div class="write" data-title="✎  Exam hall routine" style="margin-top:10pt">
-    <ol style="margin:0 0 2pt">
-      <li>Read the whole paper first (2 min). Pick the questions whose hooks you remember best.</li>
-      <li>Before writing an answer, jot the hook letters in the margin (for example <b>I A P M</b>). That is your checklist of points.</li>
-      <li>Write the definition, draw the diagram in pencil, then one short paragraph per hook letter. End with an example.</li>
-      <li>Keep 5 minutes at the end to label diagrams and underline keywords.</li>
-    </ol>
-  </div>
 </section>
 
 <section class="front u5 pagebreak" id="front-contents">
@@ -312,6 +304,14 @@ def front(present):
   <div class="note" style="margin-top:12pt" data-title="Portion"><p><b>CIE-2 covers</b> Unit 3 from architectural patterns, Unit 4, and Unit 5 (project
   management and planning). Software quality is in Unit 5 of the syllabus but outside the CIE-2 portion, so it is kept short and greyed out.
   Priorities follow the "last-minute priority" in your answer sheet (most repeated in past papers).</p></div>
+  <div class="write" data-title="✎  Exam hall routine" style="margin-top:10pt">
+    <ol style="margin:0 0 2pt">
+      <li>Read the whole paper first (2 min). Pick the questions whose hooks you remember best.</li>
+      <li>Before writing an answer, jot the hook letters in the margin (for example <b>I A P M</b>). That is your checklist of points.</li>
+      <li>Write the definition, draw the diagram in pencil, then one short paragraph per hook letter. End with an example.</li>
+      <li>Keep 5 minutes at the end to label diagrams and underline keywords.</li>
+    </ol>
+  </div>
 </section>
 
 {memory_map(present)}
