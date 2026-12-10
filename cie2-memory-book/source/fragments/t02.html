@@ -1,0 +1,242 @@
+<section class="topic u3" id="t02">
+<header class="th">
+  <div class="th-num">2</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="p2">★★ High</span><span>Sommerville Ch 7</span><span>⏱ 20 min</span></div>
+    <h1>Design patterns</h1>
+    <div class="th-q"><b>Asked as:</b> What is a design pattern? Explain its four elements. Explain the Observer pattern.</div>
+  </div>
+</header>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 4 essential elements of every pattern</span></div>
+  <div class="hook-sent"><b>N</b>ever <b>P</b>ut <b>S</b>alt in <b>C</b>offee</div>
+  <div class="hook-map"><span><i>N</i>Name</span><span><i>P</i>Problem description</span><span><i>S</i>Solution description</span><span><i>C</i>Consequences</span></div>
+</div>
+
+<div class="def">
+  <p>A design pattern is a <b>general, reusable solution to a common problem</b> in object-oriented design. It is <b>not finished code</b>; it is a <b>description of a solution</b> (usually a set of interacting classes and objects) that can be adapted to many situations. The idea became popular through the <b>"Gang of Four" (GoF)</b> book, which described <b>23 patterns</b>.</p>
+</div>
+<p class="small">Gang of Four = the four authors <b>Gamma, Helm, Johnson and Vlissides</b>. A pattern lets you reuse the <i>experience</i> of good designers, not their code.</p>
+
+<div class="think">
+  <p>A recipe in your mother's notebook. It is not the food (the code); it is a tried method you adapt to whatever is in the hostel kitchen. Every recipe has a <b>name</b>, says <b>when</b> to make it, gives the <b>steps</b>, and warns what happens (very spicy, takes 2 hours). Those are the four elements.</p>
+</div>
+
+<h2 id="t02-elements">The four essential elements <span class="cnt">learn in order</span></h2>
+<ol class="steps">
+  <li><b><span class="ml">N</span>ame:</b> a <span class="kw">meaningful name</span> so designers can refer to the pattern easily. Saying "use Observer here" is enough for the whole team to understand.</li>
+  <li><b><span class="ml">P</span>roblem description:</b> explains <span class="kw">when the pattern can be applied</span> (the situation or problem).</li>
+  <li><b><span class="ml">S</span>olution description:</b> the parts of the design (classes, objects), their <b>relationships and responsibilities</b>. It is a <span class="kw">template, not a concrete design</span>, and is often drawn as a UML diagram.</li>
+  <li><b><span class="ml">C</span>onsequences:</b> the <span class="kw">results and trade-offs</span> of using the pattern, so designers can judge if it suits their situation.</li>
+</ol>
+
+<h2 id="t02-observer">Example: the Observer pattern <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">how Observer works</span></div>
+  <div class="hook-sent"><b>S</b>ubject <b>S</b>houts, <b>O</b>bservers <b>U</b>pdate</div>
+  <div class="hook-map"><span><i>S</i>Subject holds the data</span><span><i>S</i>Shouts: calls notify()</span><span><i>O</i>Observers: the displays</span><span><i>U</i>Each calls update()</span></div>
+</div>
+
+<div class="think">
+  <p>A YouTube channel and its subscribers. The channel (<b>Subject</b>) doesn't know what each subscriber does with the video. When a new video goes up, it <b>notifies</b> everyone, and each subscriber (<b>Observer</b>) opens the app and <b>updates</b> their own feed. New subscribers can join any time.</p>
+</div>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 222" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t02-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <!-- pie-chart display -->
+      <rect x="40" y="8" width="140" height="112" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <g stroke="#5b21b6" stroke-width="1.2">
+        <path d="M110 64 L110 20 A44 44 0 0 1 135.86 99.6 Z" fill="#7c3aed"/>
+        <path d="M110 64 L135.86 99.6 A44 44 0 0 1 74.4 89.86 Z" fill="#a78bfa"/>
+        <path d="M110 64 L74.4 89.86 A44 44 0 0 1 68.15 50.4 Z" fill="#fff"/>
+        <path d="M110 64 L68.15 50.4 A44 44 0 0 1 110 20 Z" fill="#d8c8fb"/>
+      </g>
+      <g font-size="11" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <text x="136" y="59" fill="#fff">A</text><text x="106" y="96">B</text><text x="83" y="72">C</text><text x="94" y="45">D</text>
+      </g>
+      <!-- bar-chart display -->
+      <rect x="480" y="8" width="140" height="112" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <g fill="#a78bfa" stroke="#5b21b6" stroke-width="1">
+        <rect x="514" y="40" width="22" height="64"/><rect x="538" y="64" width="22" height="40"/>
+        <rect x="562" y="80" width="22" height="24"/><rect x="586" y="72" width="22" height="32"/>
+      </g>
+      <path d="M510 20 V104 H614" fill="none" stroke="#334155" stroke-width="1.3"/>
+      <g font-size="10" fill="#334155" text-anchor="end"><text x="506" y="27">50</text><text x="506" y="67">25</text><text x="506" y="107">0</text></g>
+      <g font-size="11" font-weight="700" text-anchor="middle" fill="#5b21b6"><text x="525" y="99">A</text><text x="549" y="99">B</text><text x="573" y="99">C</text><text x="597" y="99">D</text></g>
+      <!-- middle note -->
+      <g font-size="10.5" text-anchor="middle" fill="#6b7385">
+        <text x="330" y="40">Same data, two displays.</text>
+        <text x="330" y="58">If A changes from 40 to 50, the Subject</text>
+        <text x="330" y="73">calls notify(); both observers call</text>
+        <text x="330" y="88">update() and redraw their chart.</text>
+      </g>
+      <!-- observers -->
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <rect x="40" y="150" width="140" height="46" rx="4" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="110" y="171"><tspan fill="#db2777" font-weight="800">O</tspan>bserver 1</text>
+        <text x="110" y="187" font-size="10" font-weight="400" fill="#334155">draws the pie chart</text>
+        <rect x="480" y="150" width="140" height="46" rx="4" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="550" y="171"><tspan fill="#db2777" font-weight="800">O</tspan>bserver 2</text>
+        <text x="550" y="187" font-size="10" font-weight="400" fill="#334155">draws the bar chart</text>
+      </g>
+      <!-- subject -->
+      <rect x="250" y="132" width="160" height="82" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <path d="M252 132 H408 a2 2 0 0 1 2 2 V156 H250 V134 a2 2 0 0 1 2 -2 z" fill="#d8c8fb"/>
+      <line x1="250" y1="156" x2="410" y2="156" stroke="#7c3aed" stroke-width="1.5"/>
+      <text x="330" y="149" font-size="12.5" font-weight="800" text-anchor="middle" fill="#5b21b6"><tspan fill="#db2777">S</tspan>ubject</text>
+      <g font-size="12" fill="#1b1f2a">
+        <text x="282" y="178">A: 40</text><text x="342" y="178">B: 25</text>
+        <text x="282" y="200">C: 15</text><text x="342" y="200">D: 20</text>
+      </g>
+      <!-- arrows -->
+      <g stroke="#7c3aed" stroke-width="1.8" marker-end="url(#t02-ah)">
+        <line x1="250" y1="173" x2="183" y2="173"/><line x1="410" y1="173" x2="477" y2="173"/>
+        <line x1="110" y1="150" x2="110" y2="123"/><line x1="550" y1="150" x2="550" y2="123"/>
+      </g>
+      <g font-size="10" font-weight="700" fill="#7c3aed">
+        <text x="216" y="166" text-anchor="middle">notify()</text><text x="444" y="166" text-anchor="middle">notify()</text>
+        <text x="116" y="140"><tspan fill="#db2777" font-weight="800">u</tspan>pdate()</text><text x="556" y="140"><tspan fill="#db2777" font-weight="800">u</tspan>pdate()</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Multiple displays using Observer.</b> One Subject holds the data (A, B, C, D); a pie chart and a bar chart both observe it.</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:18%">Element</th><th>Observer pattern (consequences in the green and red boxes below)</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">N</span>ame</td><td><b>Observer</b></td></tr>
+    <tr><td class="rh"><span class="ml">P</span>roblem</td><td>The <span class="kw">same data must be shown in several ways</span> (e.g. a table and a bar chart), and every display must update when the data changes.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>olution</td><td>A <b>Subject</b> object holds the data and keeps a list of <b>Observer</b> objects. When the data changes, the Subject calls <code>notify()</code>, and each Observer calls <code>update()</code> to refresh its display.</td></tr>
+  </tbody>
+</table>
+
+<div class="pc">
+  <div class="adv" data-title="✓  C · Consequences: good">
+    <ul>
+      <li>Subject and observers are <b>loosely linked</b>: the Subject only knows that observers exist.</li>
+      <li><b>New displays can be added easily</b> without changing the Subject.</li>
+    </ul>
+  </div>
+  <div class="dis" data-title="✗  C · Consequences: bad">
+    <ul>
+      <li><b>Optimisations for performance are hard</b>, because the Subject doesn't know what each observer does.</li>
+      <li>A small change can trigger <b>many unnecessary updates</b>.</li>
+    </ul>
+  </div>
+</div>
+
+<h3 id="t02-uml">The UML class model of Observer</h3>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 228" width="660" xmlns="http://www.w3.org/2000/svg">
+      <!-- Subject (abstract) -->
+      <g stroke="#7c3aed" stroke-width="1.8">
+        <rect x="10" y="10" width="160" height="84" fill="#fff"/>
+        <rect x="10" y="10" width="160" height="22" fill="#f3eeff"/>
+        <rect x="370" y="10" width="140" height="56" fill="#fff"/>
+        <rect x="370" y="10" width="140" height="22" fill="#f3eeff"/>
+        <rect x="10" y="140" width="160" height="78" fill="#fff"/>
+        <rect x="10" y="140" width="160" height="22" fill="#f3eeff"/>
+        <line x1="10" y1="190" x2="170" y2="190"/>
+        <rect x="370" y="140" width="140" height="78" fill="#fff"/>
+        <rect x="370" y="140" width="140" height="22" fill="#f3eeff"/>
+        <line x1="370" y1="190" x2="510" y2="190"/>
+      </g>
+      <g font-size="12" font-weight="800" text-anchor="middle" fill="#5b21b6">
+        <text x="90" y="26" font-style="italic"><tspan fill="#db2777">S</tspan>ubject</text>
+        <text x="440" y="26" font-style="italic"><tspan fill="#db2777">O</tspan>bserver</text>
+        <text x="90" y="156">ConcreteSubject</text>
+        <text x="440" y="156">ConcreteObserver</text>
+      </g>
+      <g font-size="11" fill="#1b1f2a">
+        <text x="20" y="50" font-style="italic">Attach (Observer)</text>
+        <text x="20" y="66" font-style="italic">Detach (Observer)</text>
+        <text x="20" y="82" font-style="italic">Notify ()</text>
+        <text x="380" y="52" font-style="italic"><tspan fill="#db2777" font-weight="800">U</tspan>pdate ()</text>
+        <text x="20" y="180">GetState ()</text>
+        <text x="20" y="208">subjectState</text>
+        <text x="380" y="180"><tspan fill="#db2777" font-weight="800">U</tspan>pdate ()</text>
+        <text x="380" y="208">observerState</text>
+      </g>
+      <!-- aggregation: Subject has many Observers -->
+      <path d="M170 21 L180 15 L190 21 L180 27 Z" fill="#fff" stroke="#5b21b6" stroke-width="1.5"/>
+      <line x1="190" y1="21" x2="363" y2="21" stroke="#5b21b6" stroke-width="1.5"/>
+      <circle cx="366" cy="21" r="4" fill="#5b21b6"/>
+      <text x="355" y="14" font-size="10" text-anchor="end" fill="#6b7385">observers (many)</text>
+      <!-- inheritance -->
+      <g stroke="#5b21b6" stroke-width="1.5">
+        <path d="M90 94 L82 108 L98 108 Z" fill="#fff"/><line x1="90" y1="108" x2="90" y2="140"/>
+        <path d="M440 66 L432 80 L448 80 Z" fill="#fff"/><line x1="440" y1="80" x2="440" y2="140"/>
+        <!-- association: ConcreteObserver knows its subject -->
+        <line x1="170" y1="151" x2="370" y2="151"/>
+      </g>
+      <text x="364" y="146" font-size="10" text-anchor="end" fill="#6b7385">subject</text>
+      <!-- notes -->
+      <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3" fill="none">
+        <line x1="76" y1="78" x2="196" y2="78"/>
+        <line x1="90" y1="176" x2="196" y2="176"/>
+        <line x1="436" y1="176" x2="528" y2="176"/>
+      </g>
+      <g fill="#fff" stroke="#7c3aed" stroke-width="1.2">
+        <path d="M196 58 H338 L348 68 V96 H196 Z"/><path d="M338 58 V68 H348" fill="none"/>
+        <path d="M196 164 H338 L348 174 V190 H196 Z"/><path d="M338 164 V174 H348" fill="none"/>
+        <path d="M528 160 H666 L676 170 V206 H528 Z"/><path d="M666 160 V170 H676" fill="none"/>
+      </g>
+      <g font-size="10.5" fill="#1b1f2a">
+        <text x="204" y="74">for all o in observers</text><text x="212" y="89">o -&gt; Update ()</text>
+        <text x="204" y="182">return subjectState</text>
+        <text x="535" y="179">observerState =</text><text x="543" y="196">subject -&gt; GetState ()</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>UML model of the Observer pattern.</b> Two abstract classes on top (italic), two concrete classes below; notes show what each method does.</figcaption>
+</figure>
+<ul style="columns:2;column-gap:14pt" class="small">
+  <li><b>◇ hollow diamond</b> at Subject, <b>● dot</b> at Observer: a Subject keeps a list of many observers.</li>
+  <li><b>△ triangle</b>: inheritance. ConcreteSubject is a kind of Subject; ConcreteObserver is a kind of Observer.</li>
+  <li><b>Folded-corner box</b>: a note saying what the method does.</li>
+  <li><b>ConcreteObserver → subject:</b> each observer keeps a link to its subject and calls <code>GetState()</code> to read the new data.</li>
+</ul>
+
+<h2 id="t02-others">Other common patterns <span class="cnt">problem → pattern</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 patterns to name</span></div>
+  <div class="hook-sent"><b>O</b>nly <b>F</b>ools <b>I</b>gnore <b>D</b>etails</div>
+  <div class="hook-map"><span><i>O</i>Observer</span><span><i>F</i>Façade</span><span><i>I</i>Iterator</span><span><i>D</i>Decorator</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:15%">Pattern</th><th style="width:43%">Problem it solves</th><th>Example to quote</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">O</span>bserver</td><td>See <span class="kw">several states (displays) of the same data at once</span>; several objects must know when one object changes.</td><td class="a">Cricket score app: scorecard, run-rate graph and match alert all update when a run is scored.</td></tr>
+    <tr><td class="rh"><span class="ml">F</span>açade</td><td>Give a <span class="kw">simple interface to a group of related objects</span>. (Façade = the front face of a building.)</td><td class="a">One <code>placeOrder()</code> call in a food-delivery app hides the payment, restaurant and delivery classes.</td></tr>
+    <tr><td class="rh"><span class="ml">I</span>terator</td><td>Go through the <span class="kw">items in a collection in a standard way</span>, without knowing how the collection is stored.</td><td class="a">Java's <code>Iterator</code>: <code>hasNext()</code> and <code>next()</code> work the same for an ArrayList or a HashSet.</td></tr>
+    <tr><td class="rh"><span class="ml">D</span>ecorator</td><td><span class="kw">Add features to a class at run time</span>, without changing its code.</td><td class="a">Ordering a pizza and adding extra cheese and toppings; Java's <code>BufferedReader</code> wraps a <code>FileReader</code>.</td></tr>
+  </tbody>
+</table>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition + Gang of Four<em>1</em></span><span class="ar">→</span><span>4 elements (N-P-S-C)<em>2</em></span><span class="ar">→</span><span>Observer: problem, solution, consequences<em>1</em></span><span class="ar">→</span><span>Observer diagram<em>1</em></span></div>
+  <p><b>If it is 10 marks:</b> also draw the UML class model of Observer, give its good and bad consequences, add the YouTube example, and name Façade, Iterator and Decorator with the problem each solves.</p>
+</div>
+
+<div class="trap">
+  <p>A design pattern is <b>not code</b> you can copy or import; it is a <i>description</i> of a solution (a template). Also don't mix it up with <b>architectural patterns</b> (MVC, layered, client–server…): those organise the <i>whole system</i>; design patterns organise a few <i>classes and objects</i>.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 4 essential elements of a design pattern, in order.</li>
+    <li>Who are the Gang of Four, and how many patterns did their book describe?</li>
+    <li>In Observer, which method does the Subject call when data changes, and which does each Observer call?</li>
+    <li>Give one good and one bad consequence of Observer.</li>
+    <li>Which pattern gives one simple interface to a group of related objects?</li>
+  </ol>
+  <div class="ans">1) Name, problem description, solution description, consequences. 2) Gamma, Helm, Johnson, Vlissides; 23 patterns. 3) Subject calls notify(); each Observer calls update(). 4) Good: new displays can be added easily. Bad: hard to optimise; many unnecessary updates. 5) Façade.</div>
+</div>
+</section>

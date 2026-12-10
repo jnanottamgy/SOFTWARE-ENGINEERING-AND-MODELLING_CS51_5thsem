@@ -1,0 +1,251 @@
+<section class="topic u4" id="t05">
+<header class="th">
+  <div class="th-num">5</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="p3">★★★ Must do</span><span>Sommerville Ch 9</span><span>⏱ 25 min</span></div>
+    <h1>Legacy systems</h1>
+    <div class="th-q"><b>Asked as:</b> What are legacy systems? Explain the elements of a legacy system. Why is replacing them risky? Explain legacy system management strategies.</div>
+  </div>
+</header>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 6 elements of a legacy system</span></div>
+  <div class="hook-sent"><b>H</b>ungry <b>S</b>tudents <b>A</b>te <b>A</b>ll <b>B</b>utter <b>B</b>iscuits</div>
+  <div class="hook-map"><span><i>H</i>System hardware</span><span><i>S</i>Support software</span><span><i>A</i>Application software</span><span><i>A</i>Application data</span><span><i>B</i>Business processes</span><span><i>B</i>Business policies and rules</span></div>
+</div>
+
+<div class="def">
+  <p>Legacy systems are <b>older systems that are still essential to a business</b>, often built with old languages and technology (e.g. <b>COBOL on mainframes</b>). They include not just software but also the <b>hardware, processes and procedures</b> around it.</p>
+</div>
+
+<div class="think">
+  <p>Your college's 20-year-old exam-results software. The person who wrote it has left, the manual is lost, and rules like "how grace marks are given" live only inside the code. Every semester's results depend on it, so nobody can just switch it off, and a brand-new system might miss those hidden rules.</p>
+</div>
+
+<h2 id="t05-elements">Elements of a legacy system <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 252" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t05-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+      </defs>
+      <!-- arrows -->
+      <g stroke="#0f766e" stroke-width="1.6" fill="none" marker-end="url(#t05-ah)">
+        <line x1="265" y1="65" x2="172" y2="65"/>
+        <line x1="95" y1="90" x2="95" y2="178"/>
+        <line x1="277" y1="90" x2="170" y2="179"/>
+        <line x1="340" y1="90" x2="340" y2="178"/>
+        <line x1="530" y1="180" x2="412" y2="92"/>
+        <line x1="510" y1="65" x2="417" y2="65"/>
+        <line x1="585" y1="90" x2="585" y2="178"/>
+      </g>
+      <!-- arrow labels -->
+      <g font-size="11" font-style="italic" font-weight="600" fill="#0f766e">
+        <text x="218" y="58" text-anchor="middle">Uses</text>
+        <text x="88" y="138" text-anchor="end">Runs-on</text>
+        <text x="236" y="146">Runs-on</text>
+        <text x="348" y="138">Uses</text>
+        <text x="499" y="152">Uses</text>
+        <text x="463" y="43" text-anchor="middle">Embeds</text>
+        <text x="463" y="55" text-anchor="middle">knowledge of</text>
+        <text x="593" y="138">Constrains</text>
+      </g>
+      <!-- technical boxes -->
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#134e4a">
+        <rect x="20" y="40" width="150" height="50" rx="7" fill="#e6f6f3" stroke="#0f766e" stroke-width="2"/>
+        <text x="95" y="61"><tspan fill="#db2777" font-weight="800">S</tspan>upport</text><text x="95" y="77">software</text>
+        <rect x="265" y="40" width="150" height="50" rx="7" fill="#e6f6f3" stroke="#0f766e" stroke-width="2"/>
+        <text x="340" y="61"><tspan fill="#db2777" font-weight="800">A</tspan>pplication</text><text x="340" y="77">software</text>
+        <rect x="20" y="180" width="150" height="50" rx="7" fill="#e6f6f3" stroke="#0f766e" stroke-width="2"/>
+        <text x="95" y="201">System</text><text x="95" y="217"><tspan fill="#db2777" font-weight="800">H</tspan>ardware</text>
+        <rect x="265" y="180" width="150" height="50" rx="7" fill="#e6f6f3" stroke="#0f766e" stroke-width="2"/>
+        <text x="340" y="201"><tspan fill="#db2777" font-weight="800">A</tspan>pplication</text><text x="340" y="217">data</text>
+      </g>
+      <!-- business boxes -->
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#134e4a">
+        <rect x="510" y="40" width="150" height="50" rx="7" fill="#fff" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="585" y="61"><tspan fill="#db2777" font-weight="800">B</tspan>usiness policies</text><text x="585" y="77">and rules</text>
+        <rect x="510" y="180" width="150" height="50" rx="7" fill="#fff" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="585" y="201"><tspan fill="#db2777" font-weight="800">B</tspan>usiness</text><text x="585" y="217">processes</text>
+      </g>
+      <text x="6" y="248" font-size="9" fill="#6b7385">filled boxes = technical parts · dashed boxes = business parts · read each arrow as "box → label → box"</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Elements of a legacy system.</b> Six boxes and seven labelled arrows; e.g. "Application software <i>Runs-on</i> System hardware".</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:22%">Element</th><th style="width:40%">What it is</th><th>Problem in a legacy system</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">System <span class="ml">H</span>ardware</td><td>The computers the system was built for, e.g. a mainframe.</td><td class="r">May be <span class="kw">old and no longer available</span>, and costly to maintain.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>upport software</td><td>Old operating system, utilities and compilers the application needs.</td><td class="r">May be out of date and no longer supported by its supplier.</td></tr>
+    <tr><td class="rh"><span class="ml">A</span>pplication software</td><td>The programs that give the business service; often many programs written at different times.</td><td class="r">Old language, poor structure after years of changes.</td></tr>
+    <tr><td class="rh"><span class="ml">A</span>pplication data</td><td>The files and databases the programs work on.</td><td class="r">May be <span class="kw">inconsistent or duplicated</span> across files.</td></tr>
+    <tr><td class="rh"><span class="ml">B</span>usiness processes</td><td>The ways people use the system to reach a business goal, e.g. issuing an insurance policy.</td><td class="r">Designed around the old system, so they are limited by what it can do.</td></tr>
+    <tr><td class="rh"><span class="ml">B</span>usiness policies and rules</td><td>How the business must be run, and its limits, e.g. "claims above a set amount need a manager's approval".</td><td class="r">Often built into the code, so they are hard to see and change.</td></tr>
+  </tbody>
+</table>
+<p class="small">Because it mixes technical parts with people and business parts, a legacy system is a <b>socio-technical system</b>: you cannot change the software without affecting how the organisation works.</p>
+
+<h2 id="t05-problems">Why not just replace it, or keep changing it?</h2>
+<div class="cols-2">
+  <div>
+    <h3 style="margin-top:2pt">Why replacing is risky</h3>
+    <div class="hook sm">
+      <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">replacement risks</span></div>
+      <div class="hook-sent"><b>S</b>uper <b>P</b>izza <b>R</b>eally <b>L</b>ate</div>
+      <div class="hook-map"><span><i>S</i>Specification</span><span><i>P</i>Processes</span><span><i>R</i>Rules</span><span><i>L</i>Late</span></div>
+    </div>
+    <ul>
+      <li><b><span class="ml">S</span>pecification:</b> there is rarely a complete specification; the documentation is outdated.</li>
+      <li><b><span class="ml">P</span>rocesses:</b> business processes are tied closely to the system, and changing it means changing how people work.</li>
+      <li><b><span class="ml">R</span>ules:</b> important business rules are <span class="kw">hidden in the code</span> and may not be written down anywhere.</li>
+      <li><b><span class="ml">L</span>ate:</b> a new development may be late or over budget.</li>
+    </ul>
+  </div>
+  <div>
+    <h3 style="margin-top:2pt">Why changing it is expensive</h3>
+    <div class="hook sm">
+      <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">change costs</span></div>
+      <div class="hook-sent"><b>S</b>illy <b>L</b>ions <b>D</b>on't <b>S</b>wim <b>D</b>aily</div>
+      <div class="hook-map"><span><i>S</i>Style</span><span><i>L</i>Languages</span><span><i>D</i>Documentation</span><span><i>S</i>Structure</span><span><i>D</i>Data</span></div>
+    </div>
+    <ul>
+      <li><b><span class="ml">S</span>tyle:</b> no consistent programming style; many people changed it over the years.</li>
+      <li><b><span class="ml">L</span>anguages:</b> old languages that few people know today.</li>
+      <li><b><span class="ml">D</span>ocumentation:</b> poor or out of date.</li>
+      <li><b><span class="ml">S</span>tructure:</b> has <span class="kw">degraded</span> over many changes.</li>
+      <li><b><span class="ml">D</span>ata:</b> duplicated across files.</li>
+    </ul>
+  </div>
+</div>
+<p class="small">So the organisation is stuck: replacing is risky and changing is expensive. It needs a strategy for each system. That is the next section.</p>
+
+<h2 id="t05-strategies">Management strategies <span class="cnt">draw this</span></h2>
+<p>Each legacy system is assessed on two things: its <span class="kw">business value</span> (how much the business needs it) and its <span class="kw">system quality</span> (how good its code, data and platform are). Placing it on this grid tells you what to do with it.</p>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 4 boxes of the grid</span></div>
+  <div class="hook-sent"><b>Keep</b> the gold, <b>repair</b> the rusty gold, <b>scrap</b> the junk, <b>swap</b> the shiny junk</div>
+  <div class="hook-map"><span><i>K</i>gold → continue maintaining</span><span><i>R</i>rusty gold → reengineer</span><span><i>S</i>junk → scrap</span><span><i>S</i>shiny junk → replace with COTS</span></div>
+</div>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 300" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="t05-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#134e4a"/></marker>
+      </defs>
+      <!-- axes -->
+      <g stroke="#134e4a" stroke-width="1.8" marker-end="url(#t05-ah2)">
+        <line x1="62" y1="266" x2="62" y2="6"/>
+        <line x1="62" y1="266" x2="674" y2="266"/>
+      </g>
+      <text x="0" y="0" transform="translate(30 136) rotate(-90)" font-size="12" font-weight="800" fill="#134e4a" text-anchor="middle">Business value</text>
+      <text x="368" y="288" font-size="12" font-weight="800" fill="#134e4a" text-anchor="middle">System quality</text>
+      <g font-size="9" font-weight="700" fill="#6b7385">
+        <text x="56" y="30" text-anchor="end">High</text><text x="56" y="250" text-anchor="end">Low</text>
+        <text x="80" y="280">Low</text><text x="664" y="280" text-anchor="end">High</text>
+      </g>
+      <!-- quadrants -->
+      <rect x="74" y="12" width="290" height="118" rx="10" fill="#e6f6f3" stroke="#0f766e" stroke-width="1.6"/>
+      <rect x="378" y="12" width="290" height="118" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.6"/>
+      <rect x="74" y="140" width="290" height="118" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+      <rect x="378" y="140" width="290" height="118" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+      <!-- quadrant labels -->
+      <g font-size="8.5" font-weight="800" letter-spacing="1">
+        <text x="88" y="31" fill="#0f766e">HIGH VALUE · LOW QUALITY</text>
+        <text x="392" y="31" fill="#15803d">HIGH VALUE · HIGH QUALITY</text>
+        <text x="88" y="159" fill="#b91c1c">LOW VALUE · LOW QUALITY</text>
+        <text x="392" y="159" fill="#475569">LOW VALUE · HIGH QUALITY</text>
+      </g>
+      <g font-size="11.5" font-style="italic" fill="#3a4152">
+        <text x="88" y="54">"<tspan fill="#db2777" font-weight="800">R</tspan>epair the rusty gold"</text>
+        <text x="392" y="54">"<tspan fill="#db2777" font-weight="800">K</tspan>eep the gold"</text>
+        <text x="88" y="182">"<tspan fill="#db2777" font-weight="800">S</tspan>crap the junk"</text>
+        <text x="392" y="182">"<tspan fill="#db2777" font-weight="800">S</tspan>wap the shiny junk"</text>
+      </g>
+      <g font-size="14" font-weight="800">
+        <text x="88" y="80" fill="#134e4a">Reengineer <tspan font-size="11" font-weight="600">(or replace)</tspan></text>
+        <text x="392" y="80" fill="#14532d">Continue maintaining</text>
+        <text x="88" y="208" fill="#7f1d1d">Scrap it</text>
+        <text x="392" y="208" fill="#334155">Replace with COTS,</text>
+        <text x="392" y="225" fill="#334155" font-size="12">scrap, or keep it cheaply</text>
+      </g>
+      <g font-size="10.5" fill="#3a4152">
+        <text x="88" y="100">Valuable, but costly to maintain.</text>
+        <text x="88" y="114">Improve its structure so it is easier to change.</text>
+        <text x="392" y="100">Works well and the business needs it.</text>
+        <text x="392" y="114">Normal maintenance is enough.</text>
+        <text x="88" y="228">Costly to keep and gives little back.</text>
+        <text x="88" y="242">Remove it completely.</text>
+        <text x="392" y="245">COTS = a ready-made product you buy.</text>
+      </g>
+      <!-- example systems (as in Sommerville's figure) -->
+      <g fill="#14b8a6">
+        <rect x="300" y="20" width="12" height="6"/><rect x="330" y="30" width="12" height="6"/>
+        <rect x="596" y="20" width="12" height="6"/><rect x="620" y="32" width="12" height="6"/><rect x="644" y="22" width="12" height="6"/>
+        <rect x="290" y="150" width="12" height="6"/><rect x="314" y="160" width="12" height="6"/><rect x="338" y="150" width="12" height="6"/>
+        <rect x="620" y="150" width="12" height="6"/><rect x="644" y="160" width="12" height="6"/>
+      </g>
+      <g font-size="8" fill="#3a4152" text-anchor="middle">
+        <text x="306" y="36">9</text><text x="336" y="46">10</text>
+        <text x="602" y="36">6</text><text x="626" y="48">7</text><text x="650" y="38">8</text>
+        <text x="296" y="166">1</text><text x="320" y="176">2</text><text x="344" y="166">3</text>
+        <text x="626" y="166">4</text><text x="650" y="176">5</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Legacy system assessment: business value vs system quality.</b> Each small square is one of the organisation's legacy systems (1–10). Value decides whether to keep it; quality decides how much work it needs.</figcaption>
+</figure>
+
+<h3>The four options and when to use each</h3>
+<table>
+  <thead><tr><th style="width:24%">Option</th><th>Use it when</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Scrap the system</td><td>It no longer helps the business much, e.g. the business processes have changed and no longer need it.</td></tr>
+    <tr><td class="rh">Continue maintaining</td><td>It is still needed, is fairly stable, and users ask for few changes.</td></tr>
+    <tr><td class="rh">Reengineer it</td><td>Its quality has decayed through changes, but changes are still being asked for. <span class="kw">Reengineering</span> = restructuring or rewriting part or all of it to improve maintainability, <b>without changing what it does</b>.</td></tr>
+    <tr><td class="rh">Replace it</td><td>The old system cannot keep running (e.g. its hardware is being retired), or a ready-made (COTS) product can do the job at a reasonable cost.</td></tr>
+  </tbody>
+</table>
+
+<div class="keep"><h3>How value and quality are judged</h3>
+<div class="cols-2">
+  <div>
+    <h4>Business value: ask users and managers</h4>
+    <ul>
+      <li>How often is the system used, and by how many people?</li>
+      <li>Which business processes does it support?</li>
+      <li>How dependable is it? Do failures hurt the business?</li>
+      <li>Are its outputs (reports, results) important?</li>
+    </ul>
+  </div>
+  <div>
+    <h4>System quality: look at two things</h4>
+    <ul>
+      <li><b>Environment:</b> the hardware and support software: how old, how reliable, is the supplier still around, how costly to maintain.</li>
+      <li><b>Application:</b> the code, data and documentation: how easy to understand, how complete the documentation, how consistent the data, are there people who know the language.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<div class="write" data-title="✎  Write it like this · 5 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Elements diagram<em>1.5</em></span><span class="ar">→</span><span>Why replacing is risky<em>1</em></span><span class="ar">→</span><span>Value × quality grid + 4 options<em>1.5</em></span></div>
+  <p><b>If it is 10 marks:</b> also explain each of the 6 elements (H-S-A-A-B-B) in one line, add why changing is expensive (S-L-D-S-D), give "use it when" for each of the four options, and say how business value and quality are judged.</p>
+</div>
+
+<div class="trap">
+  <p>Don't write "a legacy system is just old software". It is the <b>whole socio-technical system</b>: hardware, support software, application software, data, <b>business processes</b> and <b>business policies and rules</b>. Leaving out the two business elements, or the arrow labels in the diagram, loses easy marks.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 6 elements of a legacy system.</li>
+    <li>Which arrow label joins "Business policies and rules" to "Business processes"? And to "Application software"?</li>
+    <li>Give two reasons why replacing a legacy system is risky.</li>
+    <li>A system has high business value but low quality. What should you do with it?</li>
+    <li>What does COTS mean, and in which box of the grid does it appear?</li>
+  </ol>
+  <div class="ans">1) System hardware, support software, application software, application data, business processes, business policies and rules. 2) Constrains; Embeds knowledge of. 3) Any two: no complete specification; processes tied to the system; business rules hidden in the code; new development may be late or over budget. 4) Reengineer it (or replace it). 5) Commercial off-the-shelf (a ready-made product you buy); low value, high quality.</div>
+</div>
+</section>

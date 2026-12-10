@@ -41,7 +41,14 @@ def read(name):
     return open(p, encoding='utf-8').read() if os.path.exists(p) else ''
 
 
+# U+23F1 (stopwatch) only exists in FreeSerif here, which embeds as a Type 3 font: draw it instead.
+CLOCK = ('<svg viewBox="0 0 12 12" width="8.5" height="8.5" style="display:inline-block;vertical-align:-0.5pt">'
+         '<circle cx="6" cy="6.6" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/>'
+         '<path d="M6 4.2V6.8L7.8 7.8M4.6 1H7.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>')
+
+
 def page(body, title=TITLE):
+    body = body.replace('⏱', CLOCK)
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<title>{H.escape(title)}</title><style>{CSS}</style></head><body>{body}</body></html>')
 
