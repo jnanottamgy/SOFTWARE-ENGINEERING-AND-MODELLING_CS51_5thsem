@@ -27,7 +27,7 @@
   <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 6 headings for every pattern</span></div>
   <div class="hook-sent"><b>N</b>ice <b>D</b>ogs <b>E</b>at <b>W</b>hen <b>A</b>llowed <b>D</b>aily</div>
   <div class="hook-map"><span><i>N</i>Name</span><span><i>D</i>Description</span><span><i>E</i>Example</span><span><i>W</i>When used</span><span><i>A</i>Advantages</span><span><i>D</i>Disadvantages</span></div>
-  <div class="hook-note">Sommerville describes every pattern with these six headings; use them in your answer and add the diagram. Below: name = heading, then a D-E-W table, the diagram, then A and D side by side.</div>
+  <div class="hook-note">Sommerville describes every pattern with these six headings. Use them in your answer and add the diagram.</div>
 </div>
 
 <!-- ===================== MVC ===================== -->
@@ -119,13 +119,6 @@
   <div class="hook-sent"><b>U</b>sers <b>U</b>sually <b>C</b>all <b>S</b>upport</div>
   <div class="hook-map"><span><i>U</i>User interface</span><span><i>U</i>UI management + authentication/authorisation</span><span><i>C</i>Core business logic + system utilities</span><span><i>S</i>System support (OS, database)</span></div>
 </div>
-<table>
-  <tbody>
-    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>The system is organised into <span class="kw">layers</span> of related functionality. Each layer provides services to the layer <b>above</b> it. The lowest layers are core services used across the whole system.</td></tr>
-    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">A university system with layers: User interface → UI management / authentication → Core business logic → System support (OS, database).</td></tr>
-    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>Building new facilities <span class="kw">on top of existing systems</span>; development spread across several teams (one team per layer); when <span class="kw">multi-level security</span> is needed.</td></tr>
-  </tbody>
-</table>
 <figure class="fig">
   <div class="canvas">
     <svg viewBox="0 0 680 204" width="660" xmlns="http://www.w3.org/2000/svg">
@@ -160,6 +153,13 @@
   </div>
   <figcaption><span class="draw">Draw</span><b>A generic layered architecture.</b> Four stacked boxes; the bottom layer gives core services used by everything above it.</figcaption>
 </figure>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%"><span class="ml">D</span>escription</td><td>The system is organised into <span class="kw">layers</span> of related functionality. Each layer provides services to the layer <b>above</b> it. The lowest layers are core services used across the whole system.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xample</td><td class="a">A university system with layers: User interface → UI management / authentication → Core business logic → System support (OS, database).</td></tr>
+    <tr><td class="rh"><span class="ml">W</span>hen used</td><td>Building new facilities <span class="kw">on top of existing systems</span>; development spread across several teams (one team per layer); when <span class="kw">multi-level security</span> is needed.</td></tr>
+  </tbody>
+</table>
 <div class="pc">
   <div class="adv"><ul>
     <li>A whole layer can be replaced as long as its interface stays the same.</li>
@@ -171,7 +171,7 @@
   </ul></div>
 </div>
 <div class="think">
-  <p>Getting a bonafide certificate. You talk only to the front office (<b>UI</b>), they check your ID card (<b>authentication</b>), the section clerk prepares it (<b>core logic</b>) using the records room (<b>system support</b>). Each level only deals with the one next to it.</p>
+  <p>A bonafide certificate: the front office takes your request (<b>UI</b>) and checks your ID card (<b>authentication</b>), the clerk prepares it (<b>core logic</b>) from the records room (<b>system support</b>).</p>
 </div>
 
 <!-- ===================== REPOSITORY ===================== -->
@@ -322,9 +322,9 @@
   </ul></div>
 </div>
 <div class="think">
-  <p>A food delivery app. Your phone (<b>client</b>) sends requests over the internet to separate <b>servers</b> for menus, payments and order tracking. If the payment server is down, you can still browse menus, but you cannot pay.</p>
+  <p>A food delivery app: your phone (<b>client</b>) asks separate <b>servers</b> for menus, payments and order tracking. If the payment server is down, you can still browse menus but cannot pay.</p>
 </div>
-<p class="small">Don't confuse it with Repository: there, tools share <b>one data store</b> and never talk to each other; here, clients send <b>requests to separate servers</b> over a network.</p>
+<p class="small">Not the same as Repository: there, tools share <b>one data store</b>; here, clients send <b>requests to separate servers</b> over a network.</p>
 
 <!-- ===================== PIPE AND FILTER ===================== -->
 <h2 id="t01-pf"><span><span class="ml">P</span>ipe and filter architecture</span> <span class="cnt">draw this</span></h2>
@@ -425,7 +425,7 @@
 </div>
 
 <div class="write" data-title="✎  Write it like this · 5 marks">
-  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Pattern 1: description + diagram<em>1.5</em></span><span class="ar">→</span><span>Pattern 2: description + diagram<em>1.5</em></span><span class="ar">→</span><span>1 advantage + 1 disadvantage each<em>1</em></span></div>
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Pattern 1 + diagram<em>1.5</em></span><span class="ar">→</span><span>Pattern 2 + diagram<em>1.5</em></span><span class="ar">→</span><span>1 advantage + 1 disadvantage each<em>1</em></span></div>
   <p><b>If it is 10 marks:</b> give all six parts (Nice Dogs Eat When Allowed Daily) plus the diagram for each pattern asked; if it says "all", cover all five briefly and finish with the comparison table.</p>
 </div>
 
