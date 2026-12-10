@@ -130,7 +130,7 @@
   if (marks &gt;= 90) return 'A';
   return '?';   // other grades: next tests
 }</pre>
-    <p><b style="color:#134e4a">3 Refactor:</b> e.g. give the magic number <code>90</code> a name (<code>A_MIN</code>); run again, still green. Next turn: a test for grade 'B'.</p>
+    <p><b style="color:#134e4a">3 Refactor:</b> e.g. give the magic number <code>90</code> the name <code>A_MIN</code>; run again, still green. Next turn: a test for grade 'B'.</p>
   </div>
 </div>
 
@@ -143,21 +143,22 @@
 <div class="pc">
   <div class="adv" data-title="✓  Benefits">
     <ul>
-      <li><b><span class="ml">C</span>ode coverage:</b> every piece of code has <span class="kw">at least one test</span>, so all the code is run at least once.</li>
-      <li><b><span class="ml">R</span>egression testing:</b> the growing test suite checks that <span class="kw">new changes haven't broken old code</span>. (Regression = an old feature going backwards.)</li>
+      <li><b><span class="ml">C</span>ode coverage:</b> every piece of code has <span class="kw">at least one test</span>.</li>
+      <li><b><span class="ml">R</span>egression testing:</b> the growing test suite checks that <span class="kw">new changes haven't broken old code</span> (regression = old features breaking).</li>
       <li><b><span class="ml">S</span>implified debugging:</b> when a test fails, the problem is in <span class="kw">the code you just wrote</span>.</li>
       <li><b><span class="ml">S</span>ystem documentation:</b> the tests describe <span class="kw">what the code is supposed to do</span>.</li>
     </ul>
   </div>
   <div class="dis" data-title="✗  Limits of TDD">
     <ul>
-      <li>You <b>still need system testing</b>: small tests don't check performance, reliability or the whole system against the users' requirements.</li>
-      <li>Hard to use with <b>large reused components or legacy code</b>: they can't easily be split into small testable pieces.</li>
-      <li>Passing every test <b>doesn't prove there are no bugs</b>: tests only check the cases someone thought of.</li>
+      <li>You <b>still need system testing</b> (performance, reliability, the users' requirements).</li>
+      <li>Hard with <b>large reused components or legacy code</b>: they can't be split into small testable pieces.</li>
+      <li>Passing every test <b>doesn't prove there are no bugs</b>; tests only check the cases someone thought of.</li>
     </ul>
   </div>
 </div>
 
+<div class="keep">
 <table>
   <thead><tr><th style="width:22%"></th><th style="width:39%">Test-last (usual way)</th><th>Test-first (TDD)</th></tr></thead>
   <tbody>
@@ -166,6 +167,7 @@
     <tr><td class="rh">Test suite</td><td class="r">Often incomplete; tests get skipped when time is short</td><td class="g">Grows with every feature and is re-run every time</td></tr>
   </tbody>
 </table>
+</div>
 
 <div class="write" data-title="✎  Write it like this · 5 marks">
   <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Process diagram<em>1.5</em></span><span class="ar">→</span><span>5 steps, 1 line each<em>1.5</em></span><span class="ar">→</span><span>4 benefits<em>1</em></span></div>

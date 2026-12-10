@@ -128,33 +128,33 @@
 </table>
 <figure class="fig">
   <div class="canvas">
-    <svg viewBox="0 0 680 224" width="660" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 680 204" width="660" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <marker id="t01-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
       </defs>
       <g font-size="12" font-weight="600" text-anchor="middle" fill="#1b1f2a">
-        <rect x="160" y="8" width="360" height="46" rx="6" fill="#faf7ff" stroke="#7c3aed" stroke-width="1.8"/>
-        <text x="340" y="36"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface</text>
-        <rect x="160" y="62" width="360" height="46" rx="6" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.8"/>
-        <text x="340" y="81"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface management</text>
-        <text x="340" y="98">Authentication and authorisation</text>
-        <rect x="160" y="116" width="360" height="46" rx="6" fill="#ece3ff" stroke="#7c3aed" stroke-width="1.8"/>
-        <text x="340" y="135"><tspan fill="#db2777" font-weight="800">C</tspan>ore business logic/application functionality</text>
-        <text x="340" y="152">System utilities</text>
-        <rect x="160" y="170" width="360" height="46" rx="6" fill="#e4d8fd" stroke="#7c3aed" stroke-width="1.8"/>
-        <text x="340" y="198"><tspan fill="#db2777" font-weight="800">S</tspan>ystem support (OS, database etc.)</text>
+        <rect x="160" y="6" width="360" height="42" rx="6" fill="#faf7ff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="31"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface</text>
+        <rect x="160" y="56" width="360" height="42" rx="6" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="73"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface management</text>
+        <text x="340" y="89">Authentication and authorisation</text>
+        <rect x="160" y="106" width="360" height="42" rx="6" fill="#ece3ff" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="123"><tspan fill="#db2777" font-weight="800">C</tspan>ore business logic/application functionality</text>
+        <text x="340" y="139">System utilities</text>
+        <rect x="160" y="156" width="360" height="42" rx="6" fill="#e4d8fd" stroke="#7c3aed" stroke-width="1.8"/>
+        <text x="340" y="181"><tspan fill="#db2777" font-weight="800">S</tspan>ystem support (OS, database etc.)</text>
       </g>
       <g stroke="#7c3aed" stroke-width="1.8" marker-end="url(#t01-ah2)">
-        <line x1="132" y1="16" x2="132" y2="206"/>
-        <line x1="548" y1="208" x2="548" y2="18"/>
+        <line x1="132" y1="12" x2="132" y2="190"/>
+        <line x1="548" y1="192" x2="548" y2="14"/>
       </g>
       <g font-size="10.5" font-weight="700" fill="#5b21b6">
-        <text x="122" y="100" text-anchor="end">requests go</text>
-        <text x="122" y="114" text-anchor="end">down, layer</text>
-        <text x="122" y="128" text-anchor="end">by layer</text>
-        <text x="558" y="100">each layer</text>
-        <text x="558" y="114">serves the</text>
-        <text x="558" y="128">layer above</text>
+        <text x="122" y="90" text-anchor="end">requests go</text>
+        <text x="122" y="104" text-anchor="end">down, layer</text>
+        <text x="122" y="118" text-anchor="end">by layer</text>
+        <text x="558" y="90">each layer</text>
+        <text x="558" y="104">serves the</text>
+        <text x="558" y="118">layer above</text>
       </g>
     </svg>
   </div>
@@ -400,26 +400,26 @@
 
 <!-- ===================== COMPARE ===================== -->
 <h2 id="t01-compare">All five side by side <span class="cnt">revise from this</span></h2>
-<table>
-  <thead><tr><th style="width:13%">Pattern</th><th style="width:19%">Idea</th><th style="width:18%">Use when</th><th style="width:17%">+</th><th style="width:18%">−</th><th>Example</th></tr></thead>
+<table style="font-size:8.3pt">
+  <thead><tr><th style="width:12%">Pattern</th><th style="width:20%">Idea</th><th style="width:18%">Use when</th><th style="width:18%">+</th><th style="width:18%">−</th><th>Example</th></tr></thead>
   <tbody>
-    <tr><td class="rh"><span class="ml">M</span>VC</td><td>Separate data (model), display (view) and input (controller).</td><td>Many views of the same data; future views unknown.</td><td class="g">Data and views change independently; many views.</td><td class="r">Extra code for simple apps.</td><td class="a">Web app: database, HTML pages, request handlers.</td></tr>
-    <tr><td class="rh"><span class="ml">L</span>ayered</td><td>Stack of layers; each serves the layer above.</td><td>Building on existing systems; one team per layer; multi-level security.</td><td class="g">Replace a layer if its interface stays; security in each layer.</td><td class="r">Hard to separate cleanly; slow (many layers).</td><td class="a">University system.</td></tr>
-    <tr><td class="rh"><span class="ml">R</span>epository</td><td>All components share one central data store; never talk directly.</td><td>Large volumes of long-lived data; data-driven tools.</td><td class="g">Independent components; changes reach all; one backup.</td><td class="r">Single point of failure; bottleneck; hard to distribute.</td><td class="a">IDE project repository.</td></tr>
-    <tr><td class="rh"><span class="ml">C</span>lient–server</td><td>Services on separate servers; clients request over a network.</td><td>Shared data used from many places; varying load.</td><td class="g">Servers spread out; shared services; easy to add servers.</td><td class="r">Each server a single point of failure; network-dependent; many owners.</td><td class="a">Film and video library.</td></tr>
-    <tr><td class="rh"><span class="ml">P</span>ipe and filter</td><td>Data flows through a chain of filters, each transforms it.</td><td>Batch data processing in stages.</td><td class="g">Easy to understand and reuse; fits business processes; sequential or parallel.</td><td class="r">Agreed data format, parse/unparse overhead; not interactive.</td><td class="a">Invoice processing.</td></tr>
+    <tr><td class="rh"><span class="ml">M</span>VC</td><td>Split data (model), display (view) and input (controller).</td><td>Many views of the same data; future views unknown.</td><td class="g">Data and views change independently; many views.</td><td class="r">Extra code for simple apps.</td><td class="a">Web app</td></tr>
+    <tr><td class="rh"><span class="ml">L</span>ayered</td><td>Stack of layers; each serves the layer above.</td><td>On top of existing systems; team per layer; multi-level security.</td><td class="g">Swap a layer if its interface stays; security in each layer.</td><td class="r">Hard to separate cleanly; slow through many layers.</td><td class="a">University system</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>epository</td><td>One central data store; components never talk directly.</td><td>Large volumes of long-lived data.</td><td class="g">Independent parts; changes reach all; one backup.</td><td class="r">Single point of failure; slow; hard to distribute.</td><td class="a">IDE</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>lient–server</td><td>Services on separate servers; clients request over a network.</td><td>Shared data used from many places; varying load.</td><td class="g">Servers spread out; shared services; easy to add.</td><td class="r">Each server can fail alone; network-bound; many owners.</td><td class="a">Film library</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>ipe and filter</td><td>Data flows through a chain of filters that transform it.</td><td>Batch data processing in stages.</td><td class="g">Easy to understand and reuse; fits business processes; parallel.</td><td class="r">Agreed format, parse/unparse overhead; not interactive.</td><td class="a">Invoice processing</td></tr>
   </tbody>
 </table>
 
 <div class="keep"><h3>Which pattern? Quick pick</h3>
-<table>
-  <thead><tr><th>If the question describes…</th><th style="width:22%">Pick</th></tr></thead>
+<table style="font-size:8.6pt">
+  <thead><tr><th>If the question describes…</th><th style="width:17%">Pick</th></tr></thead>
   <tbody>
-    <tr><td>The same data shown in many ways (a table and a chart), or the screens are likely to change later</td><td class="rh"><span class="ml">M</span>VC</td></tr>
-    <tr><td>New features built on top of an existing system; separate teams for UI, logic and database; multi-level security</td><td class="rh"><span class="ml">L</span>ayered</td></tr>
-    <tr><td>IDE tools (editor, compiler, debugger, design tools) sharing one project's data; lots of data kept for a long time</td><td class="rh"><span class="ml">R</span>epository</td></tr>
+    <tr><td>The same data shown in many ways (a table and a chart), or screens likely to change later</td><td class="rh"><span class="ml">M</span>VC</td></tr>
+    <tr><td>New features built on an existing system; separate teams per layer; multi-level security</td><td class="rh"><span class="ml">L</span>ayered</td></tr>
+    <tr><td>IDE tools (editor, compiler, debugger) sharing one project's data; lots of long-lived data</td><td class="rh"><span class="ml">R</span>epository</td></tr>
     <tr><td>Shared data used from many locations over the internet; load that goes up and down</td><td class="rh"><span class="ml">C</span>lient–server</td></tr>
-    <tr><td>Batch or invoice processing in stages; a compiler (lexical analysis → syntax analysis → semantic analysis → code generation)</td><td class="rh"><span class="ml">P</span>ipe and filter</td></tr>
+    <tr><td>Batch or invoice processing in stages; a compiler (lexical → syntax → semantic analysis → code generation)</td><td class="rh"><span class="ml">P</span>ipe and filter</td></tr>
   </tbody>
 </table>
 </div>
