@@ -278,3 +278,8 @@ h2 .mk, h3 .mk { margin-left: 2pt; }
 .mmap .row .m { font-family: "Jakarta", sans-serif; font-weight: 800; font-size: 11pt; color: #fff; background: var(--u); border-radius: 6pt; text-align: center; padding: 1pt 0; }
 .mmap .row .w small { display: block; color: var(--muted); font-size: 7.8pt; }
 .mkeys i { font-style: normal; font-weight: 800; color: var(--mem-hi); }
+/* compact contents so all 25 topics fit one page */
+#front-contents .toc .tr { padding: 1.6pt 8pt; font-size: 9pt; }
+#front-contents .toc .tu { margin: 6pt 0 2pt; padding: 3.5pt 10pt; font-size: 10pt; }
+#front-contents .toc .tx { padding: 2pt 10pt; font-size: 9pt; margin-top: 1pt; }
+#front-contents .toc .tr .h { font-size: 7.8pt; }

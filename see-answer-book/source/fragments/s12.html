@@ -27,10 +27,23 @@
   <p>The <b>requirements (analysis) model</b> describes the <b>data, function and behaviour</b> the system needs. <b>Software design</b> is the last software engineering action of the modelling activity: it translates the requirements model into a <b>design model</b>, which gives the <b>architecture, data structures, interfaces and components</b> needed to implement the system.</p>
 </div>
 
+<h2 id="s12-left">Left side: the requirements model <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 kinds of requirements-model element</span></div>
+  <div class="hook-sent"><b>S</b>achin <b>C</b>an <b>F</b>ace <b>B</b>umrah</div>
+  <div class="hook-map"><span><i>S</i>Scenario-based</span><span><i>C</i>Class-based</span><span><i>F</i>Flow-oriented</span><span><i>B</i>Behavioural</span></div>
+</div>
+<ul>
+  <li><b><span class="ml">S</span>cenario-based:</b> how users interact with the system (use cases, activity and swimlane diagrams).</li>
+  <li><b><span class="ml">C</span>lass-based:</b> the objects the system handles, their attributes and relationships (class diagrams, CRC models).</li>
+  <li><b><span class="ml">F</span>low-oriented:</b> how data is transformed as it flows through the system (data flow and control-flow diagrams).</li>
+  <li><b><span class="ml">B</span>ehavioural:</b> how the system reacts to events, its states (state and sequence diagrams).</li>
+</ul>
+
 <h2 id="s12-fig">The translation diagram <span class="mk">2M</span></h2>
 <figure class="fig">
   <div class="canvas">
-    <svg viewBox="0 0 680 300" width="530" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 680 300" width="600" xmlns="http://www.w3.org/2000/svg">
       <text x="170" y="15" font-size="12.5" font-weight="800" fill="#134e4a" text-anchor="middle">Requirements (analysis) model</text>
       <rect x="2" y="22" width="336" height="270" rx="12" fill="none" stroke="#a5ddd4" stroke-width="1.5" stroke-dasharray="5 4"/>
       <g fill="#ffffff" stroke="#0f766e" stroke-width="1.6">
@@ -74,19 +87,6 @@
   </div>
   <figcaption><span class="draw">Draw</span><b>Translating the requirements model into the design model.</b> Four boxes on the left, a big arrow, a four-layer pyramid on the right with data/class design at the base.</figcaption>
 </figure>
-
-<h2 id="s12-left">Left side: the requirements model <span class="mk">1M</span></h2>
-<div class="hook sm">
-  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 kinds of requirements-model element</span></div>
-  <div class="hook-sent"><b>S</b>achin <b>C</b>an <b>F</b>ace <b>B</b>umrah</div>
-  <div class="hook-map"><span><i>S</i>Scenario-based</span><span><i>C</i>Class-based</span><span><i>F</i>Flow-oriented</span><span><i>B</i>Behavioural</span></div>
-</div>
-<ul>
-  <li><b><span class="ml">S</span>cenario-based:</b> how users interact with the system (use cases, activity and swimlane diagrams).</li>
-  <li><b><span class="ml">C</span>lass-based:</b> the objects the system handles, their attributes and relationships (class diagrams, CRC models).</li>
-  <li><b><span class="ml">F</span>low-oriented:</b> how data is transformed as it flows through the system (data flow and control-flow diagrams).</li>
-  <li><b><span class="ml">B</span>ehavioural:</b> how the system reacts to events, its states (state and sequence diagrams).</li>
-</ul>
 
 <h2 id="s12-right">Right side: the four design layers <span class="mk">2M</span></h2>
 <table>
