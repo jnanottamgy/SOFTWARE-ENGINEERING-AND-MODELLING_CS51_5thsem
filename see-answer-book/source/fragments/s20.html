@@ -1,0 +1,126 @@
+<section class="topic u4" id="s20">
+<header class="th">
+  <div class="th-num">20</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="rep2">Asked 2×</span><span class="mkc">2024 · 8M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Types of software maintenance</h1>
+    <div class="th-q"><b>Write for:</b> the 2024 8-mark question (three types + why they are hard to tell apart). The 2026 "impact on cost and reliability" part has its own section.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q8(b)</td><td>Briefly describe the three main types of software maintenance. Why is it sometimes difficult to distinguish between them?</td><td class="m"><b>08</b></td></tr>
+  <tr><td class="yr">2026 · Q8(c)</td><td>Explain the different types of software maintenance. How do they impact the cost and reliability of software evolution?</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 3 types of software maintenance</span></div>
+  <div class="hook-sent">Every old system needs a maintenance <b>C</b><b>A</b><b>P</b></div>
+  <div class="hook-map"><span><i>C</i>Corrective = fault repair</span><span><i>A</i>Adaptive = environmental adaptation</span><span><i>P</i>Perfective = functionality addition</span></div>
+  <div class="hook-note">Sommerville's own names, same order: <b>F</b>ault repair · <b>E</b>nvironmental adaptation · <b>F</b>unctionality addition ("Fix, Environment, Features").</div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) + the 3 types with an example each (3) + impact on cost and reliability: table + T-I-D-E (2).<small>2026 Q8(c)</small></div></div>
+  <div class="row"><span class="m">8M</span><div class="w">Definition (1) + the 3 types, each with trigger and example (4) + why hard to distinguish: Venn diagram + M-A-N-U (3).<small>2024 Q8(b)</small></div></div>
+</div>
+
+<div class="def" data-title="Definition · 1 mark · write it word for word">
+  <p><b>Software maintenance</b> is the general process of <b>changing a system after it has been delivered</b>. The changes may be simple corrections of coding errors, bigger changes to correct design errors, or major enhancements to add new requirements.</p>
+</div>
+
+<h2 id="s20-types">The three types of maintenance <span class="mk">4M</span></h2>
+<table>
+  <thead><tr><th style="width:20%">Type</th><th style="width:50%">What it is and when it is needed</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">F</span>ault repair<br><small>(corrective)</small></td><td>Fixing <span class="kw">bugs and vulnerabilities</span>. Coding errors are cheap to fix; design errors cost more (several components rewritten); <b>requirements errors cost the most</b> (major redesign).</td><td class="a">The results system calculates SGPA wrongly for lab courses; the formula is fixed.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>nvironmental adaptation<br><small>(adaptive)</small></td><td>Adapting the software to a <span class="kw">new platform or environment</span>: needed when the hardware, operating system or other support software changes.</td><td class="a">A banking app is updated to run on a new Android version.</td></tr>
+    <tr><td class="rh"><span class="ml">F</span>unctionality addition<br><small>(perfective)</small></td><td>Adding new features to meet <span class="kw">new requirements</span>, when the organisation or business changes. The changes are often <b>much larger</b> than for the other types.</td><td class="a">The college portal adds online fee payment by UPI.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s20-hard">Why it is hard to distinguish between them <span class="mk">3M</span> <span class="mk only">2024</span></h2>
+<div class="cols-2" style="grid-template-columns:1.1fr 0.9fr;align-items:start">
+  <figure class="fig" style="margin:0">
+    <div class="canvas">
+      <svg viewBox="0 0 400 262" width="380" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="95" r="80" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="2"/>
+        <circle cx="258" cy="95" r="80" fill="#1d4ed8" fill-opacity="0.14" stroke="#1d4ed8" stroke-width="2"/>
+        <circle cx="204" cy="178" r="80" fill="#22c55e" fill-opacity="0.14" stroke="#15803d" stroke-width="2"/>
+        <g font-size="12" font-weight="800" text-anchor="middle">
+          <text x="112" y="78" fill="#b91c1c"><tspan fill="#db2777">F</tspan>ault</text><text x="112" y="93" fill="#b91c1c">repair</text>
+          <text x="290" y="78" fill="#1e3a8a" font-size="11"><tspan fill="#db2777">E</tspan>nvironmental</text><text x="290" y="93" fill="#1e3a8a" font-size="11">adaptation</text>
+          <text x="204" y="226" fill="#15803d"><tspan fill="#db2777">F</tspan>unctionality</text><text x="204" y="241" fill="#15803d">addition</text>
+        </g>
+        <g font-size="12" font-weight="800" text-anchor="middle" fill="#1b1f2a">
+          <circle cx="204" cy="66" r="10" fill="#fff" stroke="#1b1f2a"/><text x="204" y="70.5">1</text>
+          <circle cx="160" cy="152" r="10" fill="#fff" stroke="#1b1f2a"/><text x="160" y="156.5">2</text>
+          <circle cx="248" cy="152" r="10" fill="#fff" stroke="#1b1f2a"/><text x="248" y="156.5">3</text>
+          <circle cx="204" cy="122" r="10" fill="#1b1f2a"/><text x="204" y="126.5" fill="#fff">4</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption><span class="draw">Draw</span><b>The three types overlap.</b> One change often belongs to two or three types at once.</figcaption>
+  </figure>
+  <ol style="margin-top:0;font-size:9.4pt">
+    <li><b>Fault + environment:</b> a bug shows up only on the new platform, so fixing it is also adaptation.</li>
+    <li><b>Fault + functionality:</b> a fault caused by users working in an unexpected way is best fixed by changing what the system does.</li>
+    <li><b>Environment + functionality:</b> while adapting to a new platform, you add features that use it.</li>
+    <li><b>All three:</b> one release usually bundles fixes, adaptations and new features.</li>
+  </ol>
+</div>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 reasons the types are hard to tell apart</span></div>
+  <div class="hook-sent">Blame it on <b>M</b><b>A</b><b>N</b><b>U</b></div>
+  <div class="hook-map"><span><i>M</i>Mixed releases</span><span><i>A</i>Adaptation adds features</span><span><i>N</i>Names differ</span><span><i>U</i>Unexpected use</span></div>
+</div>
+<ul>
+  <li><b><span class="ml">M</span>ixed releases:</b> one change request or release usually contains all three kinds of change together.</li>
+  <li><b><span class="ml">A</span>daptation adds features:</b> when you adapt a system to a new environment, you may <span class="kw">add functionality</span> to take advantage of the new environment's features.</li>
+  <li><b><span class="ml">N</span>ames differ:</b> "corrective" always means fault repair, but <span class="kw">"adaptive"</span> sometimes means a new environment and sometimes new requirements, and <span class="kw">"perfective"</span> sometimes means new requirements and sometimes better structure or performance. Sommerville avoids these names for this reason.</li>
+  <li><b><span class="ml">U</span>nexpected use:</b> faults are often exposed because users use the system in <span class="kw">ways nobody anticipated</span>. The best fix is to change the system to suit their way of working, which is really a functionality change.</li>
+</ul>
+
+<h2 id="s20-impact">Impact on cost and reliability <span class="mk only">2026 · 2M</span></h2>
+<table>
+  <thead><tr><th style="width:20%">Type</th><th style="width:40%">Impact on cost</th><th>Impact on reliability</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Fault repair</td><td>Cost depends on where the error is: coding &lt; design &lt; <b>requirements</b> (most expensive).</td><td class="g">Raises reliability when done properly; but quick <b>emergency patches</b> can add new faults and leave documentation out of date.</td></tr>
+    <tr><td class="rh">Environmental adaptation</td><td>An <b>unavoidable</b> cost, forced by changes to hardware or platform, not by users.</td><td>Keeps the system running on the new platform; new interfaces can bring new faults.</td></tr>
+    <tr><td class="rh">Functionality addition</td><td class="r">The <span class="kw">largest share</span> of maintenance effort (more than half), with the biggest changes.</td><td class="r">Most new code means most new faults; the structure <b>degrades</b>, so every later change costs more.</td></tr>
+  </tbody>
+</table>
+<div class="cols-2" style="grid-template-columns:0.8fr 1.2fr;align-items:start">
+  <div class="hook sm" style="margin-top:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">why changes cost more in maintenance</span></div>
+    <div class="hook-sent">Costs rise like the <b>T</b><b>I</b><b>D</b><b>E</b></div>
+    <div class="hook-map"><span><i>T</i>New team</span><span><i>I</i>No incentive</span><span><i>D</i>Disliked work</span><span><i>E</i>Erosion with age</span></div>
+  </div>
+  <ul style="margin-top:0">
+    <li><b><span class="ml">T</span>eam:</b> a new team must first understand the program.</li>
+    <li><b><span class="ml">I</span>ncentive:</b> if maintenance is a separate contract, developers have no incentive to write maintainable code.</li>
+    <li><b><span class="ml">D</span>isliked work:</b> maintenance is unpopular, so it is often given to inexperienced staff.</li>
+    <li><b><span class="ml">E</span>rosion:</b> as programs age, their <span class="kw">structure degrades</span> and they get harder to change.</li>
+  </ul>
+</div>
+<p><b>Overall:</b> it usually costs more to add a feature during maintenance than during development, and most of a large company's software budget goes on changing existing systems. Every change can break something that worked, so <span class="kw">regression testing</span> is needed after each one, and regular refactoring keeps the structure (and reliability) from decaying.</p>
+
+<div class="write" data-title="✎  Write it like this · 8 marks (2024)">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>3 types: trigger + example<em>4</em></span><span class="ar">→</span><span>Venn diagram<em>1</em></span><span class="ar">→</span><span>M-A-N-U reasons<em>2</em></span></div>
+  <p><b>2026 · 6 marks:</b> definition (1) + the 3 types with examples (3) + cost and reliability table, one line on T-I-D-E (2).</p>
+</div>
+
+<div class="trap">
+  <p>Don't swap the names: <b>adaptive</b> = new <b>environment</b> (hardware, OS), not new features. Write Sommerville's names first and the C-A-P names in brackets, and say that the names are not used the same way by everyone.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 3 types (Sommerville names and C-A-P names).</li>
+    <li>Which fault repairs are the most expensive?</li>
+    <li>Give the 4 M-A-N-U reasons the types overlap.</li>
+    <li>Which type takes the largest share of effort? What do T-I-D-E stand for?</li>
+  </ol>
+  <div class="ans">1) Fault repair (corrective), environmental adaptation (adaptive), functionality addition (perfective). 2) Requirements errors. 3) Mixed releases, adaptation adds features, names differ, unexpected use exposes faults. 4) Functionality addition; new team, no incentive, disliked work, erosion of structure with age.</div>
+</div>
+</section>

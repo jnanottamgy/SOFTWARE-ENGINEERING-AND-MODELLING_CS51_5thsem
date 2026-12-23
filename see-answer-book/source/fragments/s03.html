@@ -1,0 +1,194 @@
+<section class="topic u1" id="s03">
+<header class="th">
+  <div class="th-num">3</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 1</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 10M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Waterfall model</h1>
+    <div class="th-q"><b>Write for:</b> the 6-mark "explain with a neat diagram" answer, plus advantages/disadvantages (2024) or "why not for all systems" (2026). For 2025 add the real-time example and the incremental model.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q1(b)</td><td>Explain the working of a waterfall model with a neat diagram. Mention the advantages and disadvantages of this model.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q1(b)</td><td>Demonstrate the waterfall model and incremental model with real time example.</td><td class="m"><b>10</b></td></tr>
+  <tr><td class="yr">2026 · Q1(b)</td><td>Explain the Waterfall model with a neat process diagram. Why is waterfall model not appropriate for development of all types of systems?</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 phases, top to bottom</span></div>
+  <div class="hook-sent"><b>R</b>ain <b>S</b>lides <b>I</b>nto <b>I</b>cy <b>O</b>ceans</div>
+  <div class="hook-map"><span><i>R</i>Requirements definition</span><span><i>S</i>System and software design</span><span><i>I</i>Implementation and unit testing</span><span><i>I</i>Integration and system testing</span><span><i>O</i>Operation and maintenance</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition + 5 phases, one line each (2) → staircase diagram (2) → <b>2024:</b> advantages and disadvantages (2) · <b>2026:</b> why not for all systems (2).<small>2024 Q1(b) · 2026 Q1(b)</small></div></div>
+  <div class="row"><span class="m">10M</span><div class="w">Waterfall: definition + diagram + phases (4) → insulin-pump example (1.5) → incremental model: definition, diagram, food-app example (3) → comparison table (1.5).<small>2025 Q1(b) · full incremental answer is Topic 5</small></div></div>
+</div>
+
+<h2 id="s03-what">What it is and how it works <span class="mk">2M</span></h2>
+<div class="def">
+  <p>The <b>waterfall model</b> is a <b>plan-driven</b> process model with <b>separate and distinct phases</b> of specification and development. All activities are planned before development starts, and each phase must be finished (its documents <b>signed off</b>) before the next one begins. It was the first published process model (Royce, 1970).</p>
+</div>
+
+<ol class="steps">
+  <li><b><span class="ml">R</span>equirements analysis and definition:</b> the system's services, constraints and goals are agreed with users and written in detail as the <span class="kw">system specification</span>.</li>
+  <li><b><span class="ml">S</span>ystem and software design:</b> requirements are split between hardware and software and an overall <span class="kw">architecture</span> is set up; the main software abstractions and their relationships are identified.</li>
+  <li><b><span class="ml">I</span>mplementation and unit testing:</b> the design is written as programs or units; each <span class="kw">unit is tested</span> against its specification.</li>
+  <li><b><span class="ml">I</span>ntegration and system testing:</b> units are joined and tested as a <span class="kw">complete system</span>; then it is delivered to the customer.</li>
+  <li><b><span class="ml">O</span>peration and maintenance:</b> usually the <span class="kw">longest phase</span>. The system is used; errors are fixed and new services are added.</li>
+</ol>
+<h2 id="s03-diagram">The waterfall diagram <span class="mk">2M</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 278" width="600" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s03-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4338ca"/></marker>
+        <marker id="s03-ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a5b4fc"/></marker>
+      </defs>
+      <g fill="#eef0ff" stroke="#4338ca" stroke-width="2">
+        <rect x="20" y="6" width="180" height="42" rx="9"/><rect x="140" y="58" width="180" height="42" rx="9"/>
+        <rect x="260" y="110" width="180" height="42" rx="9"/><rect x="380" y="162" width="180" height="42" rx="9"/>
+        <rect x="470" y="214" width="180" height="42" rx="9" fill="#ecfdf3" stroke="#22c55e"/>
+      </g>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#312e81">
+        <text x="110" y="23"><tspan fill="#db2777">R</tspan>equirements</text><text x="110" y="39">definition</text>
+        <text x="230" y="75"><tspan fill="#db2777">S</tspan>ystem and</text><text x="230" y="91">software design</text>
+        <text x="350" y="127"><tspan fill="#db2777">I</tspan>mplementation</text><text x="350" y="143">and unit testing</text>
+        <text x="470" y="179"><tspan fill="#db2777">I</tspan>ntegration and</text><text x="470" y="195">system testing</text>
+        <text x="560" y="231"><tspan fill="#db2777">O</tspan>peration and</text><text x="560" y="247">maintenance</text>
+      </g>
+      <g stroke="#4338ca" stroke-width="1.8" fill="none" marker-end="url(#s03-ah)">
+        <path d="M200 27 H272 V55"/><path d="M320 79 H392 V107"/><path d="M440 131 H512 V159"/><path d="M560 183 H600 V211"/>
+      </g>
+      <path d="M470 244 H40" stroke="#a5b4fc" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+      <g stroke="#a5b4fc" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#s03-ahg)">
+        <path d="M40 244 V51"/><path d="M165 244 V103"/><path d="M285 244 V155"/><path d="M405 244 V207"/>
+      </g>
+      <text x="250" y="268" font-size="10.5" text-anchor="middle" fill="#6b7385">dashed = feedback: problems found later send work back to earlier phases (costly)</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The waterfall model</b> (Sommerville Fig 2.1). A staircase of 5 boxes going down, with dashed feedback arrows going back up.</figcaption>
+</figure>
+<p class="small">Each phase produces one or more approved (signed-off) documents. In practice phases overlap and feed back (dashed arrows). <b>Main drawback: it is hard to accommodate change once the process is under way.</b></p>
+
+<h2 id="s03-pc">Advantages and disadvantages <span class="mk only">2M · 2024 only</span></h2>
+<div class="cols-2">
+  <div class="hook sm" style="margin:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 advantages</span></div>
+    <div class="hook-sent"><b>M</b>y <b>D</b>ad <b>C</b>ooks <b>S</b>ambar</div>
+    <div class="hook-map"><span><i>M</i>Easy to manage</span><span><i>D</i>Documents</span><span><i>C</i>Coordinates sites</span><span><i>S</i>Safety analysis</span></div>
+  </div>
+  <div class="hook sm" style="margin:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">3 disadvantages</span></div>
+    <div class="hook-sent"><b>I</b> <b>F</b>eel <b>L</b>ate</div>
+    <div class="hook-map"><span><i>I</i>Inflexible to change</span><span><i>F</i>Frozen requirements</span><span><i>L</i>Late working software</span></div>
+  </div>
+</div>
+<div class="pc" style="margin-top:8pt">
+  <div class="adv"><ul>
+    <li>Simple and easy to <span class="ml">M</span>anage: phases and milestones are planned in advance.</li>
+    <li>Signed-off <span class="ml">D</span>ocuments make progress visible and help later maintenance.</li>
+    <li><span class="ml">C</span>oordinates large projects built at several sites or by partner companies.</li>
+    <li>A complete specification allows <span class="ml">S</span>afety and security analysis (critical systems).</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li><span class="ml">I</span>nflexible split into stages: hard to respond to changing requirements.</li>
+    <li>Requirements are <span class="ml">F</span>rozen early, so the system may not be what users really want.</li>
+    <li><span class="ml">L</span>ate working software: customers see it only at the end, so errors found then are costly to fix.</li>
+  </ul></div>
+</div>
+
+<h2 id="s03-why">Why it is not right for all systems <span class="mk only">2M · 2026 only</span></h2>
+<p>Waterfall is appropriate only when the <span class="kw">requirements are well understood</span> and unlikely to change much. Sommerville names three kinds of system where it is still useful:</p>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">3 kinds of system where waterfall fits</span></div>
+  <div class="hook-sent"><b>E</b>at <b>C</b>hicken <b>L</b>ollipop</div>
+  <div class="hook-map"><span><i>E</i>Embedded systems</span><span><i>C</i>Critical systems</span><span><i>L</i>Large multi-site systems</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:24%">Fits (✓)</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">E</span>mbedded systems</td><td class="g">Software must match inflexible hardware, so decisions cannot be delayed.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>ritical systems</td><td class="g">Safety and security analysis needs a complete specification and design.</td></tr>
+    <tr><td class="rh"><span class="ml">L</span>arge systems at several sites</td><td class="g">The plan-driven approach helps coordinate many teams or companies.</td></tr>
+  </tbody>
+</table>
+<p><b>Why not for all:</b> most business systems, apps and products have <span class="kw">changing requirements</span>; customers can't state all requirements at the start; a change found late means redoing earlier phases; users get nothing working until the end. For these, <b>incremental or agile</b> development is better (I Feel Late).</p>
+
+<h2 id="s03-eg">Real-time example: insulin pump <span class="mk only">1.5M · 2025 only</span></h2>
+<table>
+  <thead><tr><th style="width:24%">Phase</th><th>What happens for an insulin pump (embedded, safety-critical)</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">R</span>equirements</td><td>Fix how the dose is computed from the blood-sugar reading, and the safety limits (max dose). Sign off.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>ystem design</td><td>Split hardware (sensor, pump, controller) and software; design the control software.</td></tr>
+    <tr><td class="rh"><span class="ml">I</span>mplementation</td><td>Code each unit (read sensor, compute dose, drive pump) and unit-test it.</td></tr>
+    <tr><td class="rh"><span class="ml">I</span>ntegration</td><td>Combine with the real hardware; test the whole pump against the requirements.</td></tr>
+    <tr><td class="rh"><span class="ml">O</span>peration</td><td>Patients use it; faults are fixed in maintenance releases.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s03-inc">Incremental model, and the comparison <span class="mk only">4.5M · 2025 only</span></h2>
+<p><b>Incremental development</b>: build an initial version, get user feedback, and evolve it through several versions until the system is complete. Specification, development and validation are <span class="kw">interleaved</span>; early increments hold the most urgent functions. <i>(Full answer: Topic 5.)</i></p>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 640 200" width="500" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s03-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4338ca"/></marker>
+      </defs>
+      <text x="255" y="14" font-size="12" font-weight="800" text-anchor="middle" fill="#312e81">Concurrent activities</text>
+      <rect x="170" y="22" width="170" height="174" rx="12" fill="#f7f8ff" stroke="#a5b4fc" stroke-width="1.5"/>
+      <g fill="#eef0ff" stroke="#4338ca" stroke-width="2">
+        <rect x="10" y="86" width="120" height="46" rx="4" fill="#fff"/>
+        <rect x="190" y="34" width="130" height="36" rx="18"/><rect x="190" y="92" width="130" height="36" rx="18"/><rect x="190" y="150" width="130" height="36" rx="18"/>
+      </g>
+      <g fill="#ecfdf3" stroke="#22c55e" stroke-width="2">
+        <rect x="430" y="34" width="150" height="36" rx="4"/><rect x="430" y="92" width="150" height="36" rx="4"/><rect x="430" y="150" width="150" height="36" rx="4"/>
+      </g>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#312e81">
+        <text x="70" y="105">Outline</text><text x="70" y="121">description</text>
+        <text x="255" y="57">Specification</text><text x="255" y="115">Development</text><text x="255" y="173">Validation</text>
+      </g>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#15803d">
+        <text x="505" y="57">Initial version</text><text x="505" y="115">Intermediate versions</text><text x="505" y="173">Final version</text>
+      </g>
+      <g stroke="#4338ca" stroke-width="1.8" fill="none" marker-end="url(#s03-ah2)">
+        <path d="M130 109 H167"/><path d="M262 70 V89"/><path d="M248 92 V73"/><path d="M262 128 V147"/><path d="M248 150 V131"/>
+        <path d="M320 52 H427"/><path d="M320 110 H427"/><path d="M320 168 H427"/>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Incremental development</b> (Sommerville Fig 2.2). Three activities run together and give a series of versions.</figcaption>
+</figure>
+<div class="eg">
+  <p><b>Food-delivery app:</b> version 1 = browse menus and order; version 2 = online payment and live order tracking; version 3 = ratings and offers. Users try each version and their feedback shapes the next.</p>
+</div>
+<table>
+  <thead><tr><th style="width:22%">Point</th><th style="width:39%">Waterfall</th><th>Incremental</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Approach</td><td>Separate phases, one after another</td><td>Specification, development, validation interleaved</td></tr>
+    <tr><td class="rh">Requirements</td><td>Fixed and signed off at the start</td><td>Can change between increments</td></tr>
+    <tr><td class="rh">Working software</td><td class="r">Only at the end</td><td class="g">Early, after each increment</td></tr>
+    <tr><td class="rh">Cost of change</td><td class="r">High: go back to earlier phases</td><td class="g">Low: change the next increment</td></tr>
+    <tr><td class="rh">Progress visibility</td><td class="g">High: signed-off documents</td><td class="r">Low: few documents</td></tr>
+    <tr><td class="rh">Best for</td><td>Embedded, critical, large multi-site systems</td><td>Business systems, products, apps</td></tr>
+    <tr><td class="rh">Example</td><td class="a">Insulin pump</td><td class="a">Food-delivery app</td></tr>
+  </tbody>
+</table>
+
+<div class="write" data-title="✎  Write it like this · 6 marks">
+  <div class="plan"><span>Definition<em>0.5</em></span><span class="ar">→</span><span>Staircase diagram<em>2</em></span><span class="ar">→</span><span>5 phases<em>1.5</em></span><span class="ar">→</span><span>2024: adv + disadv · 2026: E-C-L + why not<em>2</em></span></div>
+  <p><b>10 marks (2025):</b> definition, diagram, phases (4) → insulin-pump table (1.5) → incremental definition + diagram + food-app example (3) → comparison table (1.5).</p>
+</div>
+
+<div class="trap">
+  <p><b>Plan-driven is not the same as waterfall</b>: incremental development can also be plan-driven. And don't draw waterfall without the dashed feedback arrows; examiners look for them.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 5 phases in order. Which phase is usually the longest?</li>
+    <li>Name 3 kinds of system where waterfall fits, and 3 disadvantages.</li>
+  </ol>
+  <div class="ans">1) Requirements definition, system and software design, implementation and unit testing, integration and system testing, operation and maintenance; operation and maintenance. 2) Embedded, critical, large multi-site systems; inflexible to change, requirements frozen early, late working software.</div>
+</div>
+</section>

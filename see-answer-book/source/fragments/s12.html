@@ -1,0 +1,126 @@
+<section class="topic u2" id="s12">
+<header class="th">
+  <div class="th-num">12</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 2</span><span class="rep2">Asked 2×</span><span class="mkc">2025 · 6M</span><span class="mkc">2026 · 6M</span><span>Pressman Ch 8</span></div>
+    <h1>Translating the requirements model into design</h1>
+    <div class="th-q"><b>Write for:</b> with a neat diagram, explain how the requirements (analysis) model is translated into the design model, layer by layer.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2025 · Q6(b)</td><td>Discuss the process of translating the analysis model in to a software design. <small>(asked under Unit III in 2025)</small></td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q3(c)</td><td>With a neat diagram explain the concept of translating the requirements model into the design model.</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 4 design layers, bottom of the pyramid to top</span></div>
+  <div class="hook-sent"><b>D</b>osa <b>A</b>nd <b>I</b>dli <b>C</b>ombo</div>
+  <div class="hook-map"><span><i>D</i>Data/class design</span><span><i>A</i>Architectural design</span><span><i>I</i>Interface design</span><span><i>C</i>Component-level design</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Translation diagram (2) · the 4 requirements-model elements (1) · the 4 design layers, what each defines and what it is built from (2) · why it matters: quality and traceability (1). For 2025 ("process"), stress the bottom-up order and that design is iterative.<small>2025 Q6(b) · 2026 Q3(c)</small></div></div>
+</div>
+
+<div class="def">
+  <p>The <b>requirements (analysis) model</b> describes the <b>data, function and behaviour</b> the system needs. <b>Software design</b> is the last software engineering action of the modelling activity: it translates the requirements model into a <b>design model</b>, which gives the <b>architecture, data structures, interfaces and components</b> needed to implement the system.</p>
+</div>
+
+<h2 id="s12-fig">The translation diagram <span class="mk">2M</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 300" width="530" xmlns="http://www.w3.org/2000/svg">
+      <text x="170" y="15" font-size="12.5" font-weight="800" fill="#134e4a" text-anchor="middle">Requirements (analysis) model</text>
+      <rect x="2" y="22" width="336" height="270" rx="12" fill="none" stroke="#a5ddd4" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <g fill="#ffffff" stroke="#0f766e" stroke-width="1.6">
+        <rect x="8" y="30" width="160" height="124" rx="9"/><rect x="174" y="30" width="160" height="124" rx="9"/>
+        <rect x="8" y="162" width="160" height="124" rx="9"/><rect x="174" y="162" width="160" height="124" rx="9"/>
+      </g>
+      <g fill="#e6f6f3" stroke="none">
+        <rect x="9" y="31" width="158" height="40" rx="8"/><rect x="175" y="31" width="158" height="40" rx="8"/>
+        <rect x="9" y="163" width="158" height="40" rx="8"/><rect x="175" y="163" width="158" height="40" rx="8"/>
+      </g>
+      <g font-size="12.5" font-weight="800" fill="#134e4a" text-anchor="middle">
+        <text x="88" y="48"><tspan fill="#db2777" font-weight="800">S</tspan>cenario-based</text><text x="88" y="64">elements</text>
+        <text x="254" y="48"><tspan fill="#db2777" font-weight="800">C</tspan>lass-based</text><text x="254" y="64">elements</text>
+        <text x="88" y="180"><tspan fill="#db2777" font-weight="800">F</tspan>low-oriented</text><text x="88" y="196">elements</text>
+        <text x="254" y="180"><tspan fill="#db2777" font-weight="800">B</tspan>ehavioural</text><text x="254" y="196">elements</text>
+      </g>
+      <g font-size="11" fill="#1b1f2a">
+        <text x="18" y="90">Use cases – text</text><text x="18" y="106">Use-case diagrams</text><text x="18" y="122">Activity diagrams</text><text x="18" y="138">Swimlane diagrams</text>
+        <text x="184" y="90">Class diagrams</text><text x="184" y="106">Analysis packages</text><text x="184" y="122">CRC models</text><text x="184" y="138">Collaboration diagrams</text>
+        <text x="18" y="222">Data flow diagrams</text><text x="18" y="238">Control-flow diagrams</text><text x="18" y="254">Processing narratives</text>
+        <text x="184" y="222">State diagrams</text><text x="184" y="238">Sequence diagrams</text>
+      </g>
+      <!-- big arrow -->
+      <polygon points="344,142 364,142 364,126 394,158 364,190 364,174 344,174" fill="#0f766e"/>
+      <text x="369" y="210" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">design</text>
+      <!-- pyramid -->
+      <g stroke="#0f766e" stroke-width="1.6">
+        <polygon points="486,40 570,40 588,98 468,98" fill="#e6f6f3"/>
+        <polygon points="468,98 588,98 608,160 448,160" fill="#cdeee8"/>
+        <polygon points="448,160 608,160 628,222 428,222" fill="#a5ddd4"/>
+        <polygon points="428,222 628,222 648,284 408,284" fill="#7fcdbf"/>
+      </g>
+      <g font-size="12.5" font-weight="800" fill="#134e4a" text-anchor="middle">
+        <text x="528" y="64"><tspan fill="#db2777" font-weight="800">C</tspan>omponent-</text><text x="528" y="80">level design</text>
+        <text x="528" y="134"><tspan fill="#db2777" font-weight="800">I</tspan>nterface design</text>
+        <text x="528" y="196"><tspan fill="#db2777" font-weight="800">A</tspan>rchitectural design</text>
+        <text x="528" y="258"><tspan fill="#db2777" font-weight="800">D</tspan>ata/class design</text>
+      </g>
+      <text x="528" y="26" font-size="12.5" font-weight="800" fill="#134e4a" text-anchor="middle">Design model</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Translating the requirements model into the design model.</b> Four boxes on the left, a big arrow, a four-layer pyramid on the right with data/class design at the base.</figcaption>
+</figure>
+
+<h2 id="s12-left">Left side: the requirements model <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 kinds of requirements-model element</span></div>
+  <div class="hook-sent"><b>S</b>achin <b>C</b>an <b>F</b>ace <b>B</b>umrah</div>
+  <div class="hook-map"><span><i>S</i>Scenario-based</span><span><i>C</i>Class-based</span><span><i>F</i>Flow-oriented</span><span><i>B</i>Behavioural</span></div>
+</div>
+<ul>
+  <li><b><span class="ml">S</span>cenario-based:</b> how users interact with the system (use cases, activity and swimlane diagrams).</li>
+  <li><b><span class="ml">C</span>lass-based:</b> the objects the system handles, their attributes and relationships (class diagrams, CRC models).</li>
+  <li><b><span class="ml">F</span>low-oriented:</b> how data is transformed as it flows through the system (data flow and control-flow diagrams).</li>
+  <li><b><span class="ml">B</span>ehavioural:</b> how the system reacts to events, its states (state and sequence diagrams).</li>
+</ul>
+
+<h2 id="s12-right">Right side: the four design layers <span class="mk">2M</span></h2>
+<table>
+  <thead><tr><th style="width:19%">Design layer</th><th style="width:50%">What it defines</th><th>Built from</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">D</span>ata/class design</td><td>Turns analysis classes into <span class="kw">design class realisations</span> and the <b>data structures</b> needed to implement the software.</td><td class="a">Class-based elements: CRC objects, relationships, class attributes</td></tr>
+    <tr><td class="rh"><span class="ml">A</span>rchitectural design</td><td>The <b>relationships between major structural elements</b>, the <span class="kw">architectural styles and patterns</span> used, and the constraints on implementation: the "framework" of the system.</td><td class="a">The requirements model as a whole</td></tr>
+    <tr><td class="rh"><span class="ml">I</span>nterface design</td><td>How the software <span class="kw">communicates</span> with other systems and with the <b>people</b> who use it (a flow of information and a specific behaviour).</td><td class="a">Usage scenarios and behavioural models</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>omponent-level design</td><td>Turns structural elements of the architecture into a <span class="kw">procedural description</span> of each software component.</td><td class="a">Class-based, flow and behavioural models</td></tr>
+  </tbody>
+</table>
+<p><b>The process:</b> design is <span class="kw">iterative</span>. The first design is a high-level "blueprint", traceable to the requirements; each iteration refines it to a lower level of abstraction. Work goes <b>bottom-up</b> through the pyramid: data/class → architecture → interfaces → components. (Pressman's full design model also has <b>deployment-level</b> elements, added late.)</p>
+
+<h2 id="s12-why">Why the translation matters <span class="mk">1M</span></h2>
+<ul>
+  <li><b>Quality:</b> design is where <span class="kw">quality is fostered</span>. It gives representations that can be <b>assessed for quality</b> before any code is written.</li>
+  <li><b>Traceability:</b> it is the only way to <b>accurately translate stakeholders' requirements</b> into the finished product; every design element should trace back to a requirements element.</li>
+  <li><b>Foundation:</b> later coding, testing and support all build on the design. Without it the system may be <b>unstable</b>, fail when small changes are made, and be hard to test.</li>
+</ul>
+
+<div class="write" data-title="✎  Write it like this · 6 marks">
+  <div class="plan"><span>Translation diagram<em>2</em></span><span class="ar">→</span><span>4 requirements elements<em>1</em></span><span class="ar">→</span><span>4 design layers + inputs<em>2</em></span><span class="ar">→</span><span>Why: quality, traceability<em>1</em></span></div>
+</div>
+
+<div class="trap">
+  <p>Don't draw the pyramid upside down: <b>data/class design is the base</b>, component-level design is the top. The left side is the <b>requirements</b> model (S-C-F-B), not design.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 4 requirements-model elements and one diagram of each.</li>
+    <li>Name the 4 design layers from bottom to top.</li>
+    <li>Which design layer is built from usage scenarios and behavioural models?</li>
+  </ol>
+  <div class="ans">1) Scenario-based (use cases), class-based (class diagrams), flow-oriented (data flow diagrams), behavioural (state diagrams). 2) Data/class, architectural, interface, component-level. 3) Interface design.</div>
+</div>
+</section>
