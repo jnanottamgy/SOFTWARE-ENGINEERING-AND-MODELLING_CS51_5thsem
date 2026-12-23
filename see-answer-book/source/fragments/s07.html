@@ -1,0 +1,207 @@
+<section class="topic u2" id="s07">
+<header class="th">
+  <div class="th-num">7</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 2</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 8M</span><span class="mkc">2025 · 8M</span><span class="mkc">2026 · 8M</span></div>
+    <h1>Functional and non-functional requirements</h1>
+    <div class="th-q"><b>Write for:</b> "Define requirement. Explain functional and non-functional requirements. Mention the metrics for specifying non-functional requirements." (8 marks, the same question all three years)</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q3(a)</td><td>Define requirement. Explain functional and non-functional requirements. Mention the metrics for specifying non-functional requirements.</td><td class="m"><b>08</b></td></tr>
+  <tr><td class="yr">2025 · Q3(b)</td><td>Same wording as 2024 Q3(a).</td><td class="m"><b>08</b></td></tr>
+  <tr><td class="yr">2026 · Q4(a)</td><td>Same wording as 2024 Q3(a).</td><td class="m"><b>08</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 6 metrics for specifying non-functional requirements, in order</span></div>
+  <div class="hook-sent"><b>S</b>ix <b>S</b>mart <b>E</b>ngineers <b>R</b>arely <b>R</b>un <b>P</b>oorly</div>
+  <div class="hook-map"><span><i>S</i>Speed</span><span><i>S</i>Size</span><span><i>E</i>Ease of use</span><span><i>R</i>Reliability</span><span><i>R</i>Robustness</span><span><i>P</i>Portability</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">8M</span><div class="w">Define requirement (+ user vs system requirements in one line) → functional requirements with 2 examples → non-functional requirements: definition, the <b>P-O-E tree diagram</b>, one example per type → the <b>metrics table</b> (6 properties with their measures) and one goal turned into a testable requirement.<small>2024 Q3(a) · 2025 Q3(b) · 2026 Q4(a): all four sections below, nothing else needed</small></div></div>
+</div>
+
+<div class="def">
+  <p>The <b>requirements</b> for a system are the descriptions of the <b>services</b> that the system should provide and the <b>constraints</b> on its operation. The process of finding out, analysing, documenting and checking these services and constraints is called <b>requirements engineering (RE)</b>.</p>
+</div>
+
+<div class="think">
+  <p>A food-delivery app. "Search restaurants", "place an order", "track the rider" are what the app <b>does</b>: functional. "Opens in 2 seconds", "works 24×7", "follows the payment-data law" say <b>how well</b> and <b>under which rules</b>: non-functional.</p>
+</div>
+
+<h2 id="s07-req">What is a requirement? <span class="mk">1M</span></h2>
+<p>A requirement may range from a high-level abstract statement to a detailed, precise specification. Sommerville uses two levels:</p>
+<ul>
+  <li><b>User requirements:</b> statements in <span class="kw">natural language plus diagrams</span> of the services the system provides and its constraints. Written for customers and managers.</li>
+  <li><b>System requirements:</b> <span class="kw">detailed descriptions</span> of the system's functions, services and constraints; define exactly what to implement and may be part of the contract. Written for developers.</li>
+</ul>
+<p>Both levels are divided into <b>functional</b> and <b>non-functional</b> requirements.</p>
+
+<h2 id="s07-fr">Functional requirements <span class="mk">2M</span></h2>
+<div class="def">
+  <p><b>Functional requirements</b> are statements of the services the system should provide, how the system should react to particular inputs and how it should behave in particular situations. They may also state what the system should <b>not</b> do.</p>
+</div>
+<ul>
+  <li>They describe <span class="kw">what the system does</span>. They depend on the type of software, the expected users and the type of system.</li>
+  <li><b>Functional user requirements</b> are high-level and in plain language; <b>functional system requirements</b> give the details: inputs, outputs and exceptions.</li>
+  <li>They should be <b>complete</b>, <b>consistent</b> and <b>precise</b>: an ambiguous word like "search" (all clinics or one?) causes disputes, delay and cost.</li>
+</ul>
+<div class="eg" data-title="Example to quote · Mentcare (patient information system for mental health care)">
+  <ol style="margin-bottom:2pt">
+    <li>A user shall be able to search the appointments lists for all clinics.</li>
+    <li>The system shall generate each day, for each clinic, a list of patients who are expected to attend appointments that day.</li>
+    <li>Each staff member using the system shall be uniquely identified by his or her eight-digit employee number.</li>
+  </ol>
+</div>
+
+<h2 id="s07-nfr">Non-functional requirements and their types <span class="mk">3M</span></h2>
+<div class="def">
+  <p><b>Non-functional requirements</b> are constraints on the services or functions offered by the system, such as timing constraints, constraints on the development process and constraints imposed by standards. They often apply to the <b>system as a whole</b> rather than to individual features.</p>
+</div>
+<ul>
+  <li>They describe <span class="kw">system properties</span> such as reliability, response time and memory use, and may shape the whole architecture. One NFR (e.g. security) can create new FRs (e.g. a login facility).</li>
+  <li>They can be <b>more critical</b> than FRs: an aircraft system that fails its reliability requirement is not certified as safe, so it is useless.</li>
+</ul>
+
+<h3>Functional vs non-functional at a glance</h3>
+<table>
+  <thead><tr><th style="width:18%">Basis</th><th>Functional</th><th>Non-functional</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Answers</td><td><b>What</b> should the system do?</td><td><b>How well</b>, and under which constraints?</td></tr>
+    <tr><td class="rh">Scope</td><td>Usually one feature or service</td><td>Often the whole system</td></tr>
+    <tr><td class="rh">If not met</td><td class="g">Users can often work around it</td><td class="r">System may be useless (not certified, not used)</td></tr>
+    <tr><td class="rh">Checked by</td><td>Testing the output for given inputs</td><td>Measuring with metrics (next section)</td></tr>
+  </tbody>
+</table>
+
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 types of non-functional requirement (CIE-1 "P-O-E")</span></div>
+  <div class="hook-sent"><b>P</b>lease <b>O</b>rder <b>E</b>xtra</div>
+  <div class="hook-map"><span><i>P</i>Product</span><span><i>O</i>Organisational</span><span><i>E</i>External</span></div>
+</div>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 292" width="660" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#134e4a" stroke-width="1.4" fill="none">
+        <path d="M330 42 V52 M115 52 H545 M115 52 V62 M330 52 V62 M545 52 V62"/>
+        <path d="M41 102 V274 M41 124 H55 M41 154 H55 M41 244 H55 M41 274 H55"/>
+        <path d="M73 166 V214 M73 184 H91 M73 214 H91"/>
+        <path d="M256 102 V184 M256 124 H270 M256 154 H270 M256 184 H270"/>
+        <path d="M471 102 V184 M471 124 H485 M471 154 H485 M471 184 H485"/>
+        <path d="M503 196 V244 M503 214 H521 M503 244 H521"/>
+      </g>
+      <rect x="215" y="4" width="230" height="38" rx="9" fill="#0f766e" stroke="#134e4a" stroke-width="1.5"/>
+      <text x="330" y="28" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">Non-functional requirements</text>
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="1.8">
+        <rect x="25" y="62" width="180" height="40" rx="9"/>
+        <rect x="240" y="62" width="180" height="40" rx="9"/>
+        <rect x="455" y="62" width="180" height="40" rx="9"/>
+      </g>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#134e4a">
+        <text x="115" y="78"><tspan fill="#db2777" font-weight="800">P</tspan>roduct</text><text x="115" y="94">requirements</text>
+        <text x="330" y="78"><tspan fill="#db2777" font-weight="800">O</tspan>rganisational</text><text x="330" y="94">requirements</text>
+        <text x="545" y="78"><tspan fill="#db2777" font-weight="800">E</tspan>xternal</text><text x="545" y="94">requirements</text>
+      </g>
+      <g fill="#ffffff" stroke="#0f766e" stroke-width="1.3">
+        <rect x="55" y="112" width="130" height="24" rx="7"/>
+        <rect x="55" y="142" width="130" height="24" rx="7"/>
+        <rect x="91" y="172" width="130" height="24" rx="7" fill="#e6f6f3" stroke="#a5ddd4"/>
+        <rect x="91" y="202" width="130" height="24" rx="7" fill="#e6f6f3" stroke="#a5ddd4"/>
+        <rect x="55" y="232" width="130" height="24" rx="7"/>
+        <rect x="55" y="262" width="130" height="24" rx="7"/>
+        <rect x="270" y="112" width="130" height="24" rx="7"/>
+        <rect x="270" y="142" width="130" height="24" rx="7"/>
+        <rect x="270" y="172" width="130" height="24" rx="7"/>
+        <rect x="485" y="112" width="130" height="24" rx="7"/>
+        <rect x="485" y="142" width="130" height="24" rx="7"/>
+        <rect x="485" y="172" width="130" height="24" rx="7"/>
+        <rect x="521" y="202" width="130" height="24" rx="7" fill="#e6f6f3" stroke="#a5ddd4"/>
+        <rect x="521" y="232" width="130" height="24" rx="7" fill="#e6f6f3" stroke="#a5ddd4"/>
+      </g>
+      <g font-size="11.5" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <text x="120" y="128"><tspan fill="#db2777" font-weight="800">U</tspan>sability</text>
+        <text x="120" y="158"><tspan fill="#db2777" font-weight="800">E</tspan>fficiency</text>
+        <text x="156" y="188">Performance</text>
+        <text x="156" y="218">Space</text>
+        <text x="120" y="248"><tspan fill="#db2777" font-weight="800">D</tspan>ependability</text>
+        <text x="120" y="278"><tspan fill="#db2777" font-weight="800">S</tspan>ecurity</text>
+        <text x="335" y="128"><tspan fill="#db2777" font-weight="800">E</tspan>nvironmental</text>
+        <text x="335" y="158"><tspan fill="#db2777" font-weight="800">O</tspan>perational</text>
+        <text x="335" y="188"><tspan fill="#db2777" font-weight="800">D</tspan>evelopment</text>
+        <text x="550" y="128"><tspan fill="#db2777" font-weight="800">R</tspan>egulatory</text>
+        <text x="550" y="158"><tspan fill="#db2777" font-weight="800">E</tspan>thical</text>
+        <text x="550" y="188"><tspan fill="#db2777" font-weight="800">L</tspan>egislative</text>
+        <text x="586" y="218">Accounting</text>
+        <text x="586" y="248">Safety/security</text>
+      </g>
+      <g font-size="10.5" fill="#6b7385">
+        <text x="240" y="226"><tspan font-weight="700" fill="#134e4a">Product</tspan> = run-time behaviour</text>
+        <text x="240" y="246"><tspan font-weight="700" fill="#134e4a">Organisational</tspan> = policies, procedures</text>
+        <text x="240" y="266"><tspan font-weight="700" fill="#134e4a">External</tspan> = from outside the system</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Types of non-functional requirement.</b> Three branches (P-O-E). Each leaf is "… requirements"; shaded boxes are sub-types of efficiency and legislative.</figcaption>
+</figure>
+
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the leaves of each branch, in order</span></div>
+  <div class="hook-sent"><b>U</b> <b>E</b>at <b>D</b>osa <b>S</b>lowly · <b>E</b>very <b>O</b>ffice <b>D</b>ecides · the <b>REaL</b> world</div>
+  <div class="hook-map"><span><i>U</i>Usability</span><span><i>E</i>Efficiency</span><span><i>D</i>Dependability</span><span><i>S</i>Security</span><span><i>E</i>Environmental</span><span><i>O</i>Operational</span><span><i>D</i>Development</span><span><i>R</i>Regulatory</span><span><i>E</i>Ethical</span><span><i>L</i>Legislative</span></div>
+</div>
+
+<table>
+  <thead><tr><th style="width:17%">Type</th><th style="width:36%">Meaning</th><th>Mentcare example to quote</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">P</span>roduct</td><td>Specify or constrain the <span class="kw">run-time behaviour</span> of the software: usability, efficiency (performance, space), dependability, security.</td><td class="a">The system shall be available to all clinics during normal working hours (Mon–Fri, 08:30–17:30). Downtime within normal working hours shall not exceed five seconds in any one day.</td></tr>
+    <tr><td class="rh"><span class="ml">O</span>rganisational</td><td>Come from the <span class="kw">policies and procedures</span> of the customer's and developer's organisations: environmental, operational, development (language, IDE, process standards).</td><td class="a">Users of the Mentcare system shall identify themselves using their health authority identity card.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>xternal</td><td>Come from factors <span class="kw">outside the system</span> and its development process: regulatory, ethical, legislative (accounting, safety/security).</td><td class="a">The system shall implement patient privacy provisions as set out in HStan-03-2006-priv.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s07-met">Metrics for specifying non-functional requirements <span class="mk">2M</span></h2>
+<p>Users state NFRs as vague <b>goals</b> ("easy to use"), which cannot be tested. Write them as <b>verifiable requirements</b>: statements that use a <span class="kw">measure that can be objectively tested</span>. These are the measures:</p>
+<table>
+  <thead><tr><th style="width:15%">Property</th><th style="width:44%">Measure</th><th>How you would use it (our example)</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">S</span>peed</td><td>Processed transactions/second · User/event response time · Screen refresh time</td><td>Search results appear within 2 seconds.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>ize</td><td>Megabytes · Number of ROM chips</td><td>The app needs at most 100 MB of storage.</td></tr>
+    <tr><td class="rh"><span class="ml">E</span>ase of use</td><td>Training time · Number of help frames</td><td>A new user can place an order after 10 minutes of training.</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>eliability</td><td>Mean time to failure · Probability of unavailability · Rate of failure occurrence · Availability</td><td>Available 99.5% of the time each month.</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>obustness</td><td>Time to restart after failure · Percentage of events causing failure · Probability that data will be corrupted on failure</td><td>Restarts within 1 minute after a crash.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>ortability</td><td>Percentage of target-dependent statements · Number of target systems</td><td>Runs on both Android and iOS.</td></tr>
+  </tbody>
+</table>
+<div class="cols-2">
+  <div class="dis" data-title="✗  Goal (cannot be tested)">
+    <p>"The system should be easy to use by medical staff and should be organised in such a way that user errors are minimised."</p>
+  </div>
+  <div class="adv" data-title="✓  Verifiable NFR (has numbers)">
+    <p>"Medical staff shall be able to use all the system functions after two hours of training. After this training, the average number of errors made by experienced users shall not exceed two per hour of system use."</p>
+    <p class="small" style="margin-top:2pt">Slides say four hours; the 10th ed says two. Either is fine: the number earns the mark.</p>
+  </div>
+</div>
+
+<div class="write" data-title="✎  Write it like this · 8 marks">
+  <div class="plan"><span>Define requirement + user/system level<em>1</em></span><span class="ar">→</span><span>FR definition + 2 Mentcare examples<em>2</em></span><span class="ar">→</span><span>NFR definition + P-O-E tree + 1 example each<em>3</em></span><span class="ar">→</span><span>Metrics table (6 rows) + goal → testable NFR<em>2</em></span></div>
+  <p>Draw the tree first in the NFR part; it is the fastest 1.5 marks on the page. In the metrics table write at least two measures per property.</p>
+</div>
+
+<div class="trap">
+  <p>Don't mix the two lists. <b>Product, organisational, external</b> (Please Order Extra) are the <i>types</i> of NFR. <b>Speed, size, ease of use, reliability, robustness, portability</b> (Six Smart Engineers…) are the <i>metrics</i>. A metric without a number ("fast", "user-friendly") is still only a goal and gets no credit as a metric.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define functional and non-functional requirements in one line each.</li>
+    <li>Name the 3 types of NFR and give the Mentcare example for each.</li>
+    <li>Give the 6 metric properties in order and two measures for reliability.</li>
+    <li>"Users shall log in with their health authority ID card": which type of NFR?</li>
+  </ol>
+  <div class="ans">1) FR: services the system provides and how it reacts to inputs and behaves in situations. NFR: constraints on those services (timing, process, standards), often on the whole system. 2) Product (available 08:30–17:30, ≤ 5 s downtime), organisational (ID card), external (privacy standard HStan-03-2006-priv). 3) Speed, size, ease of use, reliability, robustness, portability; mean time to failure, availability. 4) Organisational.</div>
+</div>
+</section>

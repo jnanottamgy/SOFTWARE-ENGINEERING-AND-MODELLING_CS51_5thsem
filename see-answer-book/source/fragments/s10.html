@@ -1,0 +1,218 @@
+<section class="topic u2" id="s10">
+<header class="th">
+  <div class="th-num">10</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 2</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 8M</span><span class="mkc">2025 · 6M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>SRS document (IEEE structure)</h1>
+    <div class="th-q"><b>Write for:</b> define the SRS / requirements specification, then describe the structure of the requirements document based on the IEEE standard (the 8-mark version adds Sommerville's chapter-wise organisation).</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q4(a)</td><td>What is software requirement specification? Describe the structure of the requirements document and how it is organized based on IEEE standard.</td><td class="m"><b>08</b></td></tr>
+  <tr><td class="yr">2025 · Q3(c)</td><td>Define Requirement specification. Explain the structure of the IEEE software requirements specification document.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q2(a)</td><td>Define Software requirements document. How is the document structured based on the IEEE standard? <small>(asked under Unit I in 2026)</small></td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 parts of the IEEE SRS, in order</span></div>
+  <div class="hook-sent"><b>I</b> <b>G</b>ot <b>S</b>elected <b>A</b>t <b>I</b>nfosys</div>
+  <div class="hook-map"><span><i>I</i>Introduction</span><span><i>G</i>General description</span><span><i>S</i>Specific requirements</span><span><i>A</i>Appendices</span><span><i>I</i>Index</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition + what it is / is not (1) · IEEE structure diagram and the 5 parts with their sub-sections (4) · who uses the SRS, 5 readers (1).<small>2025 Q3(c) · 2026 Q2(a)</small></div></div>
+  <div class="row"><span class="m">8M</span><div class="w">Everything in 6M <b>plus</b> Sommerville's 10-chapter organisation of the document, one line per chapter (2). This answers "how it is organized".<small>2024 Q4(a)</small></div></div>
+</div>
+
+<div class="def">
+  <p>The <b>software requirements document</b>, also called the <b>software requirements specification (SRS)</b>, is an <b>official statement of what the system developers should implement</b>. It includes both the <b>user requirements</b> and a detailed specification of the <b>system requirements</b>.</p>
+  <p><b>Requirements specification</b> is the process of <b>writing down the user and system requirements</b> in a requirements document.</p>
+</div>
+
+<div class="think">
+  <p>A wedding caterer's order sheet says <b>what</b> is wanted (300 guests, veg menu, lunch at 1 pm), not <b>how</b> to cook. The family checks it, the manager plans from it, the cooks follow it, and everyone checks the food against it.</p>
+</div>
+
+<h2 id="s10-what">What the SRS is, and is not <span class="mk">1M</span></h2>
+<ul>
+  <li>It is the <span class="kw">agreed statement</span> of the system requirements, organised so that <b>both customers and developers</b> can use it.</li>
+  <li>It is <b>not a design document</b>. It says <span class="kw">WHAT</span> the system should do, not <b>HOW</b> it should do it.</li>
+  <li>It is <b>essential</b> when the system is <b>outsourced</b>, when <b>different teams</b> build different parts, or when a <b>detailed analysis</b> of requirements is required (e.g. critical systems).</li>
+  <li>The detail depends on the type of system and the process: <b>incremental / agile</b> projects keep less detail (agile teams use user stories instead), <b>critical</b> and <b>outsourced</b> systems need full detail.</li>
+</ul>
+
+<h2 id="s10-ieee">IEEE structure of the SRS <span class="mk">4M</span></h2>
+<p>The IEEE standard for SRS (<b>IEEE/ANSI 830-1998</b>) organises the document into <span class="kw">five parts</span>. Sommerville notes such standards suit <b>large systems engineering projects</b>, and must be adapted for smaller systems.</p>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 334" width="660" xmlns="http://www.w3.org/2000/svg">
+      <!-- title bar -->
+      <rect x="10" y="6" width="660" height="30" rx="7" fill="#134e4a"/>
+      <text x="340" y="26" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">Software Requirements Specification · IEEE/ANSI 830-1998</text>
+      <!-- left part boxes -->
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="2">
+        <rect x="10" y="44" width="196" height="64" rx="8"/>
+        <rect x="10" y="114" width="196" height="64" rx="8"/>
+        <rect x="10" y="184" width="196" height="64" rx="8"/>
+        <rect x="10" y="254" width="196" height="34" rx="8"/>
+        <rect x="10" y="294" width="196" height="34" rx="8"/>
+      </g>
+      <!-- right detail boxes -->
+      <g fill="#ffffff" stroke="#a5ddd4" stroke-width="1.5">
+        <rect x="216" y="44" width="454" height="64" rx="8"/>
+        <rect x="216" y="114" width="454" height="64" rx="8"/>
+        <rect x="216" y="184" width="454" height="64" rx="8"/>
+        <rect x="216" y="254" width="454" height="34" rx="8"/>
+        <rect x="216" y="294" width="454" height="34" rx="8"/>
+      </g>
+      <!-- number badges -->
+      <g fill="#0f766e">
+        <circle cx="32" cy="76" r="11"/><circle cx="32" cy="146" r="11"/><circle cx="32" cy="216" r="11"/><circle cx="32" cy="271" r="11"/><circle cx="32" cy="311" r="11"/>
+      </g>
+      <g font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">
+        <text x="32" y="80">1</text><text x="32" y="150">2</text><text x="32" y="220">3</text><text x="32" y="275">4</text><text x="32" y="315">5</text>
+      </g>
+      <!-- part names -->
+      <g font-size="13" font-weight="800" fill="#134e4a">
+        <text x="52" y="81"><tspan fill="#db2777" font-weight="800">I</tspan>ntroduction</text>
+        <text x="52" y="143"><tspan fill="#db2777" font-weight="800">G</tspan>eneral</text>
+        <text x="52" y="159">description</text>
+        <text x="52" y="213"><tspan fill="#db2777" font-weight="800">S</tspan>pecific</text>
+        <text x="52" y="229">requirements</text>
+        <text x="52" y="276"><tspan fill="#db2777" font-weight="800">A</tspan>ppendices</text>
+        <text x="52" y="316"><tspan fill="#db2777" font-weight="800">I</tspan>ndex</text>
+      </g>
+      <!-- details -->
+      <g font-size="11" fill="#1b1f2a">
+        <text x="228" y="63">1.1 <tspan fill="#db2777" font-weight="800">P</tspan>urpose of the document</text>
+        <text x="470" y="63">1.2 <tspan fill="#db2777" font-weight="800">S</tspan>cope of the product</text>
+        <text x="228" y="80">1.3 <tspan fill="#db2777" font-weight="800">D</tspan>efinitions, acronyms, abbreviations</text>
+        <text x="470" y="80">1.4 <tspan fill="#db2777" font-weight="800">R</tspan>eferences</text>
+        <text x="228" y="97">1.5 <tspan fill="#db2777" font-weight="800">O</tspan>verview of the rest of the document</text>
+
+        <text x="228" y="133">2.1 <tspan fill="#db2777" font-weight="800">P</tspan>roduct perspective</text>
+        <text x="470" y="133">2.2 <tspan fill="#db2777" font-weight="800">P</tspan>roduct functions</text>
+        <text x="228" y="150">2.3 <tspan fill="#db2777" font-weight="800">U</tspan>ser characteristics</text>
+        <text x="470" y="150">2.4 <tspan fill="#db2777" font-weight="800">G</tspan>eneral constraints</text>
+        <text x="228" y="167">2.5 <tspan fill="#db2777" font-weight="800">A</tspan>ssumptions and dependencies</text>
+
+        <text x="228" y="203" font-weight="700">Functional, non-functional and interface requirements</text>
+        <text x="228" y="220">also performance, logical database, design constraints, quality attributes</text>
+        <text x="228" y="237" fill="#6b7385" font-style="italic">the biggest part · no fixed structure (varies by organisation)</text>
+
+        <text x="228" y="275">Extra supporting information</text>
+        <text x="228" y="315">Alphabetic index of terms</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Structure of the IEEE SRS.</b> Five numbered boxes on the left (I-G-S-A-I), sub-sections on the right.</figcaption>
+</figure>
+
+<div class="cols-2">
+  <div class="hook sm" style="margin:2pt 0 6pt">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 sub-sections of the Introduction</span></div>
+    <div class="hook-sent"><b>P</b>lease <b>S</b>end <b>D</b>osa <b>R</b>ight <b>O</b>ver</div>
+    <div class="hook-map"><span><i>P</i>Purpose</span><span><i>S</i>Scope</span><span><i>D</i>Definitions, acronyms</span><span><i>R</i>References</span><span><i>O</i>Overview</span></div>
+  </div>
+  <div class="hook sm" style="margin:2pt 0 6pt">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 sub-sections of the General description</span></div>
+    <div class="hook-sent"><b>P</b>apa <b>P</b>ays <b>U</b>sing <b>G</b>Pay <b>A</b>pp</div>
+    <div class="hook-map"><span><i>P</i>Product perspective</span><span><i>P</i>Product functions</span><span><i>U</i>User characteristics</span><span><i>G</i>General constraints</span><span><i>A</i>Assumptions, dependencies</span></div>
+  </div>
+</div>
+<ol class="steps">
+  <li><b><span class="ml">I</span>ntroduction:</b> sets the scene for every reader: <b>purpose</b> of the document, <b>scope</b> of the product, <b>definitions</b>, acronyms and abbreviations, <b>references</b>, and an <b>overview</b> of the rest of the document.</li>
+  <li><b><span class="ml">G</span>eneral description:</b> a big-picture view before the detail: <b>product perspective</b> (where it fits with other systems), <b>product functions</b>, <b>user characteristics</b>, <b>general constraints</b>, and <b>assumptions and dependencies</b>.</li>
+  <li><b><span class="ml">S</span>pecific requirements:</b> the <span class="kw">main and biggest part</span>. It covers <b>functional, non-functional and interface</b> requirements, and may also give performance, logical database requirements, design constraints and quality characteristics. The standard does <b>not</b> fix one structure for it, because organisations differ.</li>
+  <li><b><span class="ml">A</span>ppendices:</b> supporting information that does not fit in the main text.</li>
+  <li><b><span class="ml">I</span>ndex:</b> an alphabetic index so readers can find terms quickly.</li>
+</ol>
+
+<h2 id="s10-users">Who uses the SRS <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 users of the requirements document</span></div>
+  <div class="hook-sent"><b>C</b>an <b>M</b>y <b>E</b>ngineers <b>T</b>est <b>M</b>aggi?</div>
+  <div class="hook-map"><span><i>C</i>System customers</span><span><i>M</i>Managers</span><span><i>E</i>System engineers</span><span><i>T</i>System test engineers</span><span><i>M</i>System maintenance engineers</span></div>
+</div>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 150" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="s10-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+      <rect x="170" y="4" width="320" height="32" rx="8" fill="#134e4a"/>
+      <text x="330" y="25" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle">Software requirements document</text>
+      <path d="M330 36 V46 M66 46 H594" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+      <g stroke="#0f766e" stroke-width="1.6" fill="none" marker-end="url(#s10-ah)">
+        <path d="M66 46 V58"/><path d="M196 46 V58"/><path d="M318 46 V58"/><path d="M446 46 V58"/><path d="M594 46 V58"/>
+      </g>
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="1.6">
+        <rect x="8" y="60" width="116" height="44" rx="8"/><rect x="140" y="60" width="112" height="44" rx="8"/>
+        <rect x="262" y="60" width="112" height="44" rx="8"/><rect x="384" y="60" width="124" height="44" rx="8"/>
+        <rect x="518" y="60" width="138" height="44" rx="8"/>
+      </g>
+      <g font-size="11.5" font-weight="700" fill="#134e4a" text-anchor="middle">
+        <text x="66" y="78">System</text><text x="66" y="94"><tspan fill="#db2777" font-weight="800">C</tspan>ustomers</text>
+        <text x="196" y="86"><tspan fill="#db2777" font-weight="800">M</tspan>anagers</text>
+        <text x="318" y="78">System</text><text x="318" y="94"><tspan fill="#db2777" font-weight="800">E</tspan>ngineers</text>
+        <text x="446" y="78">System</text><text x="446" y="94"><tspan fill="#db2777" font-weight="800">T</tspan>est engineers</text>
+        <text x="587" y="78">System</text><text x="587" y="94"><tspan fill="#db2777" font-weight="800">M</tspan>aintenance eng.</text>
+      </g>
+      <g font-size="10.5" fill="#3a4152" text-anchor="middle">
+        <text x="66" y="122">specify and check</text><text x="66" y="136">requirements, ask changes</text>
+        <text x="196" y="122">plan the bid and</text><text x="196" y="136">the development</text>
+        <text x="318" y="122">understand what</text><text x="318" y="136">to develop</text>
+        <text x="446" y="122">develop validation</text><text x="446" y="136">tests</text>
+        <text x="587" y="122">understand the system</text><text x="587" y="136">and its parts</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Users of a requirements document.</b> One box on top, five readers below, one line each on how they use it.</figcaption>
+</figure>
+<p class="small">Because the readers are so different, the SRS is a <b>compromise</b>: simple enough for customers, precise enough for developers and testers, and it should say how the system may <b>evolve</b>.</p>
+
+<h2 id="s10-chapters">How the document is organised: Sommerville's chapters <span class="mk only">8M only · 2M</span></h2>
+<p>Sommerville (10th ed) gives <b>one possible organisation based on the IEEE standard</b>, extended with information about predicted system evolution:</p>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 10 chapters (from the CIE-1 guide)</span></div>
+  <div class="hook-sent"><b>P</b><b>I</b><b>G</b>-<b>U</b>, four S's: <b>S</b><b>S</b><b>S</b><b>S</b>, then <b>A</b><b>I</b></div>
+  <div class="hook-map"><span><i>P</i>Preface</span><span><i>I</i>Introduction</span><span><i>G</i>Glossary</span><span><i>U</i>User requirements definition</span><span><i>S</i>System architecture</span><span><i>S</i>System requirements specification</span><span><i>S</i>System models</span><span><i>S</i>System evolution</span><span><i>A</i>Appendices</span><span><i>I</i>Index</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:4%">#</th><th style="width:33%">Chapter</th><th>What it contains</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td class="rh"><span class="ml">P</span>reface</td><td>Expected readers; version history, reasons and summary of changes.</td></tr>
+    <tr><td>2</td><td class="rh"><span class="ml">I</span>ntroduction</td><td>Need for the system, its functions, fit with other systems and goals.</td></tr>
+    <tr><td>3</td><td class="rh"><span class="ml">G</span>lossary</td><td>Defines technical terms; assumes nothing about the reader's expertise.</td></tr>
+    <tr><td>4</td><td class="rh"><span class="ml">U</span>ser requirements definition</td><td>User services and non-functional requirements, in customers' language.</td></tr>
+    <tr><td>5</td><td class="rh"><span class="ml">S</span>ystem architecture</td><td>High-level view of functions across modules; reused parts marked.</td></tr>
+    <tr><td>6</td><td class="rh"><span class="ml">S</span>ystem requirements specification</td><td>Detailed functional and non-functional requirements; interfaces.</td></tr>
+    <tr><td>7</td><td class="rh"><span class="ml">S</span>ystem models</td><td>Graphical models: object, data-flow, semantic data models.</td></tr>
+    <tr><td>8</td><td class="rh"><span class="ml">S</span>ystem evolution</td><td>Assumptions and expected changes (hardware, user needs).</td></tr>
+    <tr><td>9</td><td class="rh"><span class="ml">A</span>ppendices</td><td>Detailed extra information, e.g. hardware and database descriptions.</td></tr>
+    <tr><td>10</td><td class="rh"><span class="ml">I</span>ndex</td><td>Alphabetic index; maybe indexes of diagrams and functions.</td></tr>
+  </tbody>
+</table>
+<p class="small">A long document for a complex system built by several companies uses all chapters. An in-house product leaves many out and focuses on user requirements and high-level non-functional requirements.</p>
+
+<div class="write" data-title="✎  Write it like this · 6 marks and 8 marks">
+  <p style="margin:0"><b>6 marks</b> (2025, 2026)</p>
+  <div class="plan"><span>Definition + "what, not how"<em>1</em></span><span class="ar">→</span><span>IEEE structure diagram<em>1.5</em></span><span class="ar">→</span><span>5 parts with sub-sections<em>2.5</em></span><span class="ar">→</span><span>5 users of the SRS<em>1</em></span></div>
+  <p style="margin:4pt 0 0"><b>8 marks</b> (2024)</p>
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>IEEE diagram<em>1.5</em></span><span class="ar">→</span><span>5 parts<em>2.5</em></span><span class="ar">→</span><span>10-chapter table<em>2</em></span><span class="ar">→</span><span>Users<em>1</em></span></div>
+</div>
+
+<div class="trap">
+  <p>Two structures exist, and both are accepted. The <b>IEEE 830 outline</b> has <b>5 parts</b> (I Got Selected At Infosys). Sommerville's <b>10 chapters</b> (PIG-U, SSSS, AI) are "based on the IEEE standard". If the question says "IEEE", draw the 5-part diagram first; add the 10 chapters for 8 marks. Never put design detail ("how") in an SRS.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define the SRS in one sentence. Does it say what or how?</li>
+    <li>Name the 5 parts of the IEEE SRS and the 5 sub-sections of the Introduction.</li>
+    <li>Name the 5 sub-sections of the General description.</li>
+    <li>Who are the 5 users of the requirements document?</li>
+  </ol>
+  <div class="ans">1) An official statement of what the system developers should implement; what, not how. 2) Introduction, General description, Specific requirements, Appendices, Index; Purpose, Scope, Definitions/acronyms/abbreviations, References, Overview. 3) Product perspective, Product functions, User characteristics, General constraints, Assumptions and dependencies. 4) System customers, managers, system engineers, system test engineers, system maintenance engineers.</div>
+</div>
+</section>

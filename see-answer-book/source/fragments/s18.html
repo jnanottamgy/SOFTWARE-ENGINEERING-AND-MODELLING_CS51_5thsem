@@ -1,0 +1,235 @@
+<section class="topic u4" id="s18">
+<header class="th">
+  <div class="th-num">18</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 6M</span><span class="mkc">2026 · 7M</span></div>
+    <h1>Test-driven development (TDD)</h1>
+    <div class="th-q"><b>Write for:</b> the 2026 7-mark question (concept, process, advantages, challenges in agile). The 2024 "role in the development process" part has its own section below.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q7(a)</td><td>Define Test-driven development (TDD) and explain its role in the software development process?</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q8(c)</td><td>Describe the fundamental Test-driven development process and the benefits of test-driven development.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q7(b)</td><td>Describe the concept of Test-Driven Development (TDD). Discuss its advantages and challenges in agile environments.</td><td class="m"><b>07</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 steps of the TDD process, in order</span></div>
+  <div class="hook-sent"><b>I</b> <b>W</b>ill <b>R</b>un <b>I</b>t <b>P</b>erfectly</div>
+  <div class="hook-map"><span><i>I</i>Identify new functionality</span><span><i>W</i>Write an automated test</span><span><i>R</i>Run all tests (it fails)</span><span><i>I</i>Implement and re-run</span><span><i>P</i>Pass → next piece</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) + process diagram and 5 steps (2) + <b>role in the development process</b>, S-A-F-E (2) + the 4 benefits in one line (1).<small>2024 Q7(a)</small></div></div>
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) + process diagram (1.5) + the 5 steps (1.5) + the 4 <b>benefits</b>, one line each (2).<small>2025 Q8(c)</small></div></div>
+  <div class="row"><span class="m">7M</span><div class="w">Definition (1) + red–green–refactor (0.5) + process diagram and steps (2) + 4 <b>advantages</b> (1.5) + 5 <b>challenges in agile</b>, T-U-L-I-P (2).<small>2026 Q7(b)</small></div></div>
+</div>
+
+<div class="def" data-title="Definition · 1 mark · write it word for word">
+  <p><b>Test-driven development (TDD)</b> is an approach to program development in which you <b>interleave testing and code development</b>. You <b>write the test before you write the code</b>. The code is developed in <b>small increments</b>, together with a test for each increment, and you do not move on to the next increment until the code <b>passes its test</b>. It was introduced as part of <b>Extreme Programming (XP)</b>, but is now used in both agile and plan-driven processes.</p>
+</div>
+
+<div class="think">
+  <p>A cricket coach in the nets sets a small target first: "play 6 balls straight". You try and miss (fail), fix your stance and try again until you hit the target (pass). Then the coach sets the next target. The target comes <b>before</b> the practice, just as the test comes before the code.</p>
+</div>
+
+<h2 id="s18-process">The TDD process <span class="mk">2M</span> <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 190" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s18-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+        <marker id="s18-ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker>
+        <marker id="s18-ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker>
+      </defs>
+      <!-- pass loop back to Identify -->
+      <path d="M420 97 V35 H194" fill="none" stroke="#15803d" stroke-width="1.8" marker-end="url(#s18-ahg)"/>
+      <text x="306" y="27" font-size="11.5" font-weight="800" text-anchor="middle" fill="#15803d"><tspan fill="#db2777">p</tspan>ass: all tests pass</text>
+      <!-- re-run loop from Implement back to Run test -->
+      <path d="M580 146 V176 H295 V139" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s18-ah)"/>
+      <text x="440" y="169" font-size="10.5" text-anchor="middle" fill="#1e3a8a">re-run all the tests</text>
+      <!-- boxes -->
+      <g fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2">
+        <rect x="20" y="12" width="172" height="46" rx="23"/>
+        <rect x="40" y="94" width="140" height="42" rx="21"/>
+        <rect x="230" y="94" width="130" height="42" rx="21"/>
+        <rect x="490" y="84" width="180" height="62" rx="26"/>
+      </g>
+      <path d="M420 97 L438 115 L420 133 L402 115 Z" fill="#fff" stroke="#1d4ed8" stroke-width="2"/>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#1e3a8a">
+        <text x="106" y="31"><tspan fill="#db2777" font-weight="800">I</tspan>dentify new</text><text x="106" y="47">functionality</text>
+        <text x="110" y="120"><tspan fill="#db2777" font-weight="800">W</tspan>rite test</text>
+        <text x="295" y="120"><tspan fill="#db2777" font-weight="800">R</tspan>un test</text>
+        <text x="580" y="105"><tspan fill="#db2777" font-weight="800">I</tspan>mplement</text><text x="580" y="120">functionality and</text><text x="580" y="135">refactor</text>
+      </g>
+      <!-- straight arrows -->
+      <g stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s18-ah)">
+        <line x1="106" y1="58" x2="106" y2="92"/>
+        <line x1="180" y1="115" x2="228" y2="115"/>
+        <line x1="360" y1="115" x2="400" y2="115"/>
+      </g>
+      <line x1="438" y1="115" x2="488" y2="115" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#s18-ahr)"/>
+      <text x="462" y="108" font-size="11.5" font-weight="800" text-anchor="middle" fill="#b91c1c">fail</text>
+      <!-- note -->
+      <g font-size="10" fill="#6b7385" text-anchor="middle">
+        <text x="560" y="34">The first run always fails:</text>
+        <text x="560" y="48">the code doesn't exist yet.</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Test-driven development process.</b> Identify → write test → run test → pass or fail? Fail loops through "implement and refactor" back to run test; pass goes back to identify.</figcaption>
+</figure>
+
+<ol class="steps">
+  <li><b><span class="ml">I</span>dentify</b> the increment of functionality that is needed. It should be small: a few lines of code.</li>
+  <li><b><span class="ml">W</span>rite an automated test</b> for this functionality. <i>Automated</i> means a test framework (such as <span class="kw">JUnit</span>) runs it and reports pass or fail.</li>
+  <li><b><span class="ml">R</span>un the test</b> along with all the other tests already written. The new test <span class="kw">fails</span> at first, because the code doesn't exist yet. This shows the test really adds something new.</li>
+  <li><b><span class="ml">I</span>mplement</b> the functionality and <b>re-run the test</b>. This may include refactoring (cleaning up) existing code.</li>
+  <li><b><span class="ml">P</span>ass:</b> once <span class="kw">all tests run successfully</span>, move on to the next chunk of functionality.</li>
+</ol>
+
+<h2 id="s18-cycle">The concept: red, green, refactor <span class="mk">0.5M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the TDD cycle you repeat for every small piece</span></div>
+  <div class="hook-sent"><b>R</b>ed, <b>G</b>reen, <b>R</b>efactor</div>
+  <div class="hook-map"><span><i>R</i>Red: write a failing test</span><span><i>G</i>Green: make it pass</span><span><i>R</i>Refactor: clean the code</span></div>
+  <div class="hook-note">Like a traffic light: red = stop, the test fails; green = go, it passes; then tidy up before the next signal.</div>
+</div>
+
+<div class="cols-2" style="grid-template-columns:0.82fr 1.18fr;align-items:start">
+  <figure class="fig" style="margin:0">
+    <div class="canvas">
+      <svg viewBox="0 0 300 222" width="290" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="s18-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+        </defs>
+        <g fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s18-ah2)">
+          <path d="M188 66 Q 222 80 224 122"/>
+          <path d="M204 180 Q 150 206 96 180"/>
+          <path d="M76 122 Q 78 80 112 66"/>
+        </g>
+        <circle cx="150" cy="52" r="40" fill="#fef2f2" stroke="#ef4444" stroke-width="2.2"/>
+        <circle cx="240" cy="160" r="40" fill="#ecfdf3" stroke="#22c55e" stroke-width="2.2"/>
+        <circle cx="60" cy="160" r="40" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2.2"/>
+        <g font-size="13" font-weight="800" text-anchor="middle">
+          <text x="150" y="50" fill="#b91c1c"><tspan fill="#db2777">R</tspan>ed</text>
+          <text x="240" y="158" fill="#15803d"><tspan fill="#db2777">G</tspan>reen</text>
+          <text x="60" y="158" fill="#1e3a8a"><tspan fill="#db2777">R</tspan>efactor</text>
+        </g>
+        <g font-size="10" text-anchor="middle" fill="#1b1f2a">
+          <text x="150" y="66">test fails</text>
+          <text x="240" y="174">test passes</text>
+          <text x="60" y="174">clean code</text>
+        </g>
+        <g font-size="10" fill="#1e3a8a">
+          <text x="214" y="70">make it pass</text>
+          <text x="150" y="214" text-anchor="middle">tidy up, tests stay green</text>
+          <text x="86" y="70" text-anchor="end">next test</text>
+        </g>
+        <text x="150" y="128" font-size="10" text-anchor="middle" fill="#6b7385">repeat</text>
+      </svg>
+    </div>
+    <figcaption><b>Red → green → refactor.</b> One turn = one small piece of functionality.</figcaption>
+  </figure>
+  <div class="eg" data-title="Example to quote · calculateGrade(92) → 'A'" style="margin:0">
+    <p><b style="color:#b91c1c">1 Red:</b> write the test first. Run it: it <b>fails</b>, because <code>calculateGrade</code> doesn't exist yet.</p>
+<pre style="font-family:'DejaVu Sans Mono',monospace;font-size:7.9pt;line-height:1.45;background:#fff;border:1px solid #fcd34d;border-radius:6pt;padding:4pt 7pt;margin:2pt 0 5pt;white-space:pre;overflow:hidden">@Test void marks92GetsA() {
+  assertEquals('A', calculateGrade(92));
+}</pre>
+    <p><b style="color:#15803d">2 Green:</b> write just enough code. Run all tests: they <b>pass</b>.</p>
+<pre style="font-family:'DejaVu Sans Mono',monospace;font-size:7.9pt;line-height:1.45;background:#fff;border:1px solid #fcd34d;border-radius:6pt;padding:4pt 7pt;margin:2pt 0 5pt;white-space:pre;overflow:hidden">char calculateGrade(int marks) {
+  if (marks &gt;= 90) return 'A';
+  return '?';   // other grades: next tests
+}</pre>
+    <p><b style="color:#1e3a8a">3 Refactor:</b> e.g. give the magic number <code>90</code> the name <code>A_MIN</code>; run again, still green. Next turn: a test for grade 'B'.</p>
+  </div>
+</div>
+
+<h2 id="s18-benefits">Benefits (advantages) of TDD <span class="mk">1.5M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 benefits of TDD</span></div>
+  <div class="hook-sent"><b>C</b>ode <b>R</b>uns <b>S</b>o <b>S</b>moothly</div>
+  <div class="hook-map"><span><i>C</i>Code coverage</span><span><i>R</i>Regression testing</span><span><i>S</i>Simplified debugging</span><span><i>S</i>System documentation</span></div>
+</div>
+<div class="adv" data-title="✓  Benefits · 4 points">
+  <ul>
+    <li><b><span class="ml">C</span>ode coverage:</b> every code segment you write has <span class="kw">at least one test</span>, so all code is executed by some test, and defects are found early in development.</li>
+    <li><b><span class="ml">R</span>egression testing:</b> a regression test suite grows as the program grows. Re-running it checks that <span class="kw">changes have not broken old code</span>. Sommerville calls the lower cost of regression testing the most important benefit.</li>
+    <li><b><span class="ml">S</span>implified debugging:</b> when a test fails, the problem is clearly in <span class="kw">the code you just wrote</span>, so you don't need a debugger to find it.</li>
+    <li><b><span class="ml">S</span>ystem documentation:</b> the tests act as documentation that describes <span class="kw">what the code should be doing</span>. Reading the tests makes the code easier to understand.</li>
+  </ul>
+</div>
+
+<h2 id="s18-agile">Challenges of TDD in agile environments <span class="mk">2M</span> <span class="mk only">2026</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 challenges of TDD in agile</span></div>
+  <div class="hook-sent">TDD in agile is not a bed of <b>T</b><b>U</b><b>L</b><b>I</b><b>P</b>s</div>
+  <div class="hook-map"><span><i>T</i>Time pressure → shortcuts</span><span><i>U</i>User interface code</span><span><i>L</i>Legacy and large reused code</span><span><i>I</i>Interleaved threads</span><span><i>P</i>Proof of completeness missing</span></div>
+</div>
+<div class="dis" data-title="✗  Challenges · 5 points">
+  <ul>
+    <li><b><span class="ml">T</span>ime pressure:</b> in short sprints, programmers prefer programming to testing and may <span class="kw">take shortcuts</span>, e.g. write incomplete tests that don't check all possible exceptions.</li>
+    <li><b><span class="ml">U</span>ser interface code:</b> some tests are hard to write incrementally. For a complex user interface, it is difficult to write unit tests for the <span class="kw">display logic</span> and the workflow between screens.</li>
+    <li><b><span class="ml">L</span>egacy and large reused components:</b> they cannot be broken into small testable increments, so they must be tested as a whole.</li>
+    <li><b><span class="ml">I</span>nterleaved threads:</b> TDD may not work well for <span class="kw">multithreaded systems</span>. Threads interleave differently in different test runs, so the same test can give different results.</li>
+    <li><b><span class="ml">P</span>roof of completeness missing:</b> it is hard to judge whether the test set is complete. Passing every test does not prove the system meets its requirements, so <span class="kw">system testing is still needed</span>. When user stories change, the tests must be changed too.</li>
+  </ul>
+</div>
+
+<h2 id="s18-role">Role of TDD in the software development process <span class="mk only">2024 · 2M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 roles TDD plays in development</span></div>
+  <div class="hook-sent">TDD keeps development <b>S</b><b>A</b><b>F</b><b>E</b></div>
+  <div class="hook-map"><span><i>S</i>Specification first</span><span><i>A</i>Agile, incremental growth</span><span><i>F</i>Faults found early</span><span><i>E</i>Easy, safe change</span></div>
+</div>
+<ul>
+  <li><b><span class="ml">S</span>pecification first:</b> to write a test you must understand what the code is meant to do. TDD helps programmers <span class="kw">clarify their ideas</span> of what each code segment should do, and the tests become its specification.</li>
+  <li><b><span class="ml">A</span>gile, incremental growth:</b> TDD is the testing practice of <b>XP</b> and other agile methods. The program grows in small, tested increments, and each increment is integrated only when all tests pass. It can also be used in plan-driven processes.</li>
+  <li><b><span class="ml">F</span>aults found early:</b> TDD is part of <b>development testing</b>. Each fault is found within minutes, at unit level, where it is cheapest to fix.</li>
+  <li><b><span class="ml">E</span>asy, safe change:</b> the automated test suite is a safety net for <span class="kw">refactoring</span> and <b>continuous integration</b>: any change that breaks old code is caught at once.</li>
+</ul>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 96" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s18-ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+      </defs>
+      <rect x="10" y="10" width="250" height="56" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+      <text x="135" y="33" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">Development testing</text>
+      <text x="135" y="52" font-size="11" fill="#fff" text-anchor="middle">TDD works here: test-first, by developers</text>
+      <rect x="300" y="10" width="170" height="56" rx="10" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="385" y="33" font-size="12.5" font-weight="800" fill="#1e3a8a" text-anchor="middle">Release testing</text>
+      <text x="385" y="52" font-size="11" fill="#1e3a8a" text-anchor="middle">separate test team</text>
+      <rect x="510" y="10" width="160" height="56" rx="10" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="590" y="33" font-size="12.5" font-weight="800" fill="#1e3a8a" text-anchor="middle">User testing</text>
+      <text x="590" y="52" font-size="11" fill="#1e3a8a" text-anchor="middle">alpha, beta, acceptance</text>
+      <g stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s18-ah3)">
+        <line x1="260" y1="38" x2="298" y2="38"/><line x1="470" y1="38" x2="508" y2="38"/>
+      </g>
+      <text x="340" y="86" font-size="10" fill="#6b7385" text-anchor="middle">TDD replaces much of unit testing, but the later stages are still needed</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Where TDD fits.</b> It is a development-testing practice; release and user testing still follow.</figcaption>
+</figure>
+
+<div class="write" data-title="✎  Write it like this · 7 marks (2026)">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Red–green–refactor<em>0.5</em></span><span class="ar">→</span><span>Process diagram + 5 steps<em>2</em></span><span class="ar">→</span><span>4 advantages<em>1.5</em></span><span class="ar">→</span><span>5 challenges in agile<em>2</em></span></div>
+  <p><b>2024 · 6 marks:</b> definition (1) + process diagram and steps (2) + the four SAFE roles with the "where TDD fits" strip (2) + benefits in one line (1).</p>
+  <p><b>2025 · 6 marks:</b> definition (1) + process diagram (1.5) + 5 steps (1.5) + 4 benefits, one line each (2).</p>
+</div>
+
+<div class="trap">
+  <p>Writing the code first and the tests afterwards is <b>not TDD</b>; that is just unit testing. In TDD the test comes <b>first</b> and must <b>fail the first time</b> it runs. And you re-run <b>all</b> the tests every time, not only the new one. Don't claim TDD removes the need for system testing: it doesn't.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>In TDD, what is written first? Why must the new test fail the first time?</li>
+    <li>Name the 5 steps in order (I Will Run It Perfectly).</li>
+    <li>Name the 4 benefits. Which one does Sommerville call the most important?</li>
+    <li>Give the 5 TULIP challenges of TDD in agile.</li>
+  </ol>
+  <div class="ans">1) The test; the code doesn't exist yet, so a failing test shows it checks something new. 2) Identify functionality, write test, run all tests (fails), implement and re-run, pass → next piece. 3) Code coverage, regression testing, simplified debugging, system documentation; reduced cost of regression testing. 4) Time pressure → shortcuts, user interface code hard to test, legacy and large reused components, interleaved threads (multithreading), proof of completeness missing (system testing still needed).</div>
+</div>
+</section>

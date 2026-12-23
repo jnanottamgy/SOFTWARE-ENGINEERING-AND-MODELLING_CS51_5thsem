@@ -1,0 +1,228 @@
+<section class="topic u3" id="s14">
+<header class="th">
+  <div class="th-num">14</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="rep2">Asked 2×</span><span class="mkc">2024 · 6M + 6M</span><span class="mkc">2026 · 8M</span></div>
+    <h1>Architectural patterns</h1>
+    <div class="th-q"><b>Write for:</b> definition + MVC + Layered, each with diagram, example, advantages and disadvantages (2026). In 2024 the same MVC and Layered parts were asked as two separate 6-mark questions.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q5(a)</td><td>What are Architectural Patterns? Explain the organization of MVC with a neat diagram.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2024 · Q6(c)</td><td>Describe the Layered Architecture pattern with an example.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q6(a)</td><td>What are architectural patterns? Describe any two architectural patterns with its advantages and disadvantages using relevant examples.</td><td class="m"><b>08</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 architectural patterns in your syllabus</span></div>
+  <div class="hook-sent"><b>M</b>y <b>L</b>ittle <b>R</b>obot <b>C</b>an <b>P</b>aint</div>
+  <div class="hook-map"><span><i>M</i>MVC</span><span><i>L</i>Layered</span><span><i>R</i>Repository</span><span><i>C</i>Client–server</span><span><i>P</i>Pipe and filter</span></div>
+  <div class="hook-note">For "any two", always pick the first two: MVC and Layered. They are fully worked below.</div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) → MVC: the three parts (1) → MVC organisation diagram (2) → example + when used (1) → advantages and disadvantages (1).<small>2024 Q5(a)</small></div></div>
+  <div class="row"><span class="m">6M</span><div class="w">Layered only (no definition asked): description (1) → generic layered diagram (2) → example: Mentcare layers (1) → when used (1) → advantages and disadvantages (1).<small>2024 Q6(c)</small></div></div>
+  <div class="row"><span class="m">8M</span><div class="w">Definition + how patterns are described (2) → MVC: description, diagram, example, adv/disadv (3) → Layered: description, diagram, example, adv/disadv (3).<small>2026 Q6(a)</small></div></div>
+</div>
+
+<div class="def">
+  <p>An <b>architectural pattern</b> is a <b>stylised, abstract description of good practice</b> in system organisation, which has been <b>tried and tested</b> in different systems and environments. Patterns are a way of <b>representing, sharing and reusing knowledge</b> about software architecture.</p>
+</div>
+
+<div class="think">
+  <p>When the college builds a new hostel block, the architect does not invent a new plan. They reuse a proven one (rooms along a corridor, stairs at both ends, water tank on top) and adapt it. Architectural patterns are proven "building plans" for software.</p>
+</div>
+
+<h2 id="s14-what">What are architectural patterns? <span class="mk">2M</span></h2>
+<p>Write the definition above, then say that a pattern describes a <span class="kw">system organisation</span> (e.g. MVC, layered, client–server) that has worked well before, so designers <b>reuse it instead of designing from scratch</b>. Each pattern is described with standard headings:</p>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 6 headings for describing any pattern</span></div>
+  <div class="hook-sent"><b>N</b>ice <b>D</b>ogs <b>E</b>at <b>W</b>hen <b>A</b>llowed <b>D</b>aily</div>
+  <div class="hook-map"><span><i>N</i>Name</span><span><i>D</i>Description</span><span><i>E</i>Example</span><span><i>W</i>When used</span><span><i>A</i>Advantages</span><span><i>D</i>Disadvantages</span></div>
+  <div class="hook-note">Use these six headings for each pattern you describe, and add its diagram.</div>
+</div>
+
+<!-- ===================== MVC ===================== -->
+<h2 id="s14-mvc"><span><span class="ml">M</span>VC · Model–View–Controller</span> <span class="mk">3M</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 parts of MVC</span></div>
+  <div class="hook-sent"><b>M</b>odel = <b>M</b>emory, <b>V</b>iew = <b>V</b>isuals, <b>C</b>ontroller = <b>C</b>licks</div>
+  <div class="hook-map"><span><i>M</i>Model holds the data</span><span><i>V</i>View shows it</span><span><i>C</i>Controller takes user input</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%">Description</td><td>Separates <span class="kw">presentation and interaction</span> from the system data. Three logical components:<br><span class="ml">M</span>odel manages the system data and the operations on it.<br><span class="ml">V</span>iew defines and manages how the data is presented to the user.<br><span class="ml">C</span>ontroller manages user interaction (key presses, mouse clicks) and passes it to the View and the Model.</td></tr>
+    <tr><td class="rh">Example</td><td class="a">A web-based application: Controller = HTTP request processing and data validation; View = dynamic page generation and forms; Model = business logic and the database.</td></tr>
+    <tr><td class="rh">When used</td><td>When there are <span class="kw">multiple ways to view and interact</span> with data, or when future needs for interaction and presentation are unknown.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 256" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s14-ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <rect x="30" y="12" width="240" height="98" rx="8" fill="#fff"/>
+      <path d="M30 40 V20 A8 8 0 0 1 38 12 H262 A8 8 0 0 1 270 20 V40 Z" fill="#f3eeff"/>
+      <line x1="30" y1="40" x2="270" y2="40" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="30" y="12" width="240" height="98" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="150" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">C</tspan>ontroller <tspan font-size="10.5" fill="#be185d">= Clicks</tspan></text>
+      <rect x="410" y="12" width="240" height="98" rx="8" fill="#fff"/>
+      <path d="M410 40 V20 A8 8 0 0 1 418 12 H642 A8 8 0 0 1 650 20 V40 Z" fill="#f3eeff"/>
+      <line x1="410" y1="40" x2="650" y2="40" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="410" y="12" width="240" height="98" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="530" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">V</tspan>iew <tspan font-size="10.5" fill="#be185d">= Visuals</tspan></text>
+      <rect x="220" y="164" width="240" height="84" rx="8" fill="#fff"/>
+      <path d="M220 192 V172 A8 8 0 0 1 228 164 H452 A8 8 0 0 1 460 172 V192 Z" fill="#f3eeff"/>
+      <line x1="220" y1="192" x2="460" y2="192" stroke="#7c3aed" stroke-width="1.2"/>
+      <rect x="220" y="164" width="240" height="84" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+      <text x="340" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6"><tspan fill="#db2777" font-weight="800">M</tspan>odel <tspan font-size="10.5" fill="#be185d">= Memory</tspan></text>
+      <g font-size="11" fill="#1b1f2a">
+        <text x="44" y="60">• Maps user actions to model</text>
+        <text x="53" y="75">updates</text>
+        <text x="44" y="94">• Selects view</text>
+        <text x="424" y="60">• Renders model</text>
+        <text x="424" y="78">• Requests model updates</text>
+        <text x="424" y="96">• Sends user events to controller</text>
+        <text x="234" y="213">• Encapsulates application state</text>
+        <text x="234" y="232">• Notifies view of state changes</text>
+      </g>
+      <g stroke="#7c3aed" stroke-width="1.8" fill="none" marker-end="url(#s14-ah1)">
+        <line x1="270" y1="52" x2="408" y2="52"/>
+        <line x1="410" y1="88" x2="272" y2="88"/>
+        <path d="M80 110 V206 H218"/>
+        <line x1="440" y1="164" x2="440" y2="112"/>
+        <path d="M600 110 V222 H462"/>
+      </g>
+      <g font-size="10.5" font-weight="700" fill="#5b21b6">
+        <text x="340" y="46" text-anchor="middle">View selection</text>
+        <text x="340" y="104" text-anchor="middle">User events</text>
+        <text x="88" y="156">State change</text>
+        <text x="432" y="134" text-anchor="end">Change</text>
+        <text x="432" y="147" text-anchor="end">notification</text>
+        <text x="608" y="170">State query</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The organisation of MVC.</b> Three boxes with their jobs, and five labelled arrows between them.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>The data can <b>change independently</b> of its representation, and the other way round.</li>
+    <li>The same data can be shown in <b>different ways</b>; a change made in one view shows in all of them.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Can mean <b>extra code and code complexity</b> when the data model and interactions are simple.</li>
+  </ul></div>
+</div>
+<div class="eg">
+  <p>A live cricket score app. The score is stored once (<b>model</b>). It is shown as a scorecard and as a run-rate graph (two <b>views</b>). The scorer's taps (<b>controller</b>) change the score, and both views update.</p>
+</div>
+
+<!-- ===================== LAYERED ===================== -->
+<h2 id="s14-layered"><span><span class="ml">L</span>ayered architecture</span> <span class="mk">3M</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 4 generic layers, top to bottom</span></div>
+  <div class="hook-sent"><b>U</b>sers <b>U</b>sually <b>C</b>all <b>S</b>upport</div>
+  <div class="hook-map"><span><i>U</i>User interface</span><span><i>U</i>UI management + authentication/authorisation</span><span><i>C</i>Core business logic + system utilities</span><span><i>S</i>System support (OS, database)</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%">Description</td><td>Organises the system into <span class="kw">layers</span> with related functionality in each layer. A layer <b>provides services to the layer above it</b>, so the lowest layers are core services likely to be used throughout the system.</td></tr>
+    <tr><td class="rh">Example</td><td class="a">The <b>Mentcare</b> patient-records system (right side of the figure): web browser → login, role checking, forms, data validation → security, patient information, import/export, reports → transaction management and the patient database.</td></tr>
+    <tr><td class="rh">When used</td><td>Building <span class="kw">new facilities on top of existing systems</span>; development spread across several teams, each responsible for one layer; when there is a need for <span class="kw">multi-level security</span>.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 232" width="660" xmlns="http://www.w3.org/2000/svg">
+      <g font-size="10.5" font-weight="800" letter-spacing="1" fill="#6b7385">
+        <text x="105" y="12" text-anchor="middle">GENERIC LAYERS</text>
+        <text x="455" y="12" text-anchor="middle">EXAMPLE: MENTCARE SYSTEM</text>
+      </g>
+      <!-- generic -->
+      <g stroke="#7c3aed" stroke-width="1.8">
+        <rect x="10" y="22" width="190" height="44" rx="6" fill="#faf7ff"/>
+        <rect x="10" y="74" width="190" height="44" rx="6" fill="#f3eeff"/>
+        <rect x="10" y="126" width="190" height="44" rx="6" fill="#ece3ff"/>
+        <rect x="10" y="178" width="190" height="44" rx="6" fill="#e4d8fd"/>
+      </g>
+      <g font-size="11" font-weight="700" text-anchor="middle" fill="#1b1f2a">
+        <text x="105" y="48"><tspan fill="#db2777" font-weight="800">U</tspan>ser interface</text>
+        <text x="105" y="92"><tspan fill="#db2777" font-weight="800">U</tspan>I management,</text><text x="105" y="106">authentication/authorisation</text>
+        <text x="105" y="144"><tspan fill="#db2777" font-weight="800">C</tspan>ore business logic,</text><text x="105" y="158">system utilities</text>
+        <text x="105" y="204"><tspan fill="#db2777" font-weight="800">S</tspan>ystem support (OS, DB)</text>
+      </g>
+      <!-- link dashes -->
+      <g stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3">
+        <line x1="202" y1="44" x2="238" y2="44"/><line x1="202" y1="96" x2="238" y2="96"/><line x1="202" y1="148" x2="238" y2="148"/><line x1="202" y1="200" x2="238" y2="200"/>
+      </g>
+      <!-- Mentcare -->
+      <g fill="#fff" stroke="#7c3aed" stroke-width="1.6">
+        <rect x="240" y="22" width="430" height="44" rx="6"/>
+        <rect x="240" y="74" width="103" height="44" rx="5"/><rect x="349" y="74" width="103" height="44" rx="5"/><rect x="458" y="74" width="103" height="44" rx="5"/><rect x="567" y="74" width="103" height="44" rx="5"/>
+        <rect x="240" y="126" width="103" height="44" rx="5"/><rect x="349" y="126" width="103" height="44" rx="5"/><rect x="458" y="126" width="103" height="44" rx="5"/><rect x="567" y="126" width="103" height="44" rx="5"/>
+        <rect x="240" y="178" width="212" height="44" rx="5"/><rect x="458" y="178" width="212" height="44" rx="5"/>
+      </g>
+      <g font-size="10.5" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <text x="455" y="48" font-size="11.5" font-weight="700">Web browser</text>
+        <text x="291.5" y="100">Login</text>
+        <text x="400.5" y="100">Role checking</text>
+        <text x="509.5" y="93">Form and</text><text x="509.5" y="107">menu manager</text>
+        <text x="618.5" y="93">Data</text><text x="618.5" y="107">validation</text>
+        <text x="291.5" y="145">Security</text><text x="291.5" y="159">management</text>
+        <text x="400.5" y="145">Patient info.</text><text x="400.5" y="159">manager</text>
+        <text x="509.5" y="145">Data import</text><text x="509.5" y="159">and export</text>
+        <text x="618.5" y="145">Report</text><text x="618.5" y="159">generation</text>
+        <text x="346" y="204">Transaction management</text>
+        <text x="564" y="204">Patient database</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Layered architecture: generic (left) and Mentcare (right).</b> Each layer provides services to the layer above it.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>Allows <b>replacement of entire layers</b> as long as the interface is kept.</li>
+    <li>Redundant facilities (e.g. <b>authentication</b>) can be provided in each layer to make the system more dependable.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li><b>Clean separation is often difficult</b>: a high layer may have to talk directly to lower layers, skipping the one below.</li>
+    <li><b>Performance</b> can suffer, because a request is interpreted at each layer it passes through.</li>
+  </ul></div>
+</div>
+
+<!-- ===================== OTHER THREE ===================== -->
+<h2 id="s14-others">The other three, in one line each <span class="mk only">backup</span></h2>
+<table style="font-size:8.4pt">
+  <thead><tr><th style="width:14%">Pattern</th><th style="width:30%">Idea</th><th style="width:15%">Example</th><th style="width:21%">+</th><th>−</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">R</span>epository</td><td>All data in one <b>central repository</b>; components interact only through it.</td><td class="a">IDE (editor, compiler, debugger)</td><td class="g">Components independent; changes reach all; data managed in one place.</td><td class="r">Single point of failure; slow; hard to distribute.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>lient–server</td><td>Services on <b>separate servers</b>; clients call them over a network.</td><td class="a">Film library</td><td class="g">Servers distributed; shared services; easy to add servers.</td><td class="r">Each server a single point of failure; unpredictable performance.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>ipe and filter</td><td>Data flows through a <b>chain of filters</b>, joined by pipes.</td><td class="a">Invoice processing</td><td class="g">Easy to understand; filters reusable; easy to extend.</td><td class="r">Data format parsed at every step; poor for interactive systems.</td></tr>
+  </tbody>
+</table>
+
+<div class="write" data-title="✎  Write it like this · 6 / 6 / 8 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>MVC 3 parts<em>1</em></span><span class="ar">→</span><span>MVC diagram<em>2</em></span><span class="ar">→</span><span>Example, when used<em>1</em></span><span class="ar">→</span><span>±<em>1</em></span><span class="ar">=</span><span>6M MVC</span></div>
+  <div class="plan"><span>Description<em>1</em></span><span class="ar">→</span><span>Layers diagram<em>2</em></span><span class="ar">→</span><span>Mentcare<em>1</em></span><span class="ar">→</span><span>When used<em>1</em></span><span class="ar">→</span><span>±<em>1</em></span><span class="ar">=</span><span>6M Layered</span></div>
+  <div class="plan"><span>Definition + 6 headings<em>2</em></span><span class="ar">→</span><span>MVC with diagram, ±<em>3</em></span><span class="ar">→</span><span>Layered with diagram, ±<em>3</em></span><span class="ar">=</span><span>8M</span></div>
+  <p class="small">± = one advantage and one disadvantage (more if you have time).</p>
+</div>
+
+<div class="trap">
+  <p>Don't mix up <b>architectural</b> and <b>design</b> patterns. An architectural pattern organises the <b>whole system</b> (MVC, layered…). A design pattern (Observer, Façade…) solves a <b>smaller object-oriented design problem</b> inside it (see topic 16). And "relevant examples" means a <b>named system</b> (web app, Mentcare), not just "a software".</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define an architectural pattern and name the five patterns.</li>
+    <li>In MVC, which part takes user input? What is the arrow from Model to View called?</li>
+    <li>Name the four generic layers, top to bottom, and the bottom layer of Mentcare.</li>
+    <li>Give one advantage and one disadvantage of the layered pattern.</li>
+  </ol>
+  <div class="ans">1) A stylised, abstract description of good practice, tried and tested in different systems; MVC, Layered, Repository, Client–server, Pipe and filter. 2) Controller; change notification. 3) User interface; UI management + authentication/authorisation; core business logic + system utilities; system support (OS, database). Mentcare: transaction management and patient database. 4) Whole layers can be replaced if the interface is kept; clean separation is hard (or performance suffers).</div>
+</div>
+</section>

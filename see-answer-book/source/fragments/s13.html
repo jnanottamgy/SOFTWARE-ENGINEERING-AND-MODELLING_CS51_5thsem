@@ -1,0 +1,207 @@
+<section class="topic u3" id="s13">
+<header class="th">
+  <div class="th-num">13</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 8M</span><span class="mkc">2025 · 10M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Architectural views (4+1)</h1>
+    <div class="th-q"><b>Write for:</b> the four fundamental views with the 4+1 diagram (every year), plus why views matter (2024) and the client–server film library (2025).</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q5(b)</td><td>What are the different architectural views, and why are they important in software architecture?</td><td class="m"><b>08</b></td></tr>
+  <tr><td class="yr">2025 · Q5(b)</td><td>Mention four fundamental architectural views. Describe the client-server pattern with client-server architecture for a film library.</td><td class="m"><b>10</b></td></tr>
+  <tr><td class="yr">2026 · Q5(b)</td><td>What are the four fundamental architectural views useful for designing and documenting a system's architecture?</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 4 fundamental views (+1), in textbook order</span></div>
+  <div class="hook-sent"><b>L</b>azy <b>P</b>upils <b>D</b>odge <b>P</b>T</div>
+  <div class="hook-map"><span><i>L</i>Logical view</span><span><i>P</i>Process view</span><span><i>D</i>Development view</span><span><i>P</i>Physical view</span><span><i>+1</i>Use cases / scenarios</span></div>
+  <div class="hook-note">PT = physical training, so the last P is the Physical view. The +1 (use cases / scenarios) ties the four views together.</div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition + why several views (1) → 4+1 diagram (2) → the four views, what each shows and who uses it, + the +1 (3).<small>2026 Q5(b)</small></div></div>
+  <div class="row"><span class="m">8M</span><div class="w">The full 6M answer → add "Why views are important" (2): One Size Never Does.<small>2024 Q5(b)</small></div></div>
+  <div class="row"><span class="m">10M</span><div class="w">The 6M answer ("mention" = keep each view to 1–2 lines) → add the client–server pattern: description and when used, film library diagram, advantages and disadvantages (4).<small>2025 Q5(b)</small></div></div>
+</div>
+
+<div class="def">
+  <p>An <b>architectural view</b> is one <b>perspective</b> of a system's architecture. Each architectural model shows only one view: for example, how the system is <b>decomposed into modules</b>, how the <b>run-time processes interact</b>, or how components are <b>distributed across a network</b>. In his <b>4+1 view model</b>, Krutchen suggests <b>four fundamental views</b>, linked through common <b>use cases or scenarios</b> (the "+1").</p>
+</div>
+
+<div class="think">
+  <p>Building a house needs a <b>floor plan</b>, a <b>wiring plan</b> and a <b>plumbing plan</b>. Each plan is for a different person (mason, electrician, plumber), but all describe the same house. Architectural views are the plans of one software system.</p>
+</div>
+
+<h2 id="s13-why1">Why one diagram is not enough <span class="mk">1M</span></h2>
+<p>No single model can show everything about a system. Different views are useful at different times, so for <span class="kw">both design and documentation</span> you usually need to present <b>multiple views</b> of the software architecture.</p>
+
+<h2 id="s13-model">The 4+1 view model <span class="mk">2M</span> <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 262" width="660" xmlns="http://www.w3.org/2000/svg">
+      <!-- +1 ring -->
+      <ellipse cx="340" cy="131" rx="176" ry="88" fill="none" stroke="#db2777" stroke-width="1.6" stroke-dasharray="6 4"/>
+      <!-- links -->
+      <g stroke="#5b21b6" stroke-width="1.8">
+        <line x1="222" y1="62" x2="282" y2="108"/><line x1="458" y1="62" x2="398" y2="108"/>
+        <line x1="222" y1="200" x2="282" y2="154"/><line x1="458" y1="200" x2="398" y2="154"/>
+      </g>
+      <!-- centre -->
+      <rect x="262" y="104" width="156" height="54" rx="10" fill="#7c3aed" stroke="#5b21b6" stroke-width="2"/>
+      <text x="340" y="127" font-size="13" font-weight="800" text-anchor="middle" fill="#fff">System</text>
+      <text x="340" y="144" font-size="13" font-weight="800" text-anchor="middle" fill="#fff">architecture</text>
+      <!-- +1 label -->
+      <rect x="250" y="34" width="180" height="24" rx="12" fill="#fff" stroke="#db2777" stroke-width="1.5"/>
+      <text x="340" y="50" font-size="11.5" font-weight="800" text-anchor="middle" fill="#be185d">+1 Use cases / scenarios</text>
+      <rect x="262" y="206" width="156" height="22" rx="11" fill="#fff" stroke="#db2777" stroke-width="1.2"/>
+      <text x="340" y="221" font-size="10.5" font-weight="700" text-anchor="middle" fill="#be185d">link all four views</text>
+      <!-- view boxes -->
+      <g fill="#f3eeff" stroke="#7c3aed" stroke-width="2">
+        <rect x="10" y="10" width="212" height="58" rx="8"/><rect x="458" y="10" width="212" height="58" rx="8"/>
+        <rect x="10" y="194" width="212" height="58" rx="8"/><rect x="458" y="194" width="212" height="58" rx="8"/>
+      </g>
+      <g font-size="13" font-weight="800" text-anchor="middle" fill="#5b21b6">
+        <text x="116" y="32"><tspan fill="#db2777">L</tspan>ogical view</text>
+        <text x="564" y="32"><tspan fill="#db2777">P</tspan>hysical view</text>
+        <text x="116" y="216"><tspan fill="#db2777">D</tspan>evelopment view</text>
+        <text x="564" y="216"><tspan fill="#db2777">P</tspan>rocess view</text>
+      </g>
+      <g font-size="10.5" text-anchor="middle" fill="#3a4152">
+        <text x="116" y="50">key abstractions as</text><text x="116" y="62">objects / object classes</text>
+        <text x="564" y="50">hardware, and which software</text><text x="564" y="62">runs on which processor</text>
+        <text x="116" y="234">software split into components</text><text x="116" y="246">for developers / teams</text>
+        <text x="564" y="234">interacting processes</text><text x="564" y="246">at run-time</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Krutchen's 4+1 view model.</b> Four views around one system architecture; the dashed ring of use cases / scenarios (+1) links them.</figcaption>
+</figure>
+
+<h2 id="s13-views">The four views and the +1 <span class="mk">3M</span></h2>
+<table>
+  <thead><tr><th style="width:15%">View</th><th style="width:40%">What it shows (exam wording)</th><th style="width:20%">Useful for</th><th>Example: Mentcare</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">L</span>ogical</td><td>The <span class="kw">key abstractions</span> in the system as <b>objects or object classes</b>. It should be possible to relate the system requirements to entities in this view.</td><td>Relating requirements to the design</td><td class="a">Classes Patient, Consultation, Prescription, Clinic.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>rocess</td><td>How, <span class="kw">at run-time</span>, the system is composed of <b>interacting processes</b>.</td><td>Judging non-functional characteristics such as <b>performance and availability</b></td><td class="a">A client process on each clinic PC talks to a server process for patient records.</td></tr>
+    <tr><td class="rh"><span class="ml">D</span>evelopment</td><td>How the software is <span class="kw">decomposed for development</span>: broken down into components that are each built by a single developer or team.</td><td>Software <b>managers and programmers</b></td><td class="a">Modules for records, appointments, prescribing and reports, one team each.</td></tr>
+    <tr><td class="rh"><span class="ml">P</span>hysical</td><td>The <span class="kw">system hardware</span> and how software components are <b>distributed across the processors</b> in the system.</td><td><b>Systems engineers</b> planning a deployment</td><td class="a">Clinic PCs on a network linked to a central database server.</td></tr>
+    <tr><td class="rh">+1 Scenarios</td><td>Use cases or scenarios <span class="kw">relate the four views</span> to each other. Each describes one typical interaction.</td><td>Linking and checking the views</td><td class="a">"A doctor records a consultation", traced through all four views.</td></tr>
+  </tbody>
+</table>
+<p class="small">The Mentcare column is an illustration (Mentcare = Sommerville's patient-records system for mental-health clinics). Hofmeister et al. also add a <b>conceptual view</b>: an abstract view used to explain the architecture to stakeholders. In practice it is <b>rarely necessary</b> to describe the system from all perspectives; develop the views that are useful for communication.</p>
+
+<h2 id="s13-imp">Why views are important <span class="mk only">2024 · 2M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">why architectural views matter</span></div>
+  <div class="hook-sent"><b>O</b>ne <b>S</b>ize <b>N</b>ever <b>D</b>oes</div>
+  <div class="hook-map"><span><i>O</i>One model can't show all</span><span><i>S</i>Stakeholders each get their view</span><span><i>N</i>Non-functional analysis</span><span><i>D</i>Design, documentation, consistency</span></div>
+  <div class="hook-note">Built from Sommerville 6.2 (views) and 6.1 (why document an architecture); it is not a fixed textbook list.</div>
+</div>
+<ol class="steps">
+  <li><b><span class="ml">O</span>ne model can't show all:</b> each model shows one perspective (modules, run-time processes, distribution). Several views together give the <span class="kw">complete picture</span>.</li>
+  <li><b><span class="ml">S</span>takeholders:</b> each view serves a different reader. Managers and programmers use the development view; systems engineers use the physical view. This helps <span class="kw">stakeholder communication</span>.</li>
+  <li><b><span class="ml">N</span>on-functional analysis:</b> the process view lets engineers check <span class="kw">performance and availability</span>; the logical view lets requirements be traced to design entities.</li>
+  <li><b><span class="ml">D</span>esign and documentation:</b> views are used both to design and to document the architecture, so it can be understood, maintained and reused. Scenarios (+1) check that the views <span class="kw">fit together</span>.</li>
+</ol>
+
+<h2 id="s13-cs">Client–server pattern: film library <span class="mk only">2025 · 4M</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 4 servers of the film library</span></div>
+  <div class="hook-sent"><b>C</b>ool <b>V</b>ideos, <b>P</b>retty <b>W</b>ebsites</div>
+  <div class="hook-map"><span><i>C</i>Catalogue server</span><span><i>V</i>Video server</span><span><i>P</i>Picture server</span><span><i>W</i>Web server</span></div>
+</div>
+<table>
+  <tbody>
+    <tr><td class="rh" style="width:17%">Description</td><td>The system's functionality is organised into <span class="kw">services</span>, each delivered by a separate <b>server</b>. <b>Clients</b> are users of these services and access servers over a <b>network</b> to use them.</td></tr>
+    <tr><td class="rh">Example</td><td class="a">A film and video/DVD library: several clients use a catalogue server, a video server, a picture server and a web server over the Internet.</td></tr>
+    <tr><td class="rh">When used</td><td>When data in a shared database has to be <span class="kw">accessed from a range of locations</span>. Servers can be replicated, so it also suits a system whose <b>load varies</b>.</td></tr>
+  </tbody>
+</table>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 252" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s13-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <g stroke="#7c3aed" stroke-width="1.6" marker-start="url(#s13-ah)" marker-end="url(#s13-ah)">
+        <line x1="100" y1="44" x2="100" y2="76"/><line x1="260" y1="44" x2="260" y2="76"/><line x1="420" y1="44" x2="420" y2="76"/><line x1="580" y1="44" x2="580" y2="76"/>
+        <line x1="100" y1="110" x2="100" y2="142"/><line x1="260" y1="110" x2="260" y2="142"/><line x1="420" y1="110" x2="420" y2="142"/><line x1="580" y1="110" x2="580" y2="142"/>
+      </g>
+      <g font-size="12" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <rect x="45" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="100" y="30">Client 1</text>
+        <rect x="205" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="260" y="30">Client 2</text>
+        <rect x="365" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="420" y="30">Client 3</text>
+        <rect x="525" y="8" width="110" height="34" rx="17" fill="#fff" stroke="#7c3aed" stroke-width="1.8"/><text x="580" y="30">Client 4</text>
+      </g>
+      <rect x="30" y="78" width="620" height="30" rx="6" fill="#f3eeff" stroke="#7c3aed" stroke-width="1.8"/>
+      <text x="340" y="98" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">Internet</text>
+      <g>
+        <rect x="34" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M34 176 H166 V214 A16 16 0 0 1 150 230 H50 A16 16 0 0 1 34 214 Z" fill="#fff"/>
+        <rect x="194" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M194 176 H326 V214 A16 16 0 0 1 310 230 H210 A16 16 0 0 1 194 214 Z" fill="#fff"/>
+        <rect x="354" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M354 176 H486 V214 A16 16 0 0 1 470 230 H370 A16 16 0 0 1 354 214 Z" fill="#fff"/>
+        <rect x="514" y="144" width="132" height="86" rx="16" fill="#f3eeff"/>
+        <path d="M514 176 H646 V214 A16 16 0 0 1 630 230 H530 A16 16 0 0 1 514 214 Z" fill="#fff"/>
+      </g>
+      <g stroke="#7c3aed" stroke-width="1.2">
+        <line x1="34" y1="176" x2="166" y2="176"/><line x1="194" y1="176" x2="326" y2="176"/><line x1="354" y1="176" x2="486" y2="176"/><line x1="514" y1="176" x2="646" y2="176"/>
+      </g>
+      <g fill="none" stroke="#7c3aed" stroke-width="1.8">
+        <rect x="34" y="144" width="132" height="86" rx="16"/><rect x="194" y="144" width="132" height="86" rx="16"/><rect x="354" y="144" width="132" height="86" rx="16"/><rect x="514" y="144" width="132" height="86" rx="16"/>
+      </g>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <text x="100" y="165"><tspan fill="#db2777" font-weight="800">C</tspan>atalogue server</text>
+        <text x="260" y="165"><tspan fill="#db2777" font-weight="800">V</tspan>ideo server</text>
+        <text x="420" y="165"><tspan fill="#db2777" font-weight="800">P</tspan>icture server</text>
+        <text x="580" y="165"><tspan fill="#db2777" font-weight="800">W</tspan>eb server</text>
+      </g>
+      <g font-size="11" text-anchor="middle" fill="#3a4152">
+        <text x="100" y="199">Library</text><text x="100" y="214">catalogue</text>
+        <text x="260" y="207">Film store</text>
+        <text x="420" y="207">Photo store</text>
+        <text x="580" y="199">Film and</text><text x="580" y="214">photo info.</text>
+      </g>
+      <text x="6" y="248" font-size="9" fill="#6b7385">top = clients · middle = network · bottom = servers (top half: the service, bottom half: the data it keeps)</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Client–server architecture for a film library.</b> Four clients, the Internet, four servers, two-way arrows.</figcaption>
+</figure>
+<div class="pc">
+  <div class="adv"><ul>
+    <li>Servers can be <b>distributed across a network</b>.</li>
+    <li>General functions (e.g. a printing service) are available to all clients and need not be built into every service.</li>
+    <li>Easy to add new servers or upgrade existing ones.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>Each service is a <b>single point of failure</b>, open to denial-of-service attacks or server failure.</li>
+    <li>Performance is <b>unpredictable</b>: it depends on the network as well as the system.</li>
+    <li>Management problems if servers are owned by different organisations.</li>
+  </ul></div>
+</div>
+<p class="small">Link the two halves: a client–server diagram shows how services are <b>distributed across machines</b> on a network, which is what the <b>physical view</b> describes.</p>
+
+<div class="write" data-title="✎  Write it like this · 6 / 8 / 10 marks">
+  <div class="plan"><span>Definition + why several views<em>1</em></span><span class="ar">→</span><span>4+1 diagram<em>2</em></span><span class="ar">→</span><span>4 views + the +1<em>3</em></span><span class="ar">=</span><span>6M</span></div>
+  <div class="plan"><span>The 6M answer<em>6</em></span><span class="ar">→</span><span>Why important: O-S-N-D, one line each<em>2</em></span><span class="ar">=</span><span>8M</span></div>
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>4+1 diagram<em>2</em></span><span class="ar">→</span><span>4 views<em>3</em></span><span class="ar">→</span><span>C–S description + when used<em>1</em></span><span class="ar">→</span><span>Film library diagram<em>2</em></span><span class="ar">→</span><span>Adv + disadv<em>1</em></span><span class="ar">=</span><span>10M</span></div>
+</div>
+
+<div class="trap">
+  <p>Don't mix up the pairs: <b>process</b> view (run-time processes) ≠ <b>development</b> view (code split among teams); <b>physical</b> view (hardware) ≠ <b>logical</b> view (classes). Sommerville's answer is <b>four</b> fundamental views; write the "+1" as the <b>use cases / scenarios</b> that link them, not as another view of the same kind. In 2025, the client–server part carries most marks: don't spend the whole answer on views.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the four fundamental views in order, and say what the +1 is.</li>
+    <li>Which view helps judge performance and availability? Which view is for systems engineers?</li>
+    <li>Give the four reasons views matter (One Size Never Does).</li>
+    <li>Name the four servers of the film library and two disadvantages of client–server.</li>
+  </ol>
+  <div class="ans">1) Logical, process, development, physical; the +1 is use cases / scenarios that link them. 2) Process view; physical view. 3) One model can't show all; stakeholders each get their view; non-functional analysis; design, documentation and consistency. 4) Catalogue, video, picture, web server; single point of failure, unpredictable performance (or management across organisations).</div>
+</div>
+</section>
