@@ -1,0 +1,144 @@
+<section class="topic u4" id="s22">
+<header class="th">
+  <div class="th-num">22</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="rep2">Asked 2×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 8M</span></div>
+    <h1>Component and interface testing</h1>
+    <div class="th-q"><b>Write for:</b> the 2025 8-mark question (3 stages, interface errors, how component testing finds them). For 2024, focus on the definition and the 5 guidelines.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q7(c)</td><td>Define Component Testing. List the general guidelines for interface testing.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q8(a)</td><td>What are the three stages of development testing? List the common interface errors and explain how component or interface testing is used to detect interface errors?</td><td class="m"><b>08</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 3 stages of development testing, in order</span></div>
+  <div class="hook-sent"><b>U</b>se <b>C</b>ommon <b>S</b>ense</div>
+  <div class="hook-map"><span><i>U</i>Unit testing</span><span><i>C</i>Component testing</span><span><i>S</i>System testing</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) + interface testing diagram and the 4 interface types (1.5) + the 5 guidelines E-N-F-S-O, explained (3.5).<small>2024 Q7(c)</small></div></div>
+  <div class="row"><span class="m">8M</span><div class="w">3 stages, U-C-S (1.5) + definition (1) + diagram and interface types (1.5) + 3 interface errors, M-M-T, with examples (1.5) + how testing detects them: guidelines mapped to each error (2.5).<small>2025 Q8(a)</small></div></div>
+</div>
+
+<div class="def" data-title="Definition · 1 mark · write it word for word">
+  <p><b>Component testing</b> is the stage of development testing in which several individual units are <b>integrated to create composite components</b>, and the component is tested through its interface. It should focus on showing that the <b>component interface behaves according to its specification</b>. You can assume that unit tests on the objects inside the component have already been done.</p>
+</div>
+
+<h2 id="s22-stages">Three stages of development testing <span class="mk">1.5M</span> <span class="mk only">2025</span></h2>
+<p><b>Development testing</b> includes all testing done by the team developing the system.</p>
+<table>
+  <thead><tr><th style="width:20%">Stage</th><th style="width:45%">What is tested</th><th>Focus</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">U</span>nit testing</td><td>Individual program units or object classes.</td><td>The <span class="kw">functionality</span> of objects or methods.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>omponent testing</td><td>Several units integrated into composite components.</td><td>The <span class="kw">component interfaces</span>.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>ystem testing</td><td>Some or all components integrated; the system tested as a whole.</td><td>The <span class="kw">interactions</span> between components.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s22-iface">Interface testing and interface types <span class="mk">1.5M</span> <span class="cnt">draw this</span></h2>
+<div class="cols-2" style="grid-template-columns:1fr 1fr;align-items:start">
+  <figure class="fig" style="margin:0">
+    <div class="canvas">
+      <svg viewBox="0 0 330 190" width="320" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="s22-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+        </defs>
+        <!-- test cases stack -->
+        <rect x="14" y="62" width="74" height="46" rx="5" fill="#fff" stroke="#6b7385" stroke-width="1.5"/>
+        <rect x="9" y="67" width="74" height="46" rx="5" fill="#fff" stroke="#6b7385" stroke-width="1.5"/>
+        <rect x="4" y="72" width="74" height="46" rx="5" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.8"/>
+        <text x="41" y="92" font-size="11.5" font-weight="700" text-anchor="middle" fill="#b45309">Test</text>
+        <text x="41" y="107" font-size="11.5" font-weight="700" text-anchor="middle" fill="#b45309">cases</text>
+        <line x1="78" y1="95" x2="122" y2="95" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s22-ah)"/>
+        <!-- component -->
+        <rect x="136" y="18" width="184" height="154" rx="14" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+        <text x="228" y="36" font-size="10.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">COMPONENT</text>
+        <!-- interface port -->
+        <rect x="124" y="78" width="24" height="34" rx="3" fill="#1d4ed8"/>
+        <text x="136" y="130" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">Interface</text>
+        <!-- objects -->
+        <g stroke="#1e3a8a" stroke-width="1.6">
+          <line x1="148" y1="95" x2="180" y2="70"/><line x1="148" y1="95" x2="180" y2="135"/>
+          <line x1="218" y1="70" x2="262" y2="104"/><line x1="218" y1="135" x2="262" y2="110"/>
+        </g>
+        <g font-size="14" font-weight="800" text-anchor="middle" fill="#1e3a8a">
+          <circle cx="199" cy="66" r="19" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="199" y="71">A</text>
+          <circle cx="199" cy="139" r="19" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="199" y="144">B</text>
+          <circle cx="281" cy="107" r="19" fill="#fff" stroke="#1d4ed8" stroke-width="2"/><text x="281" y="112">C</text>
+        </g>
+        <text x="228" y="186" font-size="9.5" text-anchor="middle" fill="#6b7385">A, B, C already unit tested</text>
+      </svg>
+    </div>
+    <figcaption><span class="draw">Draw</span><b>Interface testing.</b> Test cases go in through the interface, not to A, B, C directly.</figcaption>
+  </figure>
+  <div>
+    <div class="hook sm" style="margin-top:0">
+      <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 types of interface</span></div>
+      <div class="hook-sent"><b>P</b>lease <b>S</b>hare <b>P</b>aneer <b>M</b>asala</div>
+      <div class="hook-map"><span><i>P</i>Parameter</span><span><i>S</i>Shared memory</span><span><i>P</i>Procedural</span><span><i>M</i>Message passing</span></div>
+    </div>
+    <ul style="font-size:9.3pt">
+      <li><b><span class="ml">P</span>arameter:</b> data or function references passed from one component to another (e.g. method parameters).</li>
+      <li><b><span class="ml">S</span>hared memory:</b> a block of memory shared between components; one puts data in, others read it (e.g. sensor data in embedded systems).</li>
+      <li><b><span class="ml">P</span>rocedural:</b> a component offers a set of procedures that others call (objects, reusable components).</li>
+      <li><b><span class="ml">M</span>essage passing:</b> a component requests a service by sending a message; the reply carries the result (client–server).</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="s22-errors">Common interface errors <span class="mk">1.5M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">3 classes of interface error</span></div>
+  <div class="hook-sent"><b>M</b>ummy <b>M</b>ade <b>T</b>ea</div>
+  <div class="hook-map"><span><i>M</i>Interface misuse</span><span><i>M</i>Interface misunderstanding</span><span><i>T</i>Timing errors</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:21%">Error</th><th style="width:44%">What goes wrong</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Interface <span class="ml">m</span>isuse</td><td>The calling component makes an error in <span class="kw">using the interface</span>: parameters of the wrong type, in the wrong order, or the wrong number of them.</td><td class="a"><code>addMarks(marks, usn)</code> called instead of <code>addMarks(usn, marks)</code>.</td></tr>
+    <tr><td class="rh">Interface <span class="ml">m</span>isunderstanding</td><td>The caller <span class="kw">misunderstands the specification</span> and makes wrong assumptions about how the called component behaves.</td><td class="a">A binary search is called with an <b>unordered</b> array, so the search fails.</td></tr>
+    <tr><td class="rh"><span class="ml">T</span>iming errors</td><td>In real-time systems with shared memory or message passing, producer and consumer run at <span class="kw">different speeds</span>; the consumer may read out-of-date data.</td><td class="a">A display reads a sensor value before the sensor task has updated it.</td></tr>
+  </tbody>
+</table>
+<p class="small"><b>Why they are hard to find:</b> some interface faults appear only under unusual conditions (e.g. a caller assumes a queue is unbounded, but it has a fixed length: only a test that forces the queue to overflow shows it), and a fault in one object may show only when another object behaves unexpectedly.</p>
+
+<h2 id="s22-guide">How interface testing detects them: the 5 guidelines <span class="mk">2.5M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 general guidelines for interface testing</span></div>
+  <div class="hook-sent"><b>E</b>at <b>N</b>oodles, <b>F</b>ail <b>S</b>emester, <b>O</b>ops!</div>
+  <div class="hook-map"><span><i>E</i>Extreme parameter values</span><span><i>N</i>Null pointers</span><span><i>F</i>Force failure</span><span><i>S</i>Stress testing</span><span><i>O</i>Order of activation</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:4%">#</th><th style="width:56%">Guideline</th><th>Interface · error it catches</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><b><span class="ml">E</span>xtreme values:</b> find each call to an external component; design tests with parameter values at the <span class="kw">extreme ends of their ranges</span>.</td><td>Parameter · misuse</td></tr>
+    <tr><td>2</td><td><b><span class="ml">N</span>ull pointers:</b> where pointers are passed across an interface, always test with <span class="kw">null pointer</span> parameters.</td><td>Parameter · misuse</td></tr>
+    <tr><td>3</td><td><b><span class="ml">F</span>orce failure:</b> for a procedural interface, design tests that <span class="kw">deliberately cause the component to fail</span>; differing failure assumptions are a very common misunderstanding.</td><td>Procedural · misunderstanding</td></tr>
+    <tr><td>4</td><td><b><span class="ml">S</span>tress testing:</b> in message-passing systems, generate <span class="kw">many more messages</span> than would occur in practice.</td><td>Message passing · timing</td></tr>
+    <tr><td>5</td><td><b><span class="ml">O</span>rder:</b> where components share memory, <span class="kw">vary the order</span> in which they are activated, to expose hidden assumptions about when data is produced and used.</td><td>Shared memory · timing</td></tr>
+  </tbody>
+</table>
+<p class="small"><b>Also:</b> inspections and reviews can be more cost-effective than testing for interface errors, and strongly typed languages such as Java catch many misuse errors at compile time.</p>
+
+<div class="write" data-title="✎  Write it like this · 8 marks (2025)">
+  <div class="plan"><span>3 stages U-C-S<em>1.5</em></span><span class="ar">→</span><span>Definition<em>1</em></span><span class="ar">→</span><span>Diagram + 4 interface types<em>1.5</em></span><span class="ar">→</span><span>3 errors + examples<em>1.5</em></span><span class="ar">→</span><span>5 guidelines → errors<em>2.5</em></span></div>
+  <p><b>2024 · 6 marks:</b> definition (1) + diagram and 4 interface types (1.5) + the 5 guidelines, each explained in 1–2 lines (3.5).</p>
+</div>
+
+<div class="trap">
+  <p>Component testing tests the <b>interface</b> of a composite component, not each object again (that was unit testing). Don't mix up the lists: <b>4 interface types</b> (P-S-P-M), <b>3 error classes</b> (M-M-T), <b>5 guidelines</b> (E-N-F-S-O).</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 3 stages of development testing and the focus of each.</li>
+    <li>Name the 4 interface types and the 3 classes of interface error.</li>
+    <li>Give the 5 guidelines. Which one finds timing errors in message passing?</li>
+  </ol>
+  <div class="ans">1) Unit (functionality of objects/methods), component (component interfaces), system (component interactions). 2) Parameter, shared memory, procedural, message passing; misuse, misunderstanding, timing errors. 3) Extreme parameter values, null pointers, force failure, stress testing, vary activation order; stress testing.</div>
+</div>
+</section>
