@@ -1,0 +1,139 @@
+<section class="topic u3" id="s17">
+<header class="th">
+  <div class="th-num">17</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="rep2">Asked 2×</span><span class="mkc">2024 · 6M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Object-oriented design using UML</h1>
+    <div class="th-q"><b>Write for:</b> the 5 activities of the OO design process with the UML model used in each (weather station example), static vs dynamic models, and how the UML supports OO design.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q5(c)</td><td>How does the Unified Modeling Language (UML) support object-oriented design?</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q6(b)</td><td>Describe the most important activities in the Object Oriented system Design process using UML.</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 activities of the OO design process, in order</span></div>
+  <div class="hook-sent"><b>C</b>ool <b>A</b>unties <b>O</b>rder <b>M</b>ango <b>I</b>ce-cream</div>
+  <div class="hook-map"><span><i>C</i>Context and interactions</span><span><i>A</i>Architecture design</span><span><i>O</i>Objects identified</span><span><i>M</i>Models (design models)</span><span><i>I</i>Interfaces specified</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) → 5 activities with the process diagram, the UML model of each and a weather-station line each (3) → static vs dynamic design models (1) → how the UML helps, 2–3 points (1).<small>2026 Q6(b) "activities"</small></div></div>
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) → "How UML supports OOD": Neat Diagrams Save Indian Coders, one line each (2) → the diagram of 5 activities with the UML model used in each (2) → static vs dynamic models (1).<small>2024 Q5(c) "how does UML support"</small></div></div>
+</div>
+
+<div class="def">
+  <p><b>Object-oriented design</b> means designing the system as a set of <b>interacting objects</b> that manage their own state and operations. The <b>UML (Unified Modeling Language)</b> is the standard graphical notation for describing object-oriented models. To go from a concept to a detailed OO design, the designer carries out <b>five activities</b>, using a UML model in each (Sommerville 7.1, weather station example).</p>
+</div>
+
+<h2 id="s17-what">OO design and the UML <span class="mk">1M</span></h2>
+<p>Objects include <span class="kw">data (attributes) and operations</span> on that data. The UML gives one notation for classes, objects, their relationships and their interactions, so a design can be drawn, discussed and documented. The running example is a <b>wilderness weather station</b> that collects weather data and sends it by satellite to a weather information system.</p>
+
+<h2 id="s17-acts">The five design activities <span class="mk">3M</span> <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 196" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s17-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <g fill="#f3eeff" stroke="#7c3aed" stroke-width="2">
+        <rect x="1" y="8" width="122" height="52" rx="8"/><rect x="140" y="8" width="122" height="52" rx="8"/><rect x="279" y="8" width="122" height="52" rx="8"/><rect x="418" y="8" width="122" height="52" rx="8"/><rect x="557" y="8" width="122" height="52" rx="8"/>
+      </g>
+      <g font-size="11.5" font-weight="800" text-anchor="middle" fill="#5b21b6">
+        <text x="62" y="30"><tspan fill="#db2777">C</tspan>ontext and</text><text x="62" y="46">interactions</text>
+        <text x="201" y="30"><tspan fill="#db2777">A</tspan>rchitectural</text><text x="201" y="46">design</text>
+        <text x="340" y="30"><tspan fill="#db2777">O</tspan>bject class</text><text x="340" y="46">identification</text>
+        <text x="479" y="30">Design</text><text x="479" y="46"><tspan fill="#db2777">M</tspan>odels</text>
+        <text x="618" y="30"><tspan fill="#db2777">I</tspan>nterface</text><text x="618" y="46">specification</text>
+      </g>
+      <g stroke="#7c3aed" stroke-width="1.8" marker-end="url(#s17-ah)">
+        <line x1="123" y1="34" x2="138" y2="34"/><line x1="262" y1="34" x2="277" y2="34"/><line x1="401" y1="34" x2="416" y2="34"/><line x1="540" y1="34" x2="555" y2="34"/>
+      </g>
+      <g stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3">
+        <line x1="62" y1="60" x2="62" y2="80"/><line x1="201" y1="60" x2="201" y2="80"/><line x1="340" y1="60" x2="340" y2="80"/><line x1="479" y1="60" x2="479" y2="80"/><line x1="618" y1="60" x2="618" y2="80"/>
+      </g>
+      <text x="2" y="76" font-size="9" font-weight="800" letter-spacing="1" fill="#6b7385">UML MODEL</text>
+      <g fill="#fff" stroke="#7c3aed" stroke-width="1.4">
+        <rect x="1" y="82" width="122" height="54" rx="5"/><rect x="140" y="82" width="122" height="54" rx="5"/><rect x="279" y="82" width="122" height="54" rx="5"/><rect x="418" y="82" width="122" height="54" rx="5"/><rect x="557" y="82" width="122" height="54" rx="5"/>
+      </g>
+      <g font-size="10.5" font-weight="600" text-anchor="middle" fill="#1b1f2a">
+        <text x="62" y="104">Context model +</text><text x="62" y="119">use case diagram</text>
+        <text x="201" y="104">Block / package</text><text x="201" y="119">(subsystem) diagram</text>
+        <text x="340" y="104">Class diagram</text><text x="340" y="119">(classes, attributes)</text>
+        <text x="479" y="98">Subsystem,</text><text x="479" y="112">sequence and</text><text x="479" y="126">state diagrams</text>
+        <text x="618" y="104">Class with</text><text x="618" y="119">«interface»</text>
+      </g>
+      <text x="2" y="154" font-size="9" font-weight="800" letter-spacing="1" fill="#6b7385">WEATHER STATION</text>
+      <g font-size="9.8" text-anchor="middle" fill="#3a4152">
+        <text x="62" y="170">Satellite, control</text><text x="62" y="183">system, weather info.</text>
+        <text x="201" y="170">Fault, configuration,</text><text x="201" y="183">power, comms, data</text>
+        <text x="340" y="170">WeatherStation,</text><text x="340" y="183">WeatherData, sensors</text>
+        <text x="479" y="170">Data collection</text><text x="479" y="183">sequence; states</text>
+        <text x="618" y="170">Reporting,</text><text x="618" y="183">Remote Control</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The OO design process using the UML.</b> Five activities in order; under each, the UML model it produces and the weather-station example. (A summary sketch of Sommerville 7.1.)</figcaption>
+</figure>
+<ol class="steps">
+  <li><b><span class="ml">C</span>ontext and interactions:</b> decide what the system does and what is outside it. A <span class="kw">system context model</span> (structural) shows the other systems in the environment; an <span class="kw">interaction model</span> (dynamic, usually a <b>use case diagram</b> with a description of each use case) shows how the environment uses the system. <i>Weather station: weather information system and control system are actors.</i></li>
+  <li><b><span class="ml">A</span>rchitectural design:</b> identify the <span class="kw">major components (subsystems)</span> and their interactions, and organise them using an architectural pattern. <i>Weather station: fault manager, configuration manager, power manager, communications, data collection and instruments, linked by a communication link.</i></li>
+  <li><b><span class="ml">O</span>bject class identification:</b> find the <span class="kw">principal object classes</span>: nouns in the description (objects) and verbs (operations), tangible things in the domain, and objects found from use-case scenarios. <i>WeatherStation, WeatherData, Ground thermometer, Anemometer, Barometer.</i></li>
+  <li><b>Design <span class="ml">M</span>odels:</b> add detail with <span class="kw">static and dynamic models</span> (see below): subsystem, sequence and state machine models. <i>Sequence diagram for collecting a weather report; state diagram with states such as Shutdown, Running, Collecting, Transmitting.</i></li>
+  <li><b><span class="ml">I</span>nterface specification:</b> define the <span class="kw">interfaces</span> between components so objects and subsystems can be designed <b>in parallel</b>. Drawn as a class with the <b>«interface»</b> stereotype and no attributes. <i>Reporting: weatherReport(), statusReport(); Remote Control: startInstrument(), stopInstrument(), collectData(), provideData().</i></li>
+</ol>
+
+<div class="keep">
+<h2 id="s17-models">Design models: static and dynamic <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 most useful UML design models</span></div>
+  <div class="hook-sent"><b>S</b>undays <b>S</b>pent <b>S</b>leeping</div>
+  <div class="hook-map"><span><i>S</i>Subsystem model (static)</span><span><i>S</i>Sequence model (dynamic)</span><span><i>S</i>State machine model (dynamic)</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:20%">Model</th><th style="width:16%">Kind</th><th>What it shows · UML diagram</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Subsystem model</td><td>Structural (<b>static</b>)</td><td>Logical groupings of objects into subsystems · class diagram with each subsystem as a <b>package</b>.</td></tr>
+    <tr><td class="rh">Sequence model</td><td><b>Dynamic</b></td><td>The sequence of object interactions · <b>sequence</b> (or collaboration) diagram.</td></tr>
+    <tr><td class="rh">State machine model</td><td><b>Dynamic</b></td><td>How an object changes state in response to events · <b>state diagram</b>.</td></tr>
+  </tbody>
+</table>
+<p class="small"><b>Static</b> models show the structure (classes and their relationships: association, generalisation, composition). <b>Dynamic</b> models show behaviour at run-time (interactions and state changes).</p>
+</div>
+
+<h2 id="s17-support">How the UML supports OO design <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">how the UML supports OO design</span></div>
+  <div class="hook-sent"><b>N</b>eat <b>D</b>iagrams <b>S</b>ave <b>I</b>ndian <b>C</b>oders</div>
+  <div class="hook-map"><span><i>N</i>One standard notation</span><span><i>D</i>A diagram for every activity</span><span><i>S</i>Static + dynamic views</span><span><i>I</i>Interfaces specified</span><span><i>C</i>Communication, documentation, code</span></div>
+  <div class="hook-note">Built from Sommerville 7.1 and 5.5; it is not a fixed textbook list.</div>
+</div>
+<ol class="steps">
+  <li><b><span class="ml">N</span>otation:</b> one <span class="kw">standard notation</span> for OO concepts: classes, objects, attributes, operations, inheritance (generalisation), association and aggregation.</li>
+  <li><b><span class="ml">D</span>iagram for every activity:</b> use case → context; package → architecture; class → objects; sequence and state → behaviour; «interface» → interfaces.</li>
+  <li><b><span class="ml">S</span>tatic + dynamic:</b> the design is seen both as <span class="kw">structure</span> (class, package diagrams) and as <span class="kw">behaviour</span> (sequence, state diagrams).</li>
+  <li><b><span class="ml">I</span>nterfaces:</b> «interface» classes separate what an object offers from how it works (<b>encapsulation</b>), so teams can build parts in parallel.</li>
+  <li><b><span class="ml">C</span>ommunication and code:</b> models are a shared language for the team, document the design, and in <b>model-driven engineering</b> code can be generated from them.</li>
+</ol>
+
+<div class="write" data-title="✎  Write it like this · 6 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Process diagram + 5 activities, UML model each<em>3</em></span><span class="ar">→</span><span>Static vs dynamic models<em>1</em></span><span class="ar">→</span><span>How UML helps<em>1</em></span><span class="ar">=</span><span>6M · 2026</span></div>
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>N-D-S-I-C points<em>2</em></span><span class="ar">→</span><span>Process diagram, UML model each<em>2</em></span><span class="ar">→</span><span>Static vs dynamic<em>1</em></span><span class="ar">=</span><span>6M · 2024</span></div>
+</div>
+
+<div class="trap">
+  <p>The 2026 question asks for the <b>design</b> activities (Cool Aunties…), not the software process (specification, development, validation, evolution). And keep the order: context first, interfaces last. Name the UML diagram in each step; that is the "using UML" part of the marks.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 5 activities of the OO design process, in order.</li>
+    <li>Which UML diagram is used for system interactions? For interfaces?</li>
+    <li>Name the 3 most useful design models and say which are static and which are dynamic.</li>
+    <li>Name three principal object classes of the weather station.</li>
+  </ol>
+  <div class="ans">1) Understand context and interactions, design the architecture, identify object classes, develop design models, specify interfaces. 2) Use case diagram; a class with the «interface» stereotype. 3) Subsystem (static), sequence (dynamic), state machine (dynamic). 4) WeatherStation, WeatherData, Ground thermometer / Anemometer / Barometer.</div>
+</div>
+</section>
