@@ -1,0 +1,125 @@
+<section class="topic u2" id="s09">
+<header class="th">
+  <div class="th-num">9</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 2</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 6M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Requirements validation</h1>
+    <div class="th-q"><b>Write for:</b> "What is requirements validation? What different types of checks are carried out on the requirements document during validation?" (6 marks, all three years)</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q4(b)</td><td>What is requirements validation? What different types of checks are carried out on the requirements in the requirements document during validation.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q4(c)</td><td>What is requirement validation? What different types of checks are carried out on the requirements document during validation.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q4(c)</td><td>Same wording as 2025 Q4(c).</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 5 checks on the requirements document (CIE-1 "V-C-C-R-V")</span></div>
+  <div class="hook-sent"><b>V</b>ery <b>C</b>areful <b>C</b>lients <b>R</b>equest <b>V</b>erification</div>
+  <div class="hook-map"><span><i>V</i>Validity</span><span><i>C</i>Consistency</span><span><i>C</i>Completeness</span><span><i>R</i>Realism</span><span><i>V</i>Verifiability</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition → why it matters (cost of a late requirements error) → the <b>5 checks</b> with the question each one asks (draw the check diagram) → 3 validation techniques in one line each.<small>2024 Q4(b) · 2025 Q4(c) · 2026 Q4(c): same answer; the 5 checks carry half the marks</small></div></div>
+</div>
+
+<h2 id="s09-why">What it is and why it matters <span class="mk">2M</span></h2>
+<div class="def">
+  <p><b>Requirements validation</b> is the process of checking that the requirements actually define the system that the <b>customer really wants</b>. It overlaps with elicitation and analysis, because it is about finding problems with the requirements.</p>
+</div>
+
+<p>A requirements error found late is very <span class="kw">expensive</span>: changing a requirement usually means changing the design and the code, and then testing the system again. Your slides say fixing a requirements error after delivery may cost <b>up to 100 times</b> the cost of fixing an implementation error.</p>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 58" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="s09-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+      <g font-size="11.5" font-weight="700" text-anchor="middle">
+        <rect x="2" y="6" width="130" height="44" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="67" y="24" fill="#b91c1c">Requirements</text><text x="67" y="40" fill="#b91c1c">error found late</text>
+        <rect x="160" y="6" width="100" height="44" rx="8" fill="#e6f6f3" stroke="#0f766e" stroke-width="1.5"/>
+        <text x="210" y="24" fill="#134e4a">Change</text><text x="210" y="40" fill="#134e4a">the design</text>
+        <rect x="288" y="6" width="100" height="44" rx="8" fill="#e6f6f3" stroke="#0f766e" stroke-width="1.5"/>
+        <text x="338" y="24" fill="#134e4a">Change</text><text x="338" y="40" fill="#134e4a">the code</text>
+        <rect x="416" y="6" width="100" height="44" rx="8" fill="#e6f6f3" stroke="#0f766e" stroke-width="1.5"/>
+        <text x="466" y="24" fill="#134e4a">Test the</text><text x="466" y="40" fill="#134e4a">system again</text>
+        <rect x="544" y="6" width="114" height="44" rx="8" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+        <text x="601" y="24" fill="#ffffff">Up to 100×</text><text x="601" y="40" fill="#ffffff">the cost</text>
+      </g>
+      <g stroke="#0f766e" stroke-width="1.8" marker-end="url(#s09-ah)">
+        <line x1="132" y1="28" x2="158" y2="28"/><line x1="260" y1="28" x2="286" y2="28"/><line x1="388" y1="28" x2="414" y2="28"/><line x1="516" y1="28" x2="542" y2="28"/>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Why late requirements errors cost so much.</b> One wrong requirement ripples into design, code and testing.</figcaption>
+</figure>
+
+<h2 id="s09-checks">The five checks on the requirements document <span class="mk">3M</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 146" width="660" xmlns="http://www.w3.org/2000/svg">
+      <rect x="220" y="4" width="220" height="36" rx="9" fill="#0f766e" stroke="#134e4a" stroke-width="1.5"/>
+      <text x="330" y="27" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">Requirements document</text>
+      <path d="M330 40 V54 M66 54 H594 M66 54 V68 M198 54 V68 M330 54 V68 M462 54 V68 M594 54 V68" stroke="#134e4a" stroke-width="1.5" fill="none"/>
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="1.5">
+        <rect x="4" y="68" width="124" height="74" rx="9"/><rect x="136" y="68" width="124" height="74" rx="9"/><rect x="268" y="68" width="124" height="74" rx="9"/><rect x="400" y="68" width="124" height="74" rx="9"/><rect x="532" y="68" width="124" height="74" rx="9"/>
+      </g>
+      <g font-size="12.5" font-weight="800" text-anchor="middle" fill="#134e4a">
+        <text x="66" y="88"><tspan fill="#db2777">V</tspan>alidity</text>
+        <text x="198" y="88"><tspan fill="#db2777">C</tspan>onsistency</text>
+        <text x="330" y="88"><tspan fill="#db2777">C</tspan>ompleteness</text>
+        <text x="462" y="88"><tspan fill="#db2777">R</tspan>ealism</text>
+        <text x="594" y="88"><tspan fill="#db2777">V</tspan>erifiability</text>
+      </g>
+      <g font-size="10.5" text-anchor="middle" fill="#1b1f2a">
+        <text x="66" y="106">Meets the customer's</text><text x="66" y="120">real needs?</text>
+        <text x="198" y="106">Any conflicts or</text><text x="198" y="120">contradictions?</text>
+        <text x="330" y="106">All functions and</text><text x="330" y="120">constraints</text><text x="330" y="134">included?</text>
+        <text x="462" y="106">Can it be built with</text><text x="462" y="120">the budget and</text><text x="462" y="134">technology?</text>
+        <text x="594" y="106">Can each</text><text x="594" y="120">requirement</text><text x="594" y="134">be tested?</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Requirements checking.</b> The document at the top, the five checks below, each with its question.</figcaption>
+</figure>
+<table>
+  <thead><tr><th style="width:17%">Check</th><th style="width:36%">Question it asks</th><th>What it means</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">V</span>alidity</td><td>Does the system provide the functions that <span class="kw">best support the customer's needs</span>?</td><td>Users' needs may have changed since the requirements were collected, or other users may need different functions.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>onsistency</td><td>Are there any <span class="kw">conflicts</span> between requirements?</td><td>No contradictory constraints and no two different descriptions of the same function.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>ompleteness</td><td>Are <span class="kw">all functions</span> required by the customer included?</td><td>The document defines all the functions and constraints the user intends.</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>ealism</td><td>Can the requirements be <span class="kw">implemented</span> with the available budget and technology?</td><td>Uses knowledge of existing technology; also checks the budget and schedule.</td></tr>
+    <tr><td class="rh"><span class="ml">V</span>erifiability</td><td>Can the requirements be <span class="kw">checked (tested)</span>?</td><td>Write them so tests can show the delivered system meets each one. This reduces disputes between customer and contractor.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s09-tech">Validation techniques <span class="mk">1M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 validation techniques</span></div>
+  <div class="hook-sent"><b>R</b>e<b>P</b>ea<b>T</b> the checks</div>
+  <div class="hook-map"><span><i>R</i>Requirements reviews</span><span><i>P</i>Prototyping</span><span><i>T</i>Test-case generation</span></div>
+</div>
+<ol class="steps">
+  <li><b><span class="ml">R</span>equirements reviews:</b> a team (client and contractor staff) <span class="kw">systematically reads</span> the requirements to find errors and inconsistencies. Reviews may be formal or informal.</li>
+  <li><b><span class="ml">P</span>rototyping:</b> users and customers <span class="kw">try an executable model</span> of the system and say whether it meets their real needs.</li>
+  <li><b><span class="ml">T</span>est-case generation:</b> write tests for each requirement. If a test is <span class="kw">hard to design</span>, the requirement is probably hard to build and should be rethought.</li>
+</ol>
+<p class="small"><b>Be realistic:</b> users find it hard to imagine the system in use, so validation rarely finds every problem. Changes after the document is agreed are normal (requirements management handles them).</p>
+
+<div class="write" data-title="✎  Write it like this · 6 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Why it matters (cost)<em>1</em></span><span class="ar">→</span><span>5 checks: diagram + question each<em>3</em></span><span class="ar">→</span><span>Reviews, prototyping, test cases<em>1</em></span></div>
+</div>
+
+<div class="trap">
+  <p>Don't mix the <b>5 requirements checks</b> (validity, consistency, completeness, realism, verifiability) with the <b>4 review checks</b> from the slides (verifiability, comprehensibility, traceability, adaptability). Only verifiability is in both. The question asks for the 5.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Define requirements validation in one line.</li>
+    <li>Name the 5 checks in order and the question for "realism".</li>
+    <li>Name the 3 validation techniques.</li>
+  </ol>
+  <div class="ans">1) Checking that the requirements define the system the customer really wants. 2) Validity, consistency, completeness, realism, verifiability; can it be built with the available budget and technology? 3) Requirements reviews, prototyping, test-case generation.</div>
+</div>
+</section>

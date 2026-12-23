@@ -1,0 +1,148 @@
+<section class="topic u1" id="s05">
+<header class="th">
+  <div class="th-num">5</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 1</span><span class="rep2">Asked 2×</span><span class="mkc">2025 · 10M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Incremental development model</h1>
+    <div class="th-q"><b>Write for:</b> the 2026 6-mark question (model, diagram, advantages, disadvantages). For 2025 add the real-time example, the waterfall half (Topic 3) and the comparison table.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2025 · Q1(b)</td><td>Demonstrate the waterfall model and incremental model with real time example.</td><td class="m"><b>10</b></td></tr>
+  <tr><td class="yr">2026 · Q2(b)</td><td>Describe the incremental development model with advantages and disadvantages.</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the diagram, left to right</span></div>
+  <div class="hook-sent"><b>O</b>ur <b>S</b>wiggy <b>D</b>elivery <b>V</b>an <b>I</b>s <b>I</b>n <b>F</b>ront</div>
+  <div class="hook-map"><span><i>O</i>Outline description</span><span><i>S</i>Specification</span><span><i>D</i>Development</span><span><i>V</i>Validation</span><span><i>I</i>Initial version</span><span><i>I</i>Intermediate versions</span><span><i>F</i>Final version</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) → diagram (2) → how it works (1) → 3 advantages + 2 problems (2).<small>2026 Q2(b)</small></div></div>
+  <div class="row"><span class="m">10M</span><div class="w">Incremental: definition (1), diagram (2), how it works (1), real-time example (1) → waterfall from Topic 3: diagram, phases, example (4) → comparison table (1).<small>2025 Q1(b)</small></div></div>
+</div>
+
+<h2 id="s05-def">Definition <span class="mk">1M</span></h2>
+<div class="def">
+  <p><b>Incremental development</b> is based on the idea of developing an initial implementation, getting feedback from users and others, and evolving the software through several versions until the required system has been developed. Specification, development and validation are <b>interleaved</b> rather than separate, with rapid feedback across activities.</p>
+</div>
+
+<h2 id="s05-how">How it works <span class="mk">1M</span></h2>
+<ol class="steps">
+  <li>Start from an <span class="ml">O</span>utline description of the system.</li>
+  <li>The first increment holds the <span class="kw">most important or most urgent</span> functions. <span class="ml">S</span>pecification, <span class="ml">D</span>evelopment and <span class="ml">V</span>alidation of it happen <span class="kw">concurrently</span>, with rapid feedback between them.</li>
+  <li>The <span class="ml">I</span>nitial version is shown to the customer; their feedback shapes the next increment.</li>
+  <li>Each <span class="ml">I</span>ntermediate version adds functionality, until the <span class="ml">F</span>inal version has everything. If a version is wrong, only that increment needs changing.</li>
+</ol>
+<p class="small">It is now the most common approach for application systems and software products, and the basis of agile methods. It can be plan-driven, agile or (usually) a mix.</p>
+
+<h2 id="s05-fig">Diagram <span class="mk">2M</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 246" width="640" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s05-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4338ca"/></marker>
+      </defs>
+      <text x="270" y="16" font-size="11" font-weight="700" fill="#4338ca" text-anchor="middle">Concurrent activities</text>
+      <rect x="180" y="24" width="180" height="216" rx="12" fill="#f6f7fa" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <!-- outline -->
+      <rect x="10" y="108" width="130" height="50" rx="4" fill="#fff" stroke="#312e81" stroke-width="1.8"/>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#312e81">
+        <text x="75" y="129"><tspan fill="#db2777" font-weight="800">O</tspan>utline</text><text x="75" y="145">description</text>
+      </g>
+      <!-- activities -->
+      <g fill="#eef0ff" stroke="#4338ca" stroke-width="2">
+        <rect x="200" y="40" width="140" height="40" rx="20"/><rect x="200" y="113" width="140" height="40" rx="20"/><rect x="200" y="186" width="140" height="40" rx="20"/>
+      </g>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#312e81">
+        <text x="270" y="65"><tspan fill="#db2777" font-weight="800">S</tspan>pecification</text>
+        <text x="270" y="138"><tspan fill="#db2777" font-weight="800">D</tspan>evelopment</text>
+        <text x="270" y="211"><tspan fill="#db2777" font-weight="800">V</tspan>alidation</text>
+      </g>
+      <!-- versions -->
+      <g fill="#fff" stroke="#312e81" stroke-width="1.6">
+        <rect x="460" y="40" width="160" height="40" rx="4"/>
+        <rect x="468" y="121" width="160" height="40" rx="4"/><rect x="464" y="117" width="160" height="40" rx="4"/><rect x="460" y="113" width="160" height="40" rx="4"/>
+        <rect x="460" y="186" width="160" height="40" rx="4"/>
+      </g>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#1b1f2a">
+        <text x="540" y="65"><tspan fill="#db2777" font-weight="800">I</tspan>nitial version</text>
+        <text x="540" y="138"><tspan fill="#db2777" font-weight="800">I</tspan>ntermediate versions</text>
+        <text x="540" y="211"><tspan fill="#db2777" font-weight="800">F</tspan>inal version</text>
+      </g>
+      <g stroke="#4338ca" stroke-width="1.7" fill="none" marker-end="url(#s05-ah)">
+        <path d="M140 133 H178"/>
+        <path d="M262 80 V111"/><path d="M278 113 V82"/><path d="M262 153 V184"/><path d="M278 186 V155"/>
+        <path d="M340 54 H458"/><path d="M460 68 H342"/>
+        <path d="M340 127 H458"/><path d="M460 141 H342"/>
+        <path d="M340 206 H458"/>
+      </g>
+      <text x="400" y="48" font-size="9.5" fill="#6b7385" text-anchor="middle">version</text>
+      <text x="400" y="81" font-size="9.5" fill="#6b7385" text-anchor="middle">feedback</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Incremental development (Sommerville Fig 2.2).</b> Outline → three concurrent activities in one box → a series of versions, with arrows both ways.</figcaption>
+</figure>
+
+<h2 id="s05-pc">Advantages and disadvantages <span class="mk only">2M · 2026</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">3 advantages, then 2 problems</span></div>
+  <div class="hook-sent"><b>C</b>hicken <b>F</b>ried <b>R</b>ice, but <b>V</b>ery <b>S</b>picy</div>
+  <div class="hook-map"><span><i>C</i>Cheaper to change</span><span><i>F</i>Feedback is easier</span><span><i>R</i>Rapid delivery</span><span><i>V</i>Visibility is poor</span><span><i>S</i>Structure degrades</span></div>
+</div>
+<div class="pc">
+  <div class="adv"><ul>
+    <li><span class="ml">C</span>ost of accommodating <span class="kw">changing requirements is reduced</span>: much less analysis and documentation to redo than in waterfall.</li>
+    <li>Easier to get customer <span class="ml">F</span>eedback: customers comment on demos and see how much is done.</li>
+    <li>More <span class="ml">R</span>apid delivery and deployment of useful software, even before all functionality is ready.</li>
+  </ul></div>
+  <div class="dis"><ul>
+    <li>The process is not <span class="ml">V</span>isible: managers need regular deliverables to measure progress, and documenting every quick version is not cost-effective.</li>
+    <li>System <span class="ml">S</span>tructure <span class="kw">tends to degrade</span> as increments are added; without time and money for refactoring, later changes become hard and costly.</li>
+  </ul></div>
+</div>
+<p class="small">These problems are worst for <b>large, long-lifetime systems</b> built by several teams, which need a stable architecture planned in advance.</p>
+
+<h2 id="s05-eg">Real-time example <span class="mk only">1M · 2025</span></h2>
+<div class="eg">
+  <p><b>A food-delivery app (think Swiggy).</b> Version 1: browse restaurants and place an order. Version 2: online payment and live order tracking. Version 3: ratings, offers and loyalty points. Each version is used and commented on, and the feedback decides what the next version adds. Requirements keep changing with the market, so incremental fits.</p>
+</div>
+
+<h2 id="s05-wf">The waterfall half (from Topic 3) <span class="mk only">4M · 2025</span></h2>
+<p>Draw the waterfall diagram from <b>Topic 3</b> and write its five phases in order: <b>requirements definition → system and software design → implementation and unit testing → integration and system testing → operation and maintenance</b>. Each phase is finished and signed off before the next starts (plan-driven). <i>Real-time example:</i> <b>insulin pump control software</b>, an embedded, safety-critical system whose requirements are fixed and must be fully analysed before coding.</p>
+
+<h2 id="s05-cmp">Waterfall vs incremental <span class="mk only">1M · 2025</span></h2>
+<table>
+  <thead><tr><th style="width:19%">Point</th><th>Waterfall</th><th>Incremental development</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Activities</td><td>Separate phases, one after another</td><td>Specification, development, validation interleaved</td></tr>
+    <tr><td class="rh">Requirements</td><td>Fixed at the start</td><td>Evolve with feedback</td></tr>
+    <tr><td class="rh">Working software</td><td class="r">Only near the end</td><td class="g">Early, in versions</td></tr>
+    <tr><td class="rh">Cost of change</td><td class="r">High</td><td class="g">Lower</td></tr>
+    <tr><td class="rh">Progress visibility</td><td class="g">High: signed-off documents</td><td class="r">Low: few documents</td></tr>
+    <tr><td class="rh">Best for</td><td class="a">Embedded, safety-critical, large multi-site systems (insulin pump)</td><td class="a">Business systems and products with changing needs (food-delivery app)</td></tr>
+  </tbody>
+</table>
+
+<div class="write" data-title="✎  Write it like this · 6 marks and 10 marks">
+  <p style="margin-bottom:1pt"><b>2026 · 6 marks</b></p>
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Diagram<em>2</em></span><span class="ar">→</span><span>How it works<em>1</em></span><span class="ar">→</span><span>3 adv + 2 problems<em>2</em></span></div>
+  <p style="margin-bottom:1pt"><b>2025 · 10 marks</b></p>
+  <div class="plan"><span>Incremental: def + diagram + working<em>4</em></span><span class="ar">→</span><span>Its example<em>1</em></span><span class="ar">→</span><span>Waterfall: diagram + phases + example<em>4</em></span><span class="ar">→</span><span>Comparison table<em>1</em></span></div>
+</div>
+
+<div class="trap">
+  <p>Incremental <b>development</b> is not the same as incremental <b>delivery</b>. In development, a version may only be <i>shown</i> to the customer for comment; in delivery, each increment is <i>deployed</i> for real use. And always draw the three activities <b>inside one box</b> with two-way arrows: that is what "concurrent" means.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 7 labels of the diagram from left to right.</li>
+    <li>Give the 3 advantages and 2 problems (Chicken Fried Rice, but Very Spicy).</li>
+    <li>Which functions go into the first increment?</li>
+  </ol>
+  <div class="ans">1) Outline description; specification, development, validation; initial, intermediate, final versions. 2) Cheaper change, easier feedback, rapid delivery; process not visible, structure degrades. 3) The most important or most urgently required ones.</div>
+</div>
+</section>

@@ -1,0 +1,211 @@
+<section class="topic u4" id="s19">
+<header class="th">
+  <div class="th-num">19</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 4</span><span class="rep3">Asked 3×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 6M</span><span class="mkc">2026 · 7M</span></div>
+    <h1>Legacy systems</h1>
+    <div class="th-q"><b>Write for:</b> the 2026 7-mark question (definition, components, challenges of maintaining). The 2025 "why replacing is risky" part and the 2024 "why reengineer" answer have their own sections.</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q8(c)</td><td>Why is it better to reengineer the legacy systems instead of replacing them with new software systems?</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q7(c)</td><td>Discuss the elements of the legacy systems and their relationships. Why is it risky and expensive to replace legacy systems with new systems?</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2026 · Q8(b)</td><td>What are legacy systems? Explain the components of a legacy system and the challenges associated with maintaining them.</td><td class="m"><b>07</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 6 elements (components) of a legacy system</span></div>
+  <div class="hook-sent"><b>H</b>ungry <b>S</b>tudents <b>A</b>te <b>A</b>ll <b>B</b>utter <b>B</b>iscuits</div>
+  <div class="hook-map"><span><i>H</i>System hardware</span><span><i>S</i>Support software</span><span><i>A</i>Application software</span><span><i>A</i>Application data</span><span><i>B</i>Business processes</span><span><i>B</i>Business policies and rules</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Define legacy system and reengineering (1) + the 3 R reasons and 2 extra points (2.5) + reengineering process diagram with 5 activities (2) + when to reengineer, one line (0.5).<small>2024 Q8(c) · section "Why reengineer instead of replace"</small></div></div>
+  <div class="row"><span class="m">6M</span><div class="w">Definition (0.5) + elements diagram with arrow labels (2) + elements, one line each (1.5) + why replacing is risky and expensive, S-P-R-L (2).<small>2025 Q7(c)</small></div></div>
+  <div class="row"><span class="m">7M</span><div class="w">Definition (1) + elements diagram (2) + elements, one line each (1.5) + challenges of maintaining, S-L-D-S-D plus 2 more (2.5).<small>2026 Q8(b)</small></div></div>
+</div>
+
+<div class="def" data-title="Definition · 1 mark · write it word for word">
+  <p><b>Legacy systems</b> are <b>older software systems that are still essential to a business</b>. They were often built with technology that is now obsolete (e.g. <b>COBOL on mainframes</b>). A legacy system is not just software: it is a <b>socio-technical system</b> that includes the hardware, support software, data, and the business processes and rules around it.</p>
+</div>
+
+<h2 id="s19-elements">Elements of a legacy system and their relationships <span class="mk">3.5M</span> <span class="cnt">draw this</span></h2>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 252" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s19-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+      </defs>
+      <g stroke="#1d4ed8" stroke-width="1.6" fill="none" marker-end="url(#s19-ah)">
+        <line x1="265" y1="65" x2="172" y2="65"/>
+        <line x1="95" y1="90" x2="95" y2="178"/>
+        <line x1="277" y1="90" x2="170" y2="179"/>
+        <line x1="340" y1="90" x2="340" y2="178"/>
+        <line x1="530" y1="180" x2="412" y2="92"/>
+        <line x1="415" y1="65" x2="508" y2="65"/>
+        <line x1="585" y1="90" x2="585" y2="178"/>
+      </g>
+      <g font-size="11" font-style="italic" font-weight="600" fill="#1d4ed8">
+        <text x="218" y="58" text-anchor="middle">Uses</text>
+        <text x="88" y="138" text-anchor="end">Runs-on</text>
+        <text x="236" y="146">Runs-on</text>
+        <text x="348" y="138">Uses</text>
+        <text x="499" y="152">Uses</text>
+        <text x="461" y="43" text-anchor="middle">Embeds</text>
+        <text x="461" y="55" text-anchor="middle">knowledge of</text>
+        <text x="593" y="138">Constrains</text>
+      </g>
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#1e3a8a">
+        <rect x="20" y="40" width="150" height="50" rx="7" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+        <text x="95" y="61"><tspan fill="#db2777" font-weight="800">S</tspan>upport</text><text x="95" y="77">software</text>
+        <rect x="265" y="40" width="150" height="50" rx="7" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+        <text x="340" y="61"><tspan fill="#db2777" font-weight="800">A</tspan>pplication</text><text x="340" y="77">software</text>
+        <rect x="20" y="180" width="150" height="50" rx="7" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+        <text x="95" y="201">System</text><text x="95" y="217"><tspan fill="#db2777" font-weight="800">H</tspan>ardware</text>
+        <rect x="265" y="180" width="150" height="50" rx="7" fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2"/>
+        <text x="340" y="201"><tspan fill="#db2777" font-weight="800">A</tspan>pplication</text><text x="340" y="217">data</text>
+        <rect x="510" y="40" width="150" height="50" rx="7" fill="#fff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="585" y="61"><tspan fill="#db2777" font-weight="800">B</tspan>usiness policies</text><text x="585" y="77">and rules</text>
+        <rect x="510" y="180" width="150" height="50" rx="7" fill="#fff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="585" y="201"><tspan fill="#db2777" font-weight="800">B</tspan>usiness</text><text x="585" y="217">processes</text>
+      </g>
+      <text x="6" y="248" font-size="9" fill="#6b7385">filled boxes = technical parts · dashed boxes = business parts · read each arrow as "box → label → box"</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Elements of a legacy system.</b> Six boxes, seven labelled arrows; e.g. "Application software <i>Embeds knowledge of</i> Business policies and rules".</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:21%">Element</th><th style="width:43%">What it is</th><th>Relationship (from the diagram)</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">System <span class="ml">H</span>ardware</td><td>The computers it was built for, e.g. a mainframe; may be <span class="kw">obsolete</span>.</td><td>Support and application software <b>run on</b> it.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>upport software</td><td>Operating system, utilities, compilers; may no longer be supported.</td><td><b>Runs on</b> hardware; <b>used by</b> the application.</td></tr>
+    <tr><td class="rh"><span class="ml">A</span>pplication software</td><td>The programs that give the business service, written at different times.</td><td><b>Uses</b> support software and data; <b>embeds knowledge of</b> the rules.</td></tr>
+    <tr><td class="rh"><span class="ml">A</span>pplication data</td><td>Files and databases the programs process; often <span class="kw">inconsistent or duplicated</span>.</td><td><b>Used by</b> the application software.</td></tr>
+    <tr><td class="rh"><span class="ml">B</span>usiness processes</td><td>How people use the system to reach a business goal, e.g. issuing an insurance policy.</td><td><b>Use</b> the application; <b>constrained by</b> the rules.</td></tr>
+    <tr><td class="rh"><span class="ml">B</span>usiness policies and rules</td><td>How the business must be run, e.g. "large claims need a manager's approval".</td><td><b>Constrain</b> the processes; <b>built into</b> the code.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s19-maint">Challenges of maintaining a legacy system <span class="mk">2.5M</span></h2>
+<div class="cols-2" style="grid-template-columns:0.8fr 1.2fr;align-items:start">
+  <div class="hook sm" style="margin-top:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">why legacy code is hard to change</span></div>
+    <div class="hook-sent"><b>S</b>illy <b>L</b>ions <b>D</b>on't <b>S</b>wim <b>D</b>aily</div>
+    <div class="hook-map"><span><i>S</i>Style</span><span><i>L</i>Languages</span><span><i>D</i>Documentation</span><span><i>S</i>Structure</span><span><i>D</i>Data</span></div>
+  </div>
+  <ul style="margin-top:0">
+    <li><b><span class="ml">S</span>tyle:</b> no consistent programming style; many people changed it over the years.</li>
+    <li><b><span class="ml">L</span>anguages:</b> <span class="kw">old languages</span> that few people know today.</li>
+    <li><b><span class="ml">D</span>ocumentation:</b> inadequate or out of date.</li>
+    <li><b><span class="ml">S</span>tructure:</b> <span class="kw">degraded</span> by years of maintenance.</li>
+    <li><b><span class="ml">D</span>ata:</b> duplicated across files, possibly inconsistent.</li>
+  </ul>
+</div>
+<p><b>Two more:</b> (1) the <b>hardware and support software</b> may be obsolete and unsupported; (2) <b>business rules are hidden in the code</b>, so a change can break a rule nobody wrote down, and changing the software also changes how people work.</p>
+
+<h2 id="s19-replace">Why replacing it is risky and expensive <span class="mk only">2025 · 2M</span></h2>
+<div class="cols-2" style="grid-template-columns:0.8fr 1.2fr;align-items:start">
+  <div class="hook sm" style="margin-top:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">4 risks of replacing a legacy system</span></div>
+    <div class="hook-sent"><b>S</b>uper <b>P</b>izza <b>R</b>eally <b>L</b>ate</div>
+    <div class="hook-map"><span><i>S</i>Specification</span><span><i>P</i>Processes</span><span><i>R</i>Rules</span><span><i>L</i>Late</span></div>
+  </div>
+  <ul style="margin-top:0">
+    <li><b><span class="ml">S</span>pecification:</b> there is rarely a complete specification of the old system.</li>
+    <li><b><span class="ml">P</span>rocesses:</b> business processes and the system are <span class="kw">closely intertwined</span>.</li>
+    <li><b><span class="ml">R</span>ules:</b> business rules are <span class="kw">embedded in the code</span> and documented nowhere else.</li>
+    <li><b><span class="ml">L</span>ate:</b> new development is risky: it may not be delivered on time or for the expected price.</li>
+  </ul>
+</div>
+<p class="small"><b>Why it is also expensive:</b> every hidden rule must be found and rebuilt, the old data converted and staff retrained; delays mean lost business.</p>
+
+<h2 id="s19-reeng">Why reengineer instead of replace <span class="mk only">2024 · 6M answer</span></h2>
+<p><b>Software reengineering</b> = restructuring or rewriting part or all of a legacy system to <b>improve its structure and understandability</b>, so it is easier to maintain, <b>without changing its functionality</b>.</p>
+<div class="cols-2" style="grid-template-columns:0.8fr 1.2fr;align-items:start">
+  <div class="hook sm" style="margin-top:0">
+    <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">why reengineering beats replacement</span></div>
+    <div class="hook-sent">An <b>R</b><b>R</b><b>R</b> blockbuster: no remake needed</div>
+    <div class="hook-map"><span><i>R</i>Reduced risk</span><span><i>R</i>Reduced cost</span><span><i>R</i>Rules retained</span></div>
+  </div>
+  <ul style="margin-top:0">
+    <li><b><span class="ml">R</span>educed risk:</b> redeveloping business-critical software is <span class="kw">high risk</span> (specification errors, development problems, delays mean lost business).</li>
+    <li><b><span class="ml">R</span>educed cost:</b> reengineering often costs <span class="kw">significantly less</span> than new development.</li>
+    <li><b><span class="ml">R</span>ules retained:</b> business rules hidden in the code stay in the system; no complete specification is needed.</li>
+    <li><b>Also:</b> functionality is unchanged, so business processes are <b>not disrupted</b>; it can be done <b>one part at a time</b>.</li>
+  </ul>
+</div>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 reengineering activities</span></div>
+  <div class="hook-sent"><b>S</b>ome <b>R</b>ich <b>P</b>eople <b>M</b>ake <b>D</b>osa</div>
+  <div class="hook-map"><span><i>S</i>Source code translation</span><span><i>R</i>Reverse engineering</span><span><i>P</i>Program structure improvement</span><span><i>M</i>Program modularisation</span><span><i>D</i>Data reengineering</span></div>
+</div>
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 186" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s19-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker>
+      </defs>
+      <g font-size="11.5" font-weight="700" text-anchor="middle" fill="#1b1f2a">
+        <rect x="10" y="6" width="120" height="30" rx="6" fill="#fff" stroke="#6b7385" stroke-width="1.5"/>
+        <text x="70" y="25">Original program</text>
+        <rect x="546" y="6" width="120" height="30" rx="6" fill="#fff" stroke="#6b7385" stroke-width="1.5"/>
+        <text x="606" y="25">Original data</text>
+      </g>
+      <g fill="#eaf0ff" stroke="#1d4ed8" stroke-width="2">
+        <rect x="10" y="62" width="120" height="48" rx="10"/>
+        <rect x="144" y="62" width="120" height="48" rx="10"/>
+        <rect x="278" y="62" width="120" height="48" rx="10"/>
+        <rect x="412" y="62" width="120" height="48" rx="10"/>
+        <rect x="546" y="62" width="120" height="48" rx="10"/>
+      </g>
+      <g font-size="11.5" font-weight="700" text-anchor="middle" fill="#1e3a8a">
+        <text x="70" y="82"><tspan fill="#db2777" font-weight="800">S</tspan>ource code</text><text x="70" y="98">translation</text>
+        <text x="204" y="82"><tspan fill="#db2777" font-weight="800">R</tspan>everse</text><text x="204" y="98">engineering</text>
+        <text x="338" y="82"><tspan fill="#db2777" font-weight="800">P</tspan>rogram structure</text><text x="338" y="98">improvement</text>
+        <text x="472" y="82">Program</text><text x="472" y="98"><tspan fill="#db2777" font-weight="800">m</tspan>odularisation</text>
+        <text x="606" y="82"><tspan fill="#db2777" font-weight="800">D</tspan>ata</text><text x="606" y="98">reengineering</text>
+      </g>
+      <g stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#s19-ah2)">
+        <line x1="70" y1="36" x2="70" y2="60"/><line x1="606" y1="36" x2="606" y2="60"/>
+        <line x1="130" y1="86" x2="142" y2="86"/><line x1="264" y1="86" x2="276" y2="86"/><line x1="398" y1="86" x2="410" y2="86"/><line x1="532" y1="86" x2="544" y2="86"/>
+        <line x1="70" y1="110" x2="70" y2="132"/><line x1="204" y1="110" x2="204" y2="132"/><line x1="338" y1="110" x2="338" y2="132"/><line x1="472" y1="110" x2="472" y2="132"/><line x1="606" y1="110" x2="606" y2="132"/>
+      </g>
+      <g font-size="10.5" text-anchor="middle" fill="#1b1f2a">
+        <rect x="14" y="134" width="112" height="36" rx="5" fill="#fff" stroke="#bfd0fb" stroke-width="1.5"/>
+        <text x="70" y="149">Program in a</text><text x="70" y="162">modern language</text>
+        <rect x="148" y="134" width="112" height="36" rx="5" fill="#fff" stroke="#bfd0fb" stroke-width="1.5"/>
+        <text x="204" y="149">Program</text><text x="204" y="162">documentation</text>
+        <rect x="282" y="134" width="112" height="36" rx="5" fill="#fff" stroke="#bfd0fb" stroke-width="1.5"/>
+        <text x="338" y="149">Structured</text><text x="338" y="162">program</text>
+        <rect x="416" y="134" width="112" height="36" rx="5" fill="#fff" stroke="#bfd0fb" stroke-width="1.5"/>
+        <text x="472" y="149">Modularised</text><text x="472" y="162">program</text>
+        <rect x="550" y="134" width="112" height="36" rx="5" fill="#fff" stroke="#bfd0fb" stroke-width="1.5"/>
+        <text x="606" y="149">Reengineered</text><text x="606" y="162">data</text>
+      </g>
+      <text x="6" y="183" font-size="9" fill="#6b7385">middle row = activity · bottom row = what it produces · not every project needs all five</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>The reengineering process.</b> S: convert to a modern language · R: analyse code to document it · P: tidy the control structure · M: group related parts, remove redundancy · D: clean and restructure the data.</figcaption>
+</figure>
+<p class="small"><b>When to choose it:</b> high business value + low system quality → <b>reengineer</b>. Replace only if the platform must go or a ready-made (COTS) product fits. <b>Limit:</b> it is not as maintainable as a new system built with modern methods.</p>
+
+<div class="write" data-title="✎  Write it like this · 7 marks (2026)">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Elements diagram<em>2</em></span><span class="ar">→</span><span>6 elements, 1 line each<em>1.5</em></span><span class="ar">→</span><span>Challenges S-L-D-S-D + 2<em>2.5</em></span></div>
+  <p><b>2025 · 6M:</b> definition (0.5) + elements diagram (2) + elements and relationships (1.5) + S-P-R-L and cost (2). <b>2024 · 6M:</b> define legacy and reengineering (1) + RRR + extras (2.5) + process diagram S-R-P-M-D (2) + when to choose (0.5).</p>
+</div>
+
+<div class="trap">
+  <p>A legacy system is the whole <b>socio-technical system</b>, including <b>business processes</b> and <b>policies and rules</b>; leaving those out, or the arrow labels, loses easy marks. Reengineering does <b>not</b> add new features.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 6 elements. Which arrow joins application software to business rules?</li>
+    <li>S-P-R-L and S-L-D-S-D stand for what?</li>
+    <li>Give the 3 R reasons and the 5 reengineering activities.</li>
+  </ol>
+  <div class="ans">1) Hardware, support software, application software, application data, business processes, business policies and rules; "embeds knowledge of". 2) Replacement risks: specification missing, processes intertwined, rules in code, late/over budget. Maintenance: style, languages, documentation, structure, data. 3) Reduced risk, reduced cost, rules retained; source code translation, reverse engineering, program structure improvement, program modularisation, data reengineering.</div>
+</div>
+</section>

@@ -1,0 +1,215 @@
+<section class="topic u2" id="s11">
+<header class="th">
+  <div class="th-num">11</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 2</span><span class="rep2">Asked 2×</span><span class="mkc">2024 · 6M</span><span class="mkc">2025 · 6M</span><span>Sommerville Ch 5</span></div>
+    <h1>Use case and sequence diagrams</h1>
+    <div class="th-q"><b>Write for:</b> illustrate how use case modelling and sequence diagrams are used for interaction modelling (same question in both years).</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2024 · Q4(c)</td><td>Illustrate the use of use case modelling and sequence diagrams for Interaction modelling.</td><td class="m"><b>06</b></td></tr>
+  <tr><td class="yr">2025 · Q4(b)</td><td>Illustrate the use of use case modelling and sequence diagrams for Interaction modelling.</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 3 kinds of interaction we model</span></div>
+  <div class="hook-sent"><b>U</b>ncle <b>S</b>erves <b>C</b>hai</div>
+  <div class="hook-map"><span><i>U</i>User interaction</span><span><i>S</i>System-to-system interaction</span><span><i>C</i>Component interaction</span></div>
+  <div class="hook-note">Use case diagrams = the system and its outside world. Sequence diagrams = step-by-step messages between objects.</div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Interaction modelling: meaning + 3 kinds (1) · use case modelling: diagram + tabular description (2) · sequence diagram: diagram + notation explained (2) · how the two are used together (1).<small>2024 Q4(c) · 2025 Q4(b)</small></div></div>
+</div>
+
+<div class="def">
+  <p>An <b>interaction model</b> shows the <b>interactions between a system and its environment, or between the components of a system</b>. The UML gives two related approaches: <b>use case modelling</b> (system ↔ external agents) and <b>sequence diagrams</b> (between system components; external agents may be included).</p>
+</div>
+
+<h2 id="s11-why">Interaction modelling: what and why <span class="mk">1M</span></h2>
+<table>
+  <thead><tr><th style="width:32%">Kind of interaction</th><th>Why we model it</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">U</span>ser interaction (inputs, outputs)</td><td>Helps to <span class="kw">identify user requirements</span>.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>ystem-to-system interaction</td><td>Highlights <span class="kw">communication problems</span> that may arise.</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>omponent interaction</td><td>Shows whether the proposed structure can deliver the required <span class="kw">performance and dependability</span>.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="s11-uc">Use case modelling <span class="mk">2M</span></h2>
+<p>Developed by <b>Ivar Jacobson</b> (1990s), now part of the UML. A <b>use case</b> is a simple description of <span class="kw">what a user expects from a system</span> in one interaction; each is a <b>discrete task</b> with external interaction. Notation: use case = <b>ellipse</b>; <b>actor</b> (person, other system or hardware) = <b>stick figure</b>; <b>lines</b> link actors to use cases.</p>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 262" width="600" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="s11-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#134e4a"/></marker></defs>
+      <rect x="196" y="6" width="290" height="246" rx="10" fill="#fbfefd" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="341" y="23" font-size="11" font-weight="800" fill="#0f766e" text-anchor="middle" letter-spacing="1">MENTCARE SYSTEM</text>
+      <g stroke="#134e4a" stroke-width="2" fill="none">
+        <circle cx="80" cy="98" r="10" fill="#ffffff"/>
+        <path d="M80 108 V146 M58 122 H102 M80 146 L64 174 M80 146 L96 174"/>
+      </g>
+      <text x="80" y="194" font-size="12" font-weight="700" fill="#134e4a" text-anchor="middle">Medical</text>
+      <text x="80" y="209" font-size="12" font-weight="700" fill="#134e4a" text-anchor="middle">receptionist</text>
+      <g stroke="#134e4a" stroke-width="2" fill="none">
+        <circle cx="610" cy="150" r="10" fill="#ffffff"/>
+        <path d="M610 160 V198 M588 174 H632 M610 198 L594 226 M610 198 L626 226"/>
+      </g>
+      <text x="610" y="242" font-size="12" font-weight="700" fill="#134e4a" text-anchor="middle">Patient record</text>
+      <text x="610" y="257" font-size="12" font-weight="700" fill="#134e4a" text-anchor="middle">system (PRS)</text>
+      <g stroke="#134e4a" stroke-width="1.4" fill="none">
+        <path d="M104 120 L251 48"/><path d="M104 121 L249 90"/><path d="M104 122 L249 132"/><path d="M104 123 L251 174"/><path d="M104 124 L253 216"/>
+      </g>
+      <path d="M433 174 L584 174" stroke="#134e4a" stroke-width="1.4" fill="none" marker-end="url(#s11-ah)"/>
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="1.8">
+        <ellipse cx="341" cy="48" rx="92" ry="18"/>
+        <ellipse cx="341" cy="90" rx="92" ry="18"/>
+        <ellipse cx="341" cy="132" rx="92" ry="18"/>
+        <ellipse cx="341" cy="174" rx="92" ry="18" fill="#a5ddd4"/>
+        <ellipse cx="341" cy="216" rx="92" ry="18"/>
+      </g>
+      <g font-size="12" font-weight="600" fill="#1b1f2a" text-anchor="middle">
+        <text x="341" y="52">Register patient</text>
+        <text x="341" y="94">Unregister patient</text>
+        <text x="341" y="136">View patient info.</text>
+        <text x="341" y="178" font-weight="800">Transfer data</text>
+        <text x="341" y="220">Contact patient</text>
+      </g>
+      <text x="508" y="166" font-size="10" fill="#6b7385">data sent to PRS</text>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Use cases of the medical receptionist (Mentcare).</b> Stick figures = actors, ellipses = use cases, lines = who takes part. The PRS is an external system, so it is also an actor.</figcaption>
+</figure>
+
+<p>Formally, use case lines have <b>no arrows</b>; Sommerville uses one informally to show that the receptionist starts "Transfer data" and data goes to the PRS. Each use case is then described in more detail, often as a <b>table</b>:</p>
+
+<div class="cols-2" style="grid-template-columns:36% 1fr;align-items:start">
+<div class="hook sm" style="margin:4pt 0">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">fields of a tabular use case</span></div>
+  <div class="hook-sent"><b>A</b>unty <b>D</b>ances, <b>D</b>ad <b>S</b>ings, <b>R</b>aju <b>C</b>laps</div>
+  <div class="hook-map"><span><i>A</i>Actors</span><span><i>D</i>Description</span><span><i>D</i>Data</span><span><i>S</i>Stimulus</span><span><i>R</i>Response</span><span><i>C</i>Comments</span></div>
+</div>
+<table style="margin-top:4pt">
+  <thead><tr><th colspan="2">Mentcare: Transfer data</th></tr></thead>
+  <tbody>
+    <tr><td class="rh" style="width:24%"><span class="ml">A</span>ctors</td><td>Medical receptionist, patient records system (PRS)</td></tr>
+    <tr><td class="rh"><span class="ml">D</span>escription</td><td>Receptionist transfers updated personal information or a treatment summary from Mentcare to the health authority's patient record database.</td></tr>
+    <tr><td class="rh"><span class="ml">D</span>ata</td><td>Patient's personal information, treatment summary</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>timulus</td><td>User command issued by the medical receptionist</td></tr>
+    <tr><td class="rh"><span class="ml">R</span>esponse</td><td>Confirmation that the PRS has been updated</td></tr>
+    <tr><td class="rh"><span class="ml">C</span>omments</td><td>Receptionist needs security permissions for the patient data and the PRS.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="s11-seq">Sequence diagrams <span class="mk">2M</span></h2>
+<p>A <b>sequence diagram</b> shows the <span class="kw">sequence of interactions</span> during <b>one use case</b>: between actors and objects, and between the objects themselves. Read it <b>from top to bottom</b>.</p>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 680 306" width="640" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s11-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#134e4a"/></marker>
+        <marker id="s11-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#134e4a" stroke-width="1.6"/></marker>
+      </defs>
+      <g stroke="#134e4a" stroke-width="2" fill="none">
+        <circle cx="70" cy="12" r="8" fill="#ffffff"/>
+        <path d="M70 20 V38 M56 28 H84 M70 38 L60 52 M70 38 L80 52"/>
+      </g>
+      <text x="70" y="66" font-size="11.5" font-weight="800" fill="#134e4a" text-anchor="middle">Medical Receptionist</text>
+      <g fill="#e6f6f3" stroke="#0f766e" stroke-width="1.8">
+        <rect x="180" y="36" width="140" height="30" rx="4"/>
+        <rect x="360" y="36" width="140" height="30" rx="4"/>
+        <rect x="532" y="36" width="140" height="30" rx="4"/>
+      </g>
+      <g font-size="12" font-weight="800" fill="#134e4a" text-anchor="middle">
+        <text x="250" y="56">P: PatientInfo</text>
+        <text x="430" y="56">D: Mentcare-DB</text>
+        <text x="602" y="56">AS: Authorization</text>
+      </g>
+      <g stroke="#6b7385" stroke-width="1.3" stroke-dasharray="4 4">
+        <path d="M70 72 V302"/><path d="M250 66 V302"/><path d="M430 66 V302"/><path d="M600 66 V302"/>
+      </g>
+      <rect x="116" y="186" width="384" height="98" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+      <path d="M116 186 H156 V196 L149 203 H116 Z" fill="#db2777"/>
+      <text x="123" y="199" font-size="11" font-weight="800" fill="#ffffff">alt</text>
+      <path d="M116 240 H500" stroke="#db2777" stroke-width="1.2" stroke-dasharray="5 4"/>
+      <g font-size="10.5" font-style="italic" fill="#be185d">
+        <text x="122" y="226">[Authorization OK]</text>
+        <text x="122" y="270">[Authorization fail]</text>
+      </g>
+      <g fill="#a5ddd4" stroke="#0f766e" stroke-width="1.5">
+        <rect x="244" y="92" width="12" height="188"/>
+        <rect x="424" y="118" width="12" height="156"/>
+        <rect x="594" y="144" width="12" height="36"/>
+      </g>
+      <g stroke="#134e4a" stroke-width="1.6" fill="none">
+        <path d="M72 98 H242" marker-end="url(#s11-ah2)"/>
+        <path d="M256 124 H422" marker-end="url(#s11-ah2)"/>
+        <path d="M436 150 H592" marker-end="url(#s11-ah2)"/>
+      </g>
+      <g stroke="#134e4a" stroke-width="1.5" fill="none" stroke-dasharray="5 3">
+        <path d="M594 174 H438" marker-end="url(#s11-ao)"/>
+        <path d="M424 222 H258" marker-end="url(#s11-ao)"/>
+        <path d="M424 266 H258" marker-end="url(#s11-ao)"/>
+      </g>
+      <g fill="#db2777"><circle cx="92" cy="87" r="7"/><circle cx="274" cy="113" r="7"/><circle cx="454" cy="139" r="7"/><circle cx="454" cy="163" r="7"/><circle cx="274" cy="211" r="7"/><circle cx="274" cy="255" r="7"/></g>
+      <g font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle">
+        <text x="92" y="90.5">1</text><text x="274" y="116.5">2</text><text x="454" y="142.5">3</text><text x="454" y="166.5">4</text><text x="274" y="214.5">5</text><text x="274" y="258.5">5</text>
+      </g>
+      <g font-size="11" fill="#1b1f2a">
+        <text x="104" y="91">ViewInfo (PID)</text>
+        <text x="286" y="117">Report (Info, PID, UID)</text>
+        <text x="466" y="143">Authorize (Info, UID)</text>
+        <text x="466" y="167">Authorization</text>
+        <text x="286" y="215">Patient info</text>
+        <text x="286" y="259">Error (no access)</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Sequence diagram: View patient information (Mentcare).</b> Solid arrows = calls, dashed arrows = returns, pink alt box = one of two outcomes.</figcaption>
+</figure>
+
+<p><b>Steps:</b> ① receptionist calls <b>ViewInfo(PID)</b> on the PatientInfo form P → ② P asks the database D to <b>Report</b>, passing the receptionist's <b>UID</b> → ③ D asks the <b>Authorization</b> system AS → ④ AS returns the result → ⑤ <b>alt</b>: if [OK] patient info is returned and shown; if [fail] an error (no access) is returned.</p>
+
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">5 parts of sequence diagram notation</span></div>
+  <div class="hook-sent"><b>O</b>h, <b>L</b>et's <b>A</b>ll <b>M</b>ake <b>A</b>ppam</div>
+  <div class="hook-map"><span><i>O</i>Objects and actors on top</span><span><i>L</i>Lifeline (dotted line)</span><span><i>A</i>Activation box</span><span><i>M</i>Messages (arrows)</span><span><i>A</i>Alt box for choices</span></div>
+</div>
+<ul>
+  <li><b><span class="ml">O</span>bjects and actors</b> are listed along the top, e.g. <code>P: PatientInfo</code>. <b><span class="ml">L</span>ifeline</b> = the dotted vertical line below each; time runs down.</li>
+  <li><b><span class="ml">A</span>ctivation</b> = the thin rectangle on the dotted line: the time the object is involved in the computation (Sommerville calls this rectangle the lifeline).</li>
+  <li><b><span class="ml">M</span>essages</b> = annotated arrows with the call, parameters and return values. <b><span class="ml">A</span>lt box</b> = choice; conditions in [brackets], options split by a dotted line.</li>
+</ul>
+
+<h2 id="s11-together">Using them together <span class="mk">1M</span></h2>
+<table>
+  <thead><tr><th style="width:16%"></th><th style="width:42%">Use case diagram</th><th>Sequence diagram</th></tr></thead>
+  <tbody>
+    <tr><td class="rh">Shows</td><td><b>What</b> tasks the system offers and <b>who</b> takes part</td><td><b>How</b> one task happens, message by message, in time order</td></tr>
+    <tr><td class="rh">Between</td><td>System and external agents (users, other systems)</td><td>Objects / components (actors may be included)</td></tr>
+    <tr><td class="rh">Detail · use</td><td>High level · requirements engineering</td><td>Detailed · requirements and design</td></tr>
+  </tbody>
+</table>
+<p>They show interactions at <span class="kw">different levels of detail</span>, so they are used together: find the use cases first, then document the detail of a use case in a sequence diagram. <i>Backup example:</i> ATM, actors Customer and Bank; use cases Withdraw cash, Check balance, Change PIN; sequence for Withdraw: insertCard → enterPIN → verifyPIN (Bank) → enterAmount → debit → dispense cash.</p>
+
+<div class="write" data-title="✎  Write it like this · 6 marks">
+  <div class="plan"><span>Interaction modelling + 3 kinds<em>1</em></span><span class="ar">→</span><span>Use case diagram + table<em>2</em></span><span class="ar">→</span><span>Sequence diagram + notation<em>2</em></span><span class="ar">→</span><span>How they work together<em>1</em></span></div>
+</div>
+
+<div class="trap">
+  <p>The question asks for <b>both</b> diagrams; draw both, big and labelled. Use cases are not steps: steps belong in the sequence diagram, where time runs <b>down</b> the page.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 3 kinds of interaction and why each is modelled.</li>
+    <li>Notation for actor and use case? The 6 fields of a tabular use case?</li>
+    <li>Name the 5 parts of sequence diagram notation. What does an alt box show?</li>
+  </ol>
+  <div class="ans">1) User (user requirements), system-to-system (communication problems), component (performance, dependability). 2) Stick figure, ellipse; actors, description, data, stimulus, response, comments. 3) Objects/actors, lifeline, activation, messages, alt box; a choice where only one guarded option happens.</div>
+</div>
+</section>

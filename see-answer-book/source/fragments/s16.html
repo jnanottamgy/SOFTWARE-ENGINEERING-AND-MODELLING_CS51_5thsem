@@ -1,0 +1,187 @@
+<section class="topic u3" id="s16">
+<header class="th">
+  <div class="th-num">16</div>
+  <div class="th-main">
+    <div class="th-chips"><span>Unit 3</span><span class="rep2">Asked 2×</span><span class="mkc">2025 · 10M</span><span class="mkc">2026 · 6M</span></div>
+    <h1>Design patterns</h1>
+    <div class="th-q"><b>Write for:</b> definition, the 4 essential elements, the 3 GoF types with examples, and the Observer example (2025); definition, impact on OO design and the Observer example (2026).</div>
+  </div>
+</header>
+
+<table class="asked"><thead><tr><th>Paper</th><th>Question asked</th><th>Marks</th></tr></thead><tbody>
+  <tr><td class="yr">2025 · Q5(a)</td><td>What do you mean by design pattern? Explain the essential elements and types of design pattern.</td><td class="m"><b>10</b></td></tr>
+  <tr><td class="yr">2026 · Q6(c)</td><td>What are design patterns? Explain the impact of patterns on object-oriented software design with an example.</td><td class="m"><b>06</b></td></tr>
+</tbody></table>
+
+<div class="hook">
+  <div class="hook-top"><span class="hook-tag">Main hook</span><span class="hook-what">the 4 essential elements of every pattern</span></div>
+  <div class="hook-sent"><b>N</b>ever <b>P</b>ut <b>S</b>alt in <b>C</b>offee</div>
+  <div class="hook-map"><span><i>N</i>Name</span><span><i>P</i>Problem description</span><span><i>S</i>Solution description</span><span><i>C</i>Consequences</span></div>
+</div>
+
+<div class="mmap">
+  <div class="row"><span class="m">6M</span><div class="w">Definition (1) → impact on OO design: Patterns Save Lots of Effort (3) → Observer example with diagram (2).<small>2026 Q6(c)</small></div></div>
+  <div class="row"><span class="m">10M</span><div class="w">Definition + Gang of Four (1) → 4 essential elements (3) → 3 types with examples, table (4) → Observer example with diagram, shown with its elements (2).<small>2025 Q5(a)</small></div></div>
+</div>
+
+<div class="def" data-title="Definition · write it word for word · 1M">
+  <p>A design pattern is a <b>general, reusable solution to a common problem</b> in object-oriented design. It is <b>not finished code</b>; it is a <b>description of a solution</b> (usually a set of interacting classes and objects) that can be adapted to many situations. The idea became popular through the <b>"Gang of Four" (GoF)</b> book, which described <b>23 patterns</b>.</p>
+</div>
+<p class="small">Gang of Four = the four authors <b>Gamma, Helm, Johnson and Vlissides</b>. A pattern lets you reuse the <i>experience</i> of good designers, not their code.</p>
+
+
+<h2 id="s16-elements">The four essential elements <span class="mk only">2025 · 3M</span></h2>
+<ol class="steps">
+  <li><b><span class="ml">N</span>ame:</b> a <span class="kw">meaningful name</span> so designers can refer to the pattern easily. Saying "use Observer here" is enough for the whole team to understand.</li>
+  <li><b><span class="ml">P</span>roblem description:</b> explains <span class="kw">when the pattern can be applied</span> (the situation or problem).</li>
+  <li><b><span class="ml">S</span>olution description:</b> the parts of the design (classes, objects), their <b>relationships and responsibilities</b>. It is a <span class="kw">template, not a concrete design</span>, and is often drawn as a UML diagram.</li>
+  <li><b><span class="ml">C</span>onsequences:</b> the <span class="kw">results and trade-offs</span> of using the pattern, so designers can judge if it suits their situation.</li>
+</ol>
+
+<h2 id="s16-types">Types of design pattern (GoF) <span class="mk only">2025 · 4M</span></h2>
+<p>The Gang of Four classify their 23 patterns by <b>purpose</b> into three types. (Sommerville does not list types; this classification is from the GoF book.)</p>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">the 3 types of design pattern</span></div>
+  <div class="hook-sent"><b>C</b>hai, <b>S</b>amosa, <b>B</b>iscuit</div>
+  <div class="hook-map"><span><i>C</i>Creational</span><span><i>S</i>Structural</span><span><i>B</i>Behavioural</span></div>
+</div>
+<table>
+  <thead><tr><th style="width:15%">Type</th><th style="width:33%">Deals with</th><th style="width:26%">GoF patterns</th><th>Example to quote</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">C</span>reational (5)</td><td>How objects are <span class="kw">created</span>; hides the creation logic so the system doesn't depend on concrete classes.</td><td>Singleton, Factory Method, Abstract Factory, Builder, Prototype</td><td class="a"><b>Singleton</b>: only one database-connection object for the whole app.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>tructural (7)</td><td>How classes and objects are <span class="kw">composed</span> into larger structures.</td><td>Adapter, Bridge, Composite, Decorator, Façade, Flyweight, Proxy</td><td class="a"><b>Façade</b>: one <code>placeOrder()</code> hides payment, restaurant and delivery classes. <b>Adapter</b>: a phone charger adapter.</td></tr>
+    <tr><td class="rh"><span class="ml">B</span>ehavioural (11)</td><td>How objects <span class="kw">interact and share responsibilities</span>.</td><td>Observer, Iterator, Strategy, Command, State, Template Method, Chain of Responsibility, Mediator, Memento, Visitor, Interpreter</td><td class="a"><b>Observer</b>: all displays update when data changes. <b>Iterator</b>: <code>hasNext()</code>/<code>next()</code> over any collection.</td></tr>
+  </tbody>
+</table>
+<p class="small">5 + 7 + 11 = 23 patterns. GoF also classify by <b>scope</b>: class patterns (use inheritance, fixed at compile time) and object patterns (use object composition, can change at run time).</p>
+
+<h2 id="s16-impact">Impact of patterns on OO design <span class="mk only">2026 · 3M</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">impact of patterns on object-oriented design</span></div>
+  <div class="hook-sent"><b>P</b>atterns <b>S</b>ave <b>L</b>ots of <b>E</b>ffort</div>
+  <div class="hook-map"><span><i>P</i>Proven solutions reused</span><span><i>S</i>Shared vocabulary</span><span><i>L</i>Loose coupling, flexibility</span><span><i>E</i>Easy to extend and maintain</span></div>
+</div>
+<ol class="steps">
+  <li><b><span class="ml">P</span>roven solutions:</b> designers <span class="kw">reuse the experience</span> of good designers instead of inventing a solution; tried solutions mean fewer design errors.</li>
+  <li><b><span class="ml">S</span>hared vocabulary:</b> the pattern name is a <span class="kw">common language</span>. "Use Observer here" explains a whole design to the team.</li>
+  <li><b><span class="ml">L</span>oose coupling:</b> patterns use OO features (interfaces, abstract classes, inheritance, polymorphism) so classes depend on <span class="kw">abstractions</span>, not on each other's details.</li>
+  <li><b><span class="ml">E</span>asy to extend and maintain:</b> new classes can be added <span class="kw">without changing existing code</span> (e.g. a new Observer display).</li>
+</ol>
+<p class="small"><b>Other side:</b> patterns add extra classes, and you can only use them well if you have the experience to recognise where a pattern fits.</p>
+
+<h2 id="s16-observer">Example: the Observer pattern <span class="mk">2M</span> <span class="cnt">draw this</span></h2>
+<div class="hook sm">
+  <div class="hook-top"><span class="hook-tag">Hook</span><span class="hook-what">how Observer works</span></div>
+  <div class="hook-sent"><b>S</b>ubject <b>S</b>houts, <b>O</b>bservers <b>U</b>pdate</div>
+  <div class="hook-map"><span><i>S</i>Subject holds the data</span><span><i>S</i>Shouts: calls notify()</span><span><i>O</i>Observers: the displays</span><span><i>U</i>Each calls update()</span></div>
+</div>
+
+<figure class="fig">
+  <div class="canvas">
+    <svg viewBox="0 0 660 222" width="660" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="s16-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+      </defs>
+      <!-- pie-chart display -->
+      <rect x="40" y="8" width="140" height="112" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <g stroke="#5b21b6" stroke-width="1.2">
+        <path d="M110 64 L110 20 A44 44 0 0 1 135.86 99.6 Z" fill="#7c3aed"/>
+        <path d="M110 64 L135.86 99.6 A44 44 0 0 1 74.4 89.86 Z" fill="#a78bfa"/>
+        <path d="M110 64 L74.4 89.86 A44 44 0 0 1 68.15 50.4 Z" fill="#fff"/>
+        <path d="M110 64 L68.15 50.4 A44 44 0 0 1 110 20 Z" fill="#d8c8fb"/>
+      </g>
+      <g font-size="11" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <text x="136" y="59" fill="#fff">A</text><text x="106" y="96">B</text><text x="83" y="72">C</text><text x="94" y="45">D</text>
+      </g>
+      <!-- bar-chart display -->
+      <rect x="480" y="8" width="140" height="112" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <g fill="#a78bfa" stroke="#5b21b6" stroke-width="1">
+        <rect x="514" y="40" width="22" height="64"/><rect x="538" y="64" width="22" height="40"/>
+        <rect x="562" y="80" width="22" height="24"/><rect x="586" y="72" width="22" height="32"/>
+      </g>
+      <path d="M510 20 V104 H614" fill="none" stroke="#334155" stroke-width="1.3"/>
+      <g font-size="10" fill="#334155" text-anchor="end"><text x="506" y="27">50</text><text x="506" y="67">25</text><text x="506" y="107">0</text></g>
+      <g font-size="11" font-weight="700" text-anchor="middle" fill="#5b21b6"><text x="525" y="99">A</text><text x="549" y="99">B</text><text x="573" y="99">C</text><text x="597" y="99">D</text></g>
+      <!-- middle note -->
+      <g font-size="10.5" text-anchor="middle" fill="#6b7385">
+        <text x="330" y="40">Same data, two displays.</text>
+        <text x="330" y="58">If A changes from 40 to 50, the Subject</text>
+        <text x="330" y="73">calls notify(); both observers call</text>
+        <text x="330" y="88">update() and redraw their chart.</text>
+      </g>
+      <!-- observers -->
+      <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#5b21b6">
+        <rect x="40" y="150" width="140" height="46" rx="4" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="110" y="171"><tspan fill="#db2777" font-weight="800">O</tspan>bserver 1</text>
+        <text x="110" y="187" font-size="10" font-weight="400" fill="#334155">draws the pie chart</text>
+        <rect x="480" y="150" width="140" height="46" rx="4" fill="#f3eeff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="550" y="171"><tspan fill="#db2777" font-weight="800">O</tspan>bserver 2</text>
+        <text x="550" y="187" font-size="10" font-weight="400" fill="#334155">draws the bar chart</text>
+      </g>
+      <!-- subject -->
+      <rect x="250" y="132" width="160" height="82" rx="4" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <path d="M252 132 H408 a2 2 0 0 1 2 2 V156 H250 V134 a2 2 0 0 1 2 -2 z" fill="#d8c8fb"/>
+      <line x1="250" y1="156" x2="410" y2="156" stroke="#7c3aed" stroke-width="1.5"/>
+      <text x="330" y="149" font-size="12.5" font-weight="800" text-anchor="middle" fill="#5b21b6"><tspan fill="#db2777">S</tspan>ubject</text>
+      <g font-size="12" fill="#1b1f2a">
+        <text x="282" y="178">A: 40</text><text x="342" y="178">B: 25</text>
+        <text x="282" y="200">C: 15</text><text x="342" y="200">D: 20</text>
+      </g>
+      <!-- arrows -->
+      <g stroke="#7c3aed" stroke-width="1.8" marker-end="url(#s16-ah)">
+        <line x1="250" y1="173" x2="183" y2="173"/><line x1="410" y1="173" x2="477" y2="173"/>
+        <line x1="110" y1="150" x2="110" y2="123"/><line x1="550" y1="150" x2="550" y2="123"/>
+      </g>
+      <g font-size="10" font-weight="700" fill="#7c3aed">
+        <text x="216" y="166" text-anchor="middle">notify()</text><text x="444" y="166" text-anchor="middle">notify()</text>
+        <text x="116" y="140"><tspan fill="#db2777" font-weight="800">u</tspan>pdate()</text><text x="556" y="140"><tspan fill="#db2777" font-weight="800">u</tspan>pdate()</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption><span class="draw">Draw</span><b>Multiple displays using Observer.</b> One Subject holds the data (A, B, C, D); a pie chart and a bar chart both observe it.</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:18%">Element</th><th>Observer pattern (consequences in the green and red boxes below)</th></tr></thead>
+  <tbody>
+    <tr><td class="rh"><span class="ml">N</span>ame</td><td><b>Observer</b></td></tr>
+    <tr><td class="rh"><span class="ml">P</span>roblem</td><td>The <span class="kw">same data must be shown in several ways</span> (e.g. a table and a bar chart), and every display must update when the data changes.</td></tr>
+    <tr><td class="rh"><span class="ml">S</span>olution</td><td>A <b>Subject</b> object holds the data and keeps a list of <b>Observer</b> objects. When the data changes, the Subject calls <code>notify()</code>, and each Observer calls <code>update()</code> to refresh its display.</td></tr>
+  </tbody>
+</table>
+
+<div class="pc">
+  <div class="adv" data-title="✓  C · Consequences: good">
+    <ul>
+      <li>Subject and observers are <b>loosely linked</b>: the Subject only knows that observers exist.</li>
+      <li><b>New displays can be added easily</b> without changing the Subject.</li>
+    </ul>
+  </div>
+  <div class="dis" data-title="✗  C · Consequences: bad">
+    <ul>
+      <li><b>Optimisations for performance are hard</b>, because the Subject doesn't know what each observer does.</li>
+      <li>A small change can trigger <b>many unnecessary updates</b>.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="write" data-title="✎  Write it like this · 6 / 10 marks">
+  <div class="plan"><span>Definition<em>1</em></span><span class="ar">→</span><span>Impact: P-S-L-E<em>3</em></span><span class="ar">→</span><span>Observer: diagram + how it shows the impact<em>2</em></span><span class="ar">=</span><span>6M</span></div>
+  <div class="plan"><span>Definition + GoF<em>1</em></span><span class="ar">→</span><span>4 elements<em>3</em></span><span class="ar">→</span><span>3 types table<em>4</em></span><span class="ar">→</span><span>Observer diagram<em>2</em></span><span class="ar">=</span><span>10M</span></div>
+  <p class="small">For 2026, tie the example to the impact: Subject and observers are loosely coupled (L), and a new display is added without changing the Subject (E).</p>
+</div>
+
+<div class="trap">
+  <p>A design pattern is <b>not code</b> you can copy or import; it is a <i>description</i> of a solution (a template). Don't mix it up with <b>architectural patterns</b> (MVC, layered, client–server…, topic 14): those organise the <i>whole system</i>; design patterns organise a few <i>classes and objects</i>. And the "types" are creational, structural, behavioural, not the 4 elements.</p>
+</div>
+
+<div class="recall">
+  <ol>
+    <li>Name the 4 essential elements of a design pattern, in order.</li>
+    <li>Name the 3 GoF types with one pattern each.</li>
+    <li>Give the 4 impacts of patterns on OO design.</li>
+    <li>In Observer, which method does the Subject call when data changes, and which does each Observer call?</li>
+  </ol>
+  <div class="ans">1) Name, problem description, solution description, consequences. 2) Creational (Singleton), structural (Façade/Adapter), behavioural (Observer/Iterator). 3) Proven solutions reused, shared vocabulary, loose coupling, easy to extend and maintain. 4) notify(); update().</div>
+</div>
+</section>
